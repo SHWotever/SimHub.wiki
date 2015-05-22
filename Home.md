@@ -148,7 +148,7 @@ Click "new" on screen list to add a new screen
 Each module is composed of one or more parts, there are two kind of parts:
 * Text : Simply type a text
 * Expression : Used to insert live data, almost all 
-   * Max part length : will give this expression a fixed length for instance 3 chars.
+   * Max part length : will give this expression a fixed length for instance 3 chars, dots doesn't count as a full character.
    * Right to left : used in combination of Max part length, will right align expression result
    * Custom format : How to format part, some examples :
        * "0.00" will format a value like `1.2468` to `1.25`
