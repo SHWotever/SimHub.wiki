@@ -136,25 +136,24 @@ Click "new" on screen list to add a new screen
 Each module is composed of one or more parts, there are two kind of parts:
 * Text : Simply type a text
 * Expression : Used to insert live data, almost all 
-   * Max part length : will give this expression a fixed length for instance 3chars.
+   * Max part length : will give this expression a fixed length for instance 3 chars.
    * Right to left : used in combination of Max part length, will right align expression result
    * Custom format : How to format part, some examples :
-       * "0.00" will format a value like "1.2468" to "1.25"
-       * "0" will format a value like "1.2468" to "1"
+       * "0.00" will format a value like `1.2468` to `1.25`
+       * "0" will format a value like `1.2468` to `1`
 
-For instance creating a simple "[Lap  ] [GEAR] [  SPEED]" will require a add 3 expressions :
-* Expression 1 : DataCorePlugin.GameData.NewData.Graphics.CompletedLaps
+For instance creating a simple `[Lap  ] [GEAR] [  SPEED]` will require to add 3 expressions :
+* Expression 1 : `DataCorePlugin.GameData.NewData.Graphics.CompletedLaps`
    * Fixed Length": 3
    * Format String": "0"
    * Right Align": false
-* Expression 2 : DataCorePlugin.GameData.NewData.Gear
+* Expression 2 : `DataCorePlugin.GameData.NewData.Gear`
    * Fixed Length": 1
    * Format String": "0"
    * Right Align": false
-* Expression 3 : DataCorePlugin.GameData.NewData.Physics.SpeedKmh
+* Expression 3 : `DataCorePlugin.GameData.NewData.Physics.SpeedKmh`
    * Fixed Length": 4
    * Format String": "0"
    * Right Align": true
-
 
 
