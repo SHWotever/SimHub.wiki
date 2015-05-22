@@ -106,3 +106,55 @@ Actions can be triggered by inputs or events you can control lot of ingame stuff
 * `SerialDashPlugin.DisplayScreenFor3s_xxx` 
    * Display specific screen for 3 seconds and come back to previous screen
 
+## Screens
+![](http://i1072.photobucket.com/albums/w363/nguilb/ScreenHunter_06%20May.%2022%2013.50_zpsamudsjog.jpg)
+
+### Hardware
+If you reverse (upside down) a screen simply check "Reverse module X", text and leds will be flipped.
+Detected modules gives you the count of modules reported by hardware.
+
+### Screens generalities
+Screens are splitted in 3 kinds of screens : 
+
+* `ACRUNNING` : They are available while AC is running, they will show using previous or next actions, first `ACRUNNING` screen is automatically used when ac is running
+* `ACIDLE` : They are available while AC is _not_ running, they will show using previous or next actions, first `` `ACIDLE` screen is automatically used when ac is running
+* Others : others are only accessibles using input mapping or action mapping, you can for instance create a specific screen only shown on new lap.
+
+### Create a new screen
+
+Click "new" on screen list to add a new screen
+![](http://i1072.photobucket.com/albums/w363/nguilb/ScreenHunter_08%20May.%2022%2014.00_zpsqrbsbhrx.jpg)
+
+* Screen name : please give an unique screen name (a-Z and 1-9 characters are allowed)
+* Include this screen when AC is running : set this screen as `ACRUNNING`
+* Include this screen when AC is not running : set this screen as `ACIDLE`
+* Blink interval : if > 0, the screen will blink (on/off) at the given interval in milliseconds
+* Screen 1/2/3/4 : define each module text. If no parts are defined 1'st screen of current mode (IDLE/RUNNING) will be used.
+
+### Define one module text 
+
+Each module is composed of one or more parts, there are two kind of parts:
+* Text : Simply type a text
+* Expression : Used to insert live data, almost all 
+   * Max part length : will give this expression a fixed length for instance 3chars.
+   * Right to left : used in combination of Max part length, will right align expression result
+   * Custom format : How to format part, some examples :
+       * "0.00" will format a value like "1.2468" to "1.25"
+       * "0" will format a value like "1.2468" to "1"
+
+For instance creating a simple "[Lap  ] [GEAR] [  SPEED]" will require a add 3 expressions :
+* Expression 1 : DataCorePlugin.GameData.NewData.Graphics.CompletedLaps
+   * Fixed Length": 3
+   * Format String": "0"
+   * Right Align": false
+* Expression 2 : DataCorePlugin.GameData.NewData.Gear
+   * Fixed Length": 1
+   * Format String": "0"
+   * Right Align": false
+* Expression 3 : DataCorePlugin.GameData.NewData.Physics.SpeedKmh
+   * Fixed Length": 4
+   * Format String": "0"
+   * Right Align": true
+
+
+
