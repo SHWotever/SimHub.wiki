@@ -143,6 +143,9 @@ Each module is composed of one or more parts, there are two kind of parts:
        * "0" will format a value like `1.2468` to `1`
 
 For instance creating a simple `[Lap  ] [GEAR] [  SPEED]` will require to add 3 expressions :
+
+![](http://i1072.photobucket.com/albums/w363/nguilb/ScreenHunter_09%20May.%2022%2014.24_zpsux4st9vt.jpg)
+
 * Expression 1 : `DataCorePlugin.GameData.NewData.Graphics.CompletedLaps`
    * Fixed Length": 3
    * Format String": "0"
