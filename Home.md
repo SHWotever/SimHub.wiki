@@ -120,6 +120,18 @@ Screens are splitted in 3 kinds of screens :
 * `ACIDLE` : They are available while AC is _not_ running, they will show using previous or next actions, first `` `ACIDLE` screen is automatically used when ac is running
 * Others : others are only accessibles using input mapping or action mapping, you can for instance create a specific screen only shown on new lap.
 
+### Settings 
+
+![](http://i1072.photobucket.com/albums/w363/nguilb/ScreenHunter_10%20May.%2022%2014.33_zpsvsbqdhrn.jpg)
+* RPM Start : 
+   * Define RPM LED starting value, if you set to 20% and MAXRPM is 10000, RPM Leds will start at 2000 RPM
+* RPM BLINK : 
+   * Define RPM Blinking starting value, if you set to 90% and MAXRPM is 10000, RPM Leds will start blinking at 9000 RPM
+* Low fuel alert level
+   * Set minimum laps remaining with current fuel before the LowFuelAlert event will be thrown, makes also blink Fuel leds blink
+* Repeat low fuel alert
+  * When on low fuel LowFuelAlert will be repeated at speficied interval
+
 ### Create a new screen
 
 Click "new" on screen list to add a new screen
@@ -158,5 +170,4 @@ For instance creating a simple `[Lap  ] [GEAR] [  SPEED]` will require to add 3 
    * Fixed Length": 4
    * Format String": "0"
    * Right Align": true
-
 
