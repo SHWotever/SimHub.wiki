@@ -5,6 +5,15 @@
 * To keep your settings, please backup or do not overwrite your "plugindata" folder
 * Arduino skeches are almost never updated, it will be explicitly specified if they are updated
 
+## Data
+
+### Concepts
+
+When AC is connected data are regularly updated, data are available for custom expressions, or output plugins,
+By convention *.NewData.* are up to date data, *.olddata.* are previous data update data,
+
+*.Graphics.*, *.Physics.*, *.StaticInfo.* are RAW game data.
+
 ## Events
 
 Events can be used to trigger some actions, for instance when you enter in pits you can display a specific screen.
@@ -175,4 +184,3 @@ For instance creating a simple `[Lap  ] [GEAR] [  SPEED]` will require to add 3 
    * Fixed Length": 4
    * Format String": "0"
    * Right Align": true
-
