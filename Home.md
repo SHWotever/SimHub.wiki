@@ -1,5 +1,10 @@
 # ACHub Manual
 
+## Updating software
+
+* To keep your settings, please backup or do not overwrite your "plugindata" folder
+* Arduino skeches are almost never updated, it will be explicitly specified if they are updated
+
 ## Events
 
 Events can be used to trigger some actions, for instance when you enter in pits you can display a specific screen.
