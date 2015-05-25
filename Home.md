@@ -10,7 +10,7 @@
 ### Concepts
 
 When AC is connected data are regularly updated, data are available for custom expressions, or output plugins,
-By convention *.NewData.* are up to date data, *.olddata.* are previous data update data,
+By convention *.NewData.* are up to date data, *.olddata.* are previous data.
 
 *.Graphics.*, *.Physics.*, *.StaticInfo.* are RAW game data.
 
