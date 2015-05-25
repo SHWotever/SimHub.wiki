@@ -21,6 +21,8 @@ Events can be used to trigger some actions, for instance when you enter in pits 
 ### Available events
 * `DataCorePlugin.NewLap`
    * When you pass finish line
+* `DataCorePlugin.NewValidLap`
+   * When you pass finish line and AC records a lap time
 * `DataCorePlugin.SessionRestarted` 
    * When you restart session
 * `DataCorePlugin.SessionStatusChanged` 
