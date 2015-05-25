@@ -121,7 +121,7 @@ Actions can be triggered by inputs or events you can control lot of ingame stuff
    * Display specific screen for 1 second and come back to previous screen
 * `SerialDashPlugin.DisplayScreenFor3s_xxx` 
    * Display specific screen for 3 seconds and come back to previous screen
-*`SerialDashPlugin.GoToFirstScreen` 
+* `SerialDashPlugin.GoToFirstScreen` 
    * Go back to first screen of current mode (IDLE or running)
 
 ## Screens
