@@ -107,6 +107,22 @@ name='currentgear'
 value=[DataCorePlugin.GameData.NewData.Gear]
 ```
 
+#### Exporting led display value : [ExportLed]
+Export a value useable for led display, value must be numeric
+
+Syntax :
+* name : NCalc expression of the property to export, they will be after available in AChub leds mappings with `ExternalScript.` prefix
+* value : NCalc expression of the value of the variable, must be numeric
+
+
+Exemple : 
+```ini
+[ExportLed]
+name='IsInPit'
+value=if([DataCorePlugin.GameData.NewData.IsInPit],1,0)
+```
+
+
 #### Stopping script : [Return]
 
 Stops script execution
