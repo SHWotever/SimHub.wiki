@@ -50,16 +50,27 @@ https://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
 if `value` is null returns `replacementvalue` else returns `value`
 
-
+exemple : 
+```ini
+...
+value=isnull([DataCorePlugin.GameData.NewData.Gear],'N')
+```
 ##### `isnull(value)`
  if `value` is null returns `True` else returns `False`
 
-##### format
+exemple : 
+```ini
+...
+value=if(isnull([DataCorePlugin.GameData.NewData.Gear],'No Gear','Gear')
+```
+##### `format(value, format)`
+returns formated value with provided format
 
-- `format(value, format)`
-    - returns formated value with provided format
-
-
+exemple : 
+```ini
+...
+value=format([DataCorePlugin.GameData.NewData.Speed],'0.0')
+```
 
 ### Instructions reference
 
