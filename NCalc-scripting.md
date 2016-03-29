@@ -16,14 +16,40 @@ Each value after the `=` is an NCalc expression (https://ncalc.codeplex.com/)
 
 Script is executed just before displaying screens and so can access to all the values available
 
-### Ncalc reference
+### NCalc reference
+
+#### NCalc variables
+
+All properties arte available to ncalc engine
+ex : 
+Reading game value exemple : 
+```ini
+...
+value=[DataCorePlugin.GameData.NewData.Gear]
+```
+
+Reading current script context variable value
+
+```ini
+...
+value=[context.contextvariable]
+```
+#### NCalc operators
+
+See NCalc reference
+https://ncalc.codeplex.com/wikipage?title=operators&referringTitle=Home
+
+#### Embedded NCalc functions
+
+See NCalc reference
+https://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
 ### Instructions reference
 
 #### Creating variable : [Variable]
 
 Description :
-Creates a new script variable which will available later in the script
+Creates a new script variable which will available later in the script, it's scope is limited to current script in included scripts
 
 Exemple : 
 ```ini
