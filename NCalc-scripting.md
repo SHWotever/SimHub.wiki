@@ -117,7 +117,7 @@ value=[DataCorePlugin.GameData.NewData.Gear]
 ```
 
 #### Exporting led display value : [ExportLed]
-Export a value useable for led display, value must be numeric
+Export a value usable for led display, value must be numeric
 
 Syntax :
 * name : NCalc expression of the property to export, they will be after available in AChub leds mappings with `ExternalScript.` prefix
