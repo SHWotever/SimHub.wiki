@@ -109,9 +109,10 @@ value=[DataCorePlugin.GameData.NewData.Gear]
 
 #### Stopping script : [Return]
 
+Stops script execution
 Exemple : 
 ```ini
 [Return]
 ```
 
-Stops script execution
+
