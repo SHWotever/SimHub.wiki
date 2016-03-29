@@ -74,6 +74,15 @@ value=format([DataCorePlugin.GameData.NewData.Speed],'0.0')
 ##### `padleft(value, nbchars)`
 Returns value as string right aligned with `nbchars` characters
 
+##### `blink(blinkername, blinkdelay, currentstatus)`
+Returns alternatively true/false every `blinkdelay` (in milliseconds) if `currentstatus` is true, else always returns false. `blinkername` is used to keep function in sync beetween calls.
+
+exemple : 
+```ini
+...
+value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
+```
+
 
 ### Instructions reference
 
