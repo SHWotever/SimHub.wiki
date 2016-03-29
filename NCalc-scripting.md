@@ -44,6 +44,23 @@ https://ncalc.codeplex.com/wikipage?title=operators&referringTitle=Home
 See NCalc reference
 https://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
+#### Additional NCalc functions
+
+#####  `isnull(value, replacementvalue)`
+
+if `value` is null returns `replacementvalue` else returns `value`
+
+
+##### `isnull(value)`
+ if `value` is null returns `True` else returns `False`
+
+##### format
+
+- `format(value, format)`
+    - returns formated value with provided format
+
+
+
 ### Instructions reference
 
 #### Creating variable : [Variable]
@@ -60,4 +77,3 @@ value=[DataCorePlugin.GameData.NewData.Gear]
 Syntax :
 * name : name of variable to create, they will be after available with `context.` prefix
 * value : value of the variable
-
