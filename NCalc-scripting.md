@@ -107,3 +107,11 @@ name='currentgear'
 value=[DataCorePlugin.GameData.NewData.Gear]
 ```
 
+#### Stopping script : [Return]
+
+Exemple : 
+```ini
+[Return]
+```
+
+Stops script execution
