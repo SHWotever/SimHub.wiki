@@ -82,13 +82,28 @@ Returns value as string right aligned with `nbchars` characters
 Description :
 Creates a new script variable which will available later in the script, it's scope is limited to current script in included scripts
 
+
+Syntax :
+* name : NCalc expression of the variable name to create, they will be after available with `context.` prefix
+* value : value of the variable
+
 Exemple : 
 ```ini
 [Variable]
 name='currentgear'
 value=[DataCorePlugin.GameData.NewData.Gear]
 ```
+#### Exporting property : [ExportProperty]
+Publish a value in AChub to make it usable in whole program
+
 Syntax :
-* name : name of variable to create, they will be after available with `context.` prefix
-* value : value of the variable
+* name : NCalc expression of the property to export, they will be after available in AChub with `DataCorePlugin.ExternalScript.` prefix
+* value : NCalc expression of the value of the variable
+
+Exemple : 
+```ini
+[ExportProperty]
+name='currentgear'
+value=[DataCorePlugin.GameData.NewData.Gear]
+```
 
