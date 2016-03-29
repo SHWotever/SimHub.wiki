@@ -71,6 +71,9 @@ exemple :
 ...
 value=format([DataCorePlugin.GameData.NewData.Speed],'0.0')
 ```
+##### `padleft(value, nbchars)`
+Returns value as string right aligned with `nbchars` characters
+
 
 ### Instructions reference
 
@@ -88,3 +91,4 @@ value=[DataCorePlugin.GameData.NewData.Gear]
 Syntax :
 * name : name of variable to create, they will be after available with `context.` prefix
 * value : value of the variable
+
