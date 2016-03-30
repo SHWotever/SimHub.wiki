@@ -131,6 +131,19 @@ name='IsInPit'
 value=if([DataCorePlugin.GameData.NewData.IsInPit],1,0)
 ```
 
+#### Exporting event trigger : [ExportEvent]
+Exports a new event available for events mapping
+
+Syntax :
+* name : NCalc expression of the event name to export, they 
+* trigger : NCalc expression of the trigger (must be boolean)
+
+Exemple : 
+```ini
+[ExportEvent]
+name='GearUP'
+trigger=[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio]
+```
 
 #### Stopping script : [Return]
 
