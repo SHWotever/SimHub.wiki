@@ -117,7 +117,30 @@ txt=format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff')
 ```
 
 
+### Force nextion compoenent refresh after property update
 
+Add `forcerefresh=1` to the mapping section
 
+Exemple :
+
+```ini
+[home.rpmbar]
+val=min(100,max(0,isnull([serialdashplugin.computedrpmpercent],0)))
+ppic=if(blink('rpm',200,[serialdashplugin.computedrpmpercent]>[serialdashplugin.blinktriggerratio]),8,7)
+bpic=if(blink('rpm2',250,isnull([DataCorePlugin.GameRawData.Graphics.isInPitLane],false)),8,6)
+FORCEREFRESH=1
+```
+
+### Update all the components with the same name on all pages
+
+Use `global` as page name in mapping section
+
+Exemple : 
+
+```
+[global.rpm]
+txt=format(max(0,isnull([datacoreplugin.gamedata.newdata.rpms],0)),'0')
+
+```
 
 
