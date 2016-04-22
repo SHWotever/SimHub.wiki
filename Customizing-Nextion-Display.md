@@ -117,7 +117,7 @@ txt=format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff')
 ```
 
 
-### Force nextion compoenent refresh after property update
+### Force nextion component refresh after property update
 
 Add `forcerefresh=1` to the mapping section
 
@@ -130,6 +130,30 @@ ppic=if(blink('rpm',200,[serialdashplugin.computedrpmpercent]>[serialdashplugin.
 bpic=if(blink('rpm2',250,isnull([DataCorePlugin.GameRawData.Graphics.isInPitLane],false)),8,6)
 FORCEREFRESH=1
 ```
+
+### Set component visibility
+Set "vis" property :
+
+
+Syntax:
+
+
+```ini
+[{pagename}.{componenentname}]
+vis={ncalc expression}
+```
+
+Exemple : 
+
+```ini
+[sessionstarted.icon]
+pic=13
+vis=1
+
+```
+
+
+
 
 ### Update all the components with the same name on all pages
 
