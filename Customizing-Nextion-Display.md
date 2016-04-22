@@ -105,7 +105,7 @@ Syntax :
 
 ```ini
 [{pagename}.{componenentname}]
-{propertyname}={value}
+{propertyname}={ncalc expression}
 
 ```
 
@@ -124,6 +124,14 @@ Add `forcerefresh=1` to the mapping section
 Exemple :
 
 ```ini
+[{pagename}.{componenentname}]
+....
+forcerefresh={ncalc expression}
+
+```
+
+
+```ini
 [home.rpmbar]
 val=min(100,max(0,isnull([serialdashplugin.computedrpmpercent],0)))
 ppic=if(blink('rpm',200,[serialdashplugin.computedrpmpercent]>[serialdashplugin.blinktriggerratio]),8,7)
@@ -132,7 +140,7 @@ FORCEREFRESH=1
 ```
 
 ### Set component visibility
-Set "vis" property :
+Set `vis` property :
 
 
 Syntax:
@@ -164,7 +172,6 @@ Exemple :
 ```
 [global.rpm]
 txt=format(max(0,isnull([datacoreplugin.gamedata.newdata.rpms],0)),'0')
-
 ```
 
 
