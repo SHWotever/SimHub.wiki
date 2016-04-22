@@ -6,9 +6,17 @@ Nextion template is made of three parts :
 - `Nextion structure`  (`.hmistruct` file) which describe Nextion display components and used by SimHub
 - `Mapping file`  (`.ini` file) which is a "mapping" file to describe how SimHub must use the nextion display
 
+The files must be place inside `NextionTemplate` folder
+
+![](PastedPicture-2016-04-22-08-32-35.jpg)
+
+A complete sample for 2.8" display is provided with SimHub
+
 # Custom Nextion Editor
 
 SimHub is bundled with a custom nextion editor, which can be found in `SimHubNextionEditor` folder inside archive
+
+Nextion editor documentation is available here : http://wiki.iteadstudio.com/Nextion_HMI_Solution
 
 
 # Update Nextion Structure File
@@ -34,6 +42,8 @@ All pages must have in `Preinitialize event` the `sendme` instruction
 ## In mapping file
 
 ### Hide page
+You can add a page in order to show it only when binded to `events` or `inputs`
+
 Add to the `skippedpages` section the page
 
 Syntax :
@@ -54,11 +64,20 @@ virtmessage=skip
 ```
 
 
-Exemple :
-
 ### Create virtual pages using this page
+
+You can create virtual pages based on the real Nextion page allowing you to display easily varoius data using the same page
+
 Add to the page `virtualpages` section
 
+Syntax :
+
+```ini
+[virtualpages]
+{virtualpagename}={realpagename}
+```
+
+Exemple :
 
 ```ini
 [virtualpages]
@@ -67,5 +86,38 @@ rpmalerttriggerchanged=virtmessage
 sessionstarted=virtmessage
 newlap=virtmessage
 ```
+
+## Add a new dynamic component 
+### In nextion editor
+
+**Always set `vscope` to `global`**
+
+![](PastedPicture-2016-04-22-09-07-41.jpg)
+
+Only the green properties can be mapped inside SimHub
+
+
+### Map a component to simhub
+
+You can update properties in simhub using mapping file, all the values except when specified are Ncalc functions ( [NCalc-scripting](NCalc-scripting))
+
+Syntax :
+
+```ini
+[{pagename}.{componenentname}]
+{propertyname}={value}
+
+```
+
+Exemples : 
+
+```ini
+[laphistory.l1]
+txt=format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff')
+```
+
+
+
+
 
 
