@@ -13,7 +13,7 @@ SimHub is bundled with a custom nextion editor, which can be found in `SimHubNex
 
 # Update Nextion Structure File
 
-After each modification you have to update Nextion structure file.
+**After each nextion diusplay modification you have to update Nextion structure file.**
 
 In nextion editor click on `Create mapping file` in main toolbar
 
@@ -25,4 +25,47 @@ Structure file will be created alongside `HMI` file
 
 # Add a new page
 ## In nextion editor
+
+All pages must have in `Preinitialize event` the `sendme` instruction
+
+![](PastedPicture-2016-04-22-08-36-36.jpg)
+
+
+## In mapping file
+
+### Hide page
+Add to the `skippedpages` section the page
+
+Syntax :
+
+```ini
+; Ignore these pages from SimHub rotation
+[skippedpages]
+{pagename}=skip
+```
+
+Exemple
+```ini
+; Ignore these pages from SimHub rotation
+[skippedpages]
+printer=skip
+system=skip 
+virtmessage=skip
+```
+
+
+Exemple :
+
+### Create virtual pages using this page
+Add to the page `virtualpages` section
+
+
+```ini
+[virtualpages]
+gamevolumechanged=virtmessage
+rpmalerttriggerchanged=virtmessage
+sessionstarted=virtmessage
+newlap=virtmessage
+```
+
 
