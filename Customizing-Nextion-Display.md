@@ -19,6 +19,19 @@ SimHub is bundled with a custom nextion editor, which can be found in `SimHubNex
 Nextion editor documentation is available here : http://wiki.iteadstudio.com/Nextion_HMI_Solution
 
 
+# Connect SimHub to Nextion Emulator
+
+## Software way (15 days trial)
+
+http://www.eltima.com/fr/products/vspdxp/
+
+## Hardware way
+
+Connect two USB TTL (`RX` => `TX`, `TX` => `RX`)
+
+![](PastedPicture-2016-04-23-05-01-31.jpg)
+
+
 # Update Nextion Structure File
 
 **After each nextion diusplay modification you have to update Nextion structure file.**
