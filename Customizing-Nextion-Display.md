@@ -21,16 +21,20 @@ Nextion editor documentation is available here : http://wiki.iteadstudio.com/Nex
 
 # Connect SimHub to Nextion Emulator
 
-## Software way (15 days trial)
+To connect SimHub to Nextion Editor Emulator you need to bridge two com ports on the same computer.
+Always check `debug` option of nextion plugin when trying to connect to emulator.
+
+![](PastedPicture-2016-04-23-05-13-36.jpg)
+
+## Bridge Serial port : Software way (15 days trial)
 
 http://www.eltima.com/fr/products/vspdxp/
 
-## Hardware way
+## Bridge Serial port : Hardware way
 
 Connect two USB TTL (`RX` => `TX`, `TX` => `RX`)
 
 ![](PastedPicture-2016-04-23-05-01-31.jpg)
-
 
 # Update Nextion Structure File
 
