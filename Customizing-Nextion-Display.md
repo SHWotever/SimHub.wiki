@@ -18,7 +18,6 @@ SimHub is bundled with a custom nextion editor, which can be found in `SimHubNex
 
 Nextion editor documentation is available here : http://wiki.iteadstudio.com/Nextion_HMI_Solution
 
-
 # Connect SimHub to Nextion Emulator
 
 To connect SimHub to Nextion Editor Emulator you need to bridge two com ports on the same computer.
@@ -38,7 +37,7 @@ Connect two USB TTL (`RX` => `TX`, `TX` => `RX`)
 
 # Update Nextion Structure File
 
-**After each nextion diusplay modification you have to update Nextion structure file.**
+**After each nextion display modification you have to update Nextion structure file.**
 
 In nextion editor click on `Create mapping file` in main toolbar
 
