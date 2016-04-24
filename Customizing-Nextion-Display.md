@@ -48,19 +48,15 @@ Structure file will be created alongside `HMI` file
 ![](PastedPicture-2016-04-22-08-32-35.jpg)
 
 # Add a new page
-## In nextion editor
 
-All pages must have in `Preinitialize event` the `sendme` instruction
+In nextion editor All pages must have in `Preinitialize event` the `sendme` instruction
 
 ![](PastedPicture-2016-04-22-08-36-36.jpg)
 
-
-## In mapping file
-
-### Hide page
+# Hide page
 You can add a page in order to show it only when binded to `events` or `inputs`
 
-Add to the `skippedpages` section the page
+Just add to the `skippedpages` section the page
 
 Syntax :
 
@@ -80,9 +76,10 @@ virtmessage=skip
 ```
 
 
-### Create virtual pages using this page
+# Create virtual pages 
 
-You can create virtual pages based on the real Nextion page allowing you to display easily varoius data using the same page
+You can create virtual pages based on a real Nextion page allowing you to display easily varoius data using the same nextion spage.
+
 
 Add to the page `virtualpages` section
 
@@ -103,8 +100,8 @@ sessionstarted=virtmessage
 newlap=virtmessage
 ```
 
-## Add a new dynamic component 
-### In nextion editor
+# Add a new dynamic component 
+## In nextion editor
 
 **Always set `vscope` to `global`**
 
@@ -133,7 +130,7 @@ txt=format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff')
 ```
 
 
-### Force nextion component refresh after property update
+## Force nextion component refresh after property update
 
 Add `forcerefresh=1` to the mapping section
 
@@ -155,7 +152,7 @@ bpic=if(blink('rpm2',250,isnull([DataCorePlugin.GameRawData.Graphics.isInPitLane
 FORCEREFRESH=1
 ```
 
-### Set component visibility
+## Set component visibility
 Set `vis` property :
 
 
@@ -179,7 +176,7 @@ vis=1
 
 
 
-### Update all the components with the same name on all pages
+## Update all the components with the same name on all pages
 
 Use `global` as page name in mapping section
 
