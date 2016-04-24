@@ -1,4 +1,22 @@
-# Introduction
+# Wiring nextion display
+
+Parts needed :
+- Nextion display
+- Wires 
+- Usb TTL
+
+Connect USB TTL following these wirings
+
+
+```
+GND => GND
+5V => 5V
+RX => TX
+TX => RX
+```
+
+
+# Template structure
 
 Nextion template is made of three parts :
 
