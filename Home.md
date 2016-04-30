@@ -1,4 +1,4 @@
-# ACHub Manual
+# SimHub Manual
 
 ## Updating software
 
@@ -96,7 +96,7 @@ Actions can be triggered by inputs or events you can control lot of ingame stuff
 * `DataCorePlugin.DecrementSystemVolume` 
    * System volume - 
 * `ShellPlugin.xxxxx` 
-   * Start any script of name `xxxxx` stored in folder `ACHub folder\ShellMacros`
+   * Start any script of name `xxxxx` stored in folder `SimHub folder\ShellMacros`
 * `SerialDashPlugin.IncrementRPMStartOffset` 
    * + 2% to low RPM range (leds)
 * `SerialDashPlugin.DecrementRPMStartOffset` 
@@ -188,5 +188,11 @@ For instance creating a simple `[Lap  ] [GEAR] [  SPEED]` will require to add 3 
    * Fixed Length": 4
    * Format String": "0"
    * Right Align": true
+
+## Audio Control Plugin
+
+### Play a sound
+
+Add a mp3 file to the `Sounds` folder, restart SimHub, you can now map events or inputs to `AudioControlPlugin.Play_XXX`
 
 
