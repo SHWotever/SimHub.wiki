@@ -83,6 +83,16 @@ exemple :
 value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
 ```
 
+##### `progress(startvalue, endvalue, currentvalue, [steps])`
+
+returns a value from 0 to 100, the steps parameter allows to create steps 
+
+exemple : 
+```ini
+...
+value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
+```
+
 
 ### Instructions reference
 
