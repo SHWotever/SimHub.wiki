@@ -93,6 +93,15 @@ exemple :
 value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
 ```
 
+##### `replace(value, search text, replace text)`
+
+Replace a text in a string.
+
+exemple : 
+```ini
+...
+txt=replace(format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff'),'0:00:000','-:--:--')
+```
 
 ### Instructions reference
 
