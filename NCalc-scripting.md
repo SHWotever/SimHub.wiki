@@ -103,6 +103,16 @@ exemple :
 txt=replace(format([PersistantTrackerPlugin.PreviousLap_00],'m\\:ss\\:fff'),'0:00:000','-:--:--')
 ```
 
+##### `secondstotimespan(seconds)`
+Returns a time representing the seconds
+
+exemple : 
+```ini
+...
+txt=secondstotimespan(45454545)
+returns : 526.02:15:45
+```
+
 ### Instructions reference
 
 #### Creating variable : [Variable]
