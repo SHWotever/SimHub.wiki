@@ -6,10 +6,15 @@
 **Prerequisites**
 
 The Prerequisites required to complete this project are below:
+
 x1 Arduino Nano V3
+
 x1 RGB WS2812 x8 Strip (I got mine on ebay for $2.6 AUD i think)
+
 x3 Short Wires to wire it all up
+
 x1 Mini USB Cable
+
 
 **Wiring**
 
