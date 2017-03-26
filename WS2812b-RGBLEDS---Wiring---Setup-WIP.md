@@ -18,7 +18,7 @@ x1 Mini USB Cable
 
 **Wiring**
 
-The wiring for this project is really wuite simple you have three wires which need to be soldered to the WS2812 and then connected to the Arduino Nano Board. The Arduino Boards i got of Ebay have no header pins so i soldered both ends to make the project smaller size for project boxes ect.
+The wiring for this project is really quite simple you have three wires which need to be soldered to the WS2812 and then connected to the Arduino Nano Board. The Arduino Boards i got of Ebay have no header pins so i soldered both ends to make the project smaller size for project boxes ect.
 
 **WS8212** -- **Colour** -- **Arduino**
 
