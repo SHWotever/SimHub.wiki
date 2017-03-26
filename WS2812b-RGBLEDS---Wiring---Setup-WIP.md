@@ -8,7 +8,7 @@
 The Prerequisites required to complete this project are below:
 
 * x1 Arduino Nano V3
-* x1 RGB WS2812 x8 Strip (I got mine on ebay for .6 AUD i think)
+* x1 RGB WS2812 x8 Strip (I got mine on ebay for 1.6 AUD i think)
 * x3 Short Wires to wire it all up
 * x1 Mini USB Cable
 
@@ -48,4 +48,5 @@ Verify and upload to your Arduinio and Done.
 
 **SimHub Plugins LED Setup and Configuration**
 
+Open up SimHuub. With your Arduino connected and make sure 'Aarduiino Display' is tickers Enabled in SimHub settings.
  
