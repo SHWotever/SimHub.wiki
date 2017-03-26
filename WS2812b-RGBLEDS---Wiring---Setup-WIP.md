@@ -34,6 +34,10 @@ Once opened find the 'WS2812BRGBLED' Section and use the below configuration as 
 
 WS2812B RGB leds count = 8
 Reverse led order = 0
+
+![](https://goo.gl/photos/fAedqUJsxxR1HTU69)
+
+
 Data (DIN) digital pin number = 4 (As per the Arduino D4 Pin where the RGB are wired too)
 
 Then select 'Save Sketch'
