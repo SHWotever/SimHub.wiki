@@ -48,5 +48,5 @@ Verify and upload to your Arduinio and Done.
 
 **SimHub Plugins LED Setup and Configuration**
 
-Open up SimHuub. With your Arduino connected and make sure 'Aarduiino Display' is tickers Enabled in SimHub settings.
+Open up SimHuub. With your Arduino connected and make sure 'Arduino Display' is ticked 'Enabled' in SimHub settings tab on the Top Right.
  
