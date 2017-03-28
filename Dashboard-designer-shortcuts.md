@@ -1,1 +1,5 @@
-- ctrl + a : Select all components
+- `ctrl + a` : Select all components
+- `ctrl + S` : Save dashbaord
+- `left / right / up left arrow` : move selected components
+- `Ctrl + Alt + [left / right / up left arrow]` : resize selected components
+- `Del` : Delete selected componnents
