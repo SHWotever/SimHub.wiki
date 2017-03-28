@@ -3,4 +3,4 @@
 - `ctrl + z` : Undo
 - `left / right / up left arrow` : move selected components
 - `Ctrl + Alt + [left / right / up left arrow]` : resize selected components
-- `sel` : Delete selected componnents
+- `del` : Delete selected componnents
