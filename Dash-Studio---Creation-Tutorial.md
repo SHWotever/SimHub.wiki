@@ -33,6 +33,6 @@ I guess we should fix this
 ![](DashStudio_GS_4.gif) 
 
 
-### Fifty Shades of Grey
+### Fifty Shades of Gradient
 
 ![](DashStudio_GS_5.gif)
