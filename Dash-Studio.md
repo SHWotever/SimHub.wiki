@@ -29,8 +29,10 @@ Dashboard folder stucture should be the following :
     	- MyDashboard.djson
 
 
-Custom dashboard may require custom font. In order to install them right click on the font and choose install :
-![](DashStudio_InstallFont.gif) 
+Custom dashboard may require custom font. In order to install them right click on the font and click on `install` :
+
+![](DashStudio_InstallFont.gif)
+ 
  
 ## Share a dashboard
 
