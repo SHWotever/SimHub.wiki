@@ -43,3 +43,15 @@ Simply copy and share your dashboard folder available in `DashTemplates` folder
 - Click on run, place the dashboard window on the desired screen and double click on the window in order to make it fullscreen. 
 
 ![](DashStudio_FullScreen.gif)
+
+## Actions 
+
+- Dashes can have 6 kind of actions you have to bind (See Input Mappings) in order to use them :
+![](DashStudio_ActionsList.PNG)
+
+- `NextScreen` : Swith to current dash next screen
+- `PreviousScreen` : Swith to current dash previous screen
+- `ActionA` : Custom action of the dash
+- `ActionB` : Custom action of the dash
+- `ActionC` : Custom action of the dash
+- `ActionD` : Custom action of the dash
