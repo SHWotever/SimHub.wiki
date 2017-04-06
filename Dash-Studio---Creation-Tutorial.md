@@ -36,3 +36,13 @@ I guess we should fix this
 ### Fifty Shades of Gradient
 
 ![](DashStudio_GS_5.gif)
+
+
+### It's over ... 
+
+What ?? You want more ? Ok, ok ... let's add a RPM bar.
+
+![](DashStudio_GS_6.gif)
+
+
+  
