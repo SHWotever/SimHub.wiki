@@ -1,1 +1,26 @@
-# Getting started with your first dash
+# Create a new dash
+
+In the Dash studio plugin main list, click on `New dashboard`, type a name, and then click on edit :
+
+![](DashStudio_NewDash.gif)
+
+
+## Chapter 1 - Real driver dont need a bloated dash
+
+> Real driver dont need a bloated dash, Gear, Speed and RPM should be enough !
+
+Lets get started ! 
+
+### Add the gear indicator
+
+Let's add it !
+
+![](DashStudio_GS_1.gif)
+
+
+Hum, it's really sad, we should make it more glorious ! 
+- Change font family and font size in property grid
+
+![](DashStudio_GS_2.gif)
+
+

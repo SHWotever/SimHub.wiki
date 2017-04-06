@@ -46,7 +46,8 @@ Simply copy and share your dashboard folder available in `DashTemplates` folder
 
 ## Actions 
 
-- Dashes can have 6 kind of actions you have to bind (See Input Mappings) in order to use them :
+Dashes can have 6 kind of actions you have to bind (See Input Mappings) in order to use them :
+
 ![](DashStudio_ActionsList.PNG)
 
 - `NextScreen` : Swith to current dash next screen
