@@ -11,8 +11,28 @@ Dash Studio is powered by WPF a full graphics accelerated technology.
 
 ## Enable dash studio
 
-- CLick on settings
+- Click on settings
 - Enable `Dash Studio` plugin
 - Close settings
 
 ![](DashStudio_EnablePlugin.gif)
+
+
+## Import a dashboard
+
+In SimHub installation folder copy your downloaded dashboard folder into the `DashTemplates` folder.
+
+Dashboard folder stucture should be the following :
+
+- DashTemplates
+   - MyDashboard
+    	- MyDashboard.djson
+
+
+Custom dashboard may require custom font. In order to install them right click on the font and choose install :
+![](DashStudio_InstallFont.gif) 
+ 
+## Share a dashboard
+
+Simply copy and share your dashboard 
+
