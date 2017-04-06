@@ -1,4 +1,4 @@
-# Create a new dash
+# Create a New Dash
 
 In the Dash Studio plugin main list - Click on `New dashboard' then type the name and then click on EDIT:
 
@@ -7,16 +7,14 @@ In the Dash Studio plugin main list - Click on `New dashboard' then type the nam
 
 ## Chapter 1 - A Real driver doesn't need a bloated dash!
 
-> A real driver doesn't need a bloated dash - Gear, Speed and RPM should be enough!
-
-Lets get started! 
+> A real driver doesn't need a bloated dash - Gear, Speed and RPM will do the trick!
 
 ### Add the gear indicator
 
 ![](DashStudio_GS_1.gif)
 
 
-Hum too basic, we should make it more glorious! 
+Hmm...too basic - we should make it more glorious! 
 - Change font family and font size in property grid
 
 ![](DashStudio_GS_2.gif)
@@ -24,6 +22,6 @@ Hum too basic, we should make it more glorious!
 
 ### Make it a bit more curvy
 
-Add a ellipe, move it to the background, and set colors and size.
+Add a ellipse then move it to the background, set colors and size.
 
 ![](DashStudio_GS_3.gif)
