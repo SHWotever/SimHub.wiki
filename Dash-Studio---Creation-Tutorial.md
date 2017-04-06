@@ -25,3 +25,9 @@ Hmm...too basic - we should make it more glorious!
 Add a ellipse then move it to the background, set colors and size.
 
 ![](DashStudio_GS_3.gif)
+
+
+### A dash without RPM and Speed should not be named a dash
+
+I guess we should fix this
+![](DashStudio_GS_4.gif) 
