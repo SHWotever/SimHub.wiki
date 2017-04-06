@@ -1,6 +1,6 @@
 # Create a new dash
 
-In the Dash Studio plugin main list - Click on `New dashboard, type the name and then click on edit:
+In the Dash Studio plugin main list - Click on `New dashboard' then type the name and then click on EDIT:
 
 ![](DashStudio_NewDash.gif)
 
