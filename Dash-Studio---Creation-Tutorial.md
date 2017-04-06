@@ -31,3 +31,8 @@ Add a ellipse then move it to the background, set colors and size.
 
 I guess we should fix this
 ![](DashStudio_GS_4.gif) 
+
+
+### Fifty Shades of Grey
+
+![](DashStudio_GS_5.gif)
