@@ -13,12 +13,10 @@ Lets get started!
 
 ### Add the gear indicator
 
-Let's add it!
-
 ![](DashStudio_GS_1.gif)
 
 
-Hum, it's really sad, we should make it more glorious ! 
+Hum too basic, we should make it more glorious! 
 - Change font family and font size in property grid
 
 ![](DashStudio_GS_2.gif)
