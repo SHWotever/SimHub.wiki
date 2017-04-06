@@ -7,7 +7,7 @@ In the Dash Studio plugin main list, click on `New dashboard, type the name and 
 
 ## Chapter 1 - A Real driver doesn't need a bloated dash!
 
-> A Real driver doesn't need a bloated dash - Gear, Speed and RPM should be enough!
+> A real driver doesn't need a bloated dash - Gear, Speed and RPM should be enough!
 
 Lets get started! 
 
