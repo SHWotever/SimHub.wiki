@@ -36,5 +36,10 @@ Custom dashboard may require custom font. In order to install them right click o
  
 ## Share a dashboard
 
-Simply copy and share your dashboard 
+Simply copy and share your dashboard folder available in `DashTemplates` folder
 
+## Run Dashboard
+
+- Click on run, place the dashboard window on the desired screen and double click on the window in order to make it fullscreen. 
+
+![](DashStudio_FullScreen.gif)
