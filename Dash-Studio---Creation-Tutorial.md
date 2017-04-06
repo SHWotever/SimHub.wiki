@@ -44,5 +44,5 @@ What ?? You want more ? Ok, ok ... let's add a RPM bar.
 
 ![](DashStudio_GS_6.gif)
 
-
+Progress bar is a "basic" component meaning that by default it's not bound to game data. In order to make it display the current RPMs, we use `property binding`, in order to set the `value` property of the progress bar to the ingame current RPM. The syntax used is the ncalc syntax. In this example we just use the current RPM percent as-is.  
   
