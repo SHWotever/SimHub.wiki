@@ -24,3 +24,8 @@ Hum, it's really sad, we should make it more glorious !
 ![](DashStudio_GS_2.gif)
 
 
+### Make it a bit more curvy
+
+Add a ellipe, move it to the background, and set colors and size.
+
+![](DashStudio_GS_3.gif)
