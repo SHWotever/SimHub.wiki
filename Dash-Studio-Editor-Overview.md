@@ -1,9 +1,27 @@
-Component Types
-Circular Gauge - Create a circular gauge with custom starting and end point
-Linear Gradient - Make a shape with gradient
-Widget - 
-Ellipse - Create ellipse shape
-Image Gauge - Create a needle type gauge
+# Component Types #
+## Circular Gauge 
+
+Create a circular gauge with custom starting and end point
+
+![](DashStudio_Com_CircularGauge.gif)
+
+## Linear Gradient 
+Make a shape with a gradient
+
+![](DashStudio_Com_Gradient.gif)
+
+
+## Ellipse  
+Create ellipse shape
+
+![](DashStudio_Com_Ellipse.gif)
+
+## Gauge Needle 
+
+Use an image to create a gauge needle
+
+![](DashStudio_Com_Needle.gif)
+
 Image - Insert image
 Track Map - Insert generated track map (Game compatibility dependant)
 Linear Gauge - Create linear gauge with colors or image
