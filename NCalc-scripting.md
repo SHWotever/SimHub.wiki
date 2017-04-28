@@ -113,6 +113,17 @@ txt=secondstotimespan(45454545)
 returns : 526.02:15:45
 ```
 
+
+##### `timespantoseconds(timespan)`
+Returns the number of seconds representing the time (Since 5.1.0Beta4)
+
+exemple : 
+```ini
+...
+txt=timespantoseconds(mytimespan)
+returns : 68.0
+```
+
 ### Instructions reference
 
 #### Creating variable : [Variable]
