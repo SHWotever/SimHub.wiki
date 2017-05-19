@@ -11,6 +11,17 @@
 
 ![](https://i.snag.gy/VE4UBL.jpg)
 
+# Arduino configuration
+
+The signal pin is supported exclusively on the digital pin 9 (D9)
+
+- Open template filler and set tachometer enabled to "1"
+ ![](https://i.snag.gy/G8DCXt.jpg)
+
+- Save sketch
+
+- Upload sketch ausing arduino IDE
+
 # Side notes
 
-- Speed of the tachometer is highly related to the tachometer itself
+- Speed ofthe tachometer is highly related to the tachometer itself
