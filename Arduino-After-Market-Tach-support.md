@@ -4,8 +4,8 @@
 - Arduino - 1 pcs
 - TIP-120 Darlington Transistor - 1 pcs
 - 2.2Kohm resistor - 1 pcs
-- wires
-- 12V dioide - 1 pcs
+- Wires
+- 12V diode - 1 pcs
 - 12V Power supply - 1 pcs
 
 # Wiring 
@@ -22,7 +22,7 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 - Save sketch
 
-- Upload sketch ausing arduino IDE
+- Upload sketch using arduino IDE
 
 # Configuration modes 
 
