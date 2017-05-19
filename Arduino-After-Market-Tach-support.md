@@ -40,7 +40,7 @@ When configured in full scale mode shown RPM will be stretched to the maximum ta
 
 To enable full scale mode check 'Always use tachometer full range'
 
-In full scale mode it's possible to offset the real RPM to show a higher rpm value.
+In full scale mode it is possible to offset the real RPM to show a higher rpm value.
 To show real rpm from 3000 to car max rpm on the tachometer using the full range, set '3' to tachometer zero offset
 
 ![](https://i.snag.gy/TRJ4gF.jpg)
