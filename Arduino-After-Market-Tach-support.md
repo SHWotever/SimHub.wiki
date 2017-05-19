@@ -24,7 +24,13 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 - Upload sketch ausing arduino IDE
 
+# Working modes 
+
+## Real mode
+
+When 
+
 # Side notes
 
 - Speed of the tachometer is highly related to the tachometer itself
-
+- Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
