@@ -1,5 +1,6 @@
 # Components
 
+- After market tachometer
 - Arduino - 1 pcs
 - TIP-120 Darlington Transistor - 1 pcs
 - 2.2Kohm resistor - 1 pcs
@@ -25,4 +26,5 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 # Side notes
 
-- Speed ofthe tachometer is highly related to the tachometer itself
+- Speed of the tachometer is highly related to the tachometer itself
+
