@@ -30,12 +30,14 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 ## Real mode
 
-When configured in real mode the shown RPM will match sim RPM
+When configured in real mode the shown RPM will match sim RPM.
+
 To enable real mode uncheck 'Always use tachometer full range'
 
 ## Full scale mode
 
 When configured in full scale mode shown RPM will be stretched to the maximum tachometer RPM. 
+
 To enable full scale mode check 'Always use tachometer full range'
 
 In full scale mode it's possible to offset the real RPM to show a higher rpm value.
