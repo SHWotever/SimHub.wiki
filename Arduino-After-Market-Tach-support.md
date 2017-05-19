@@ -24,11 +24,20 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 - Upload sketch ausing arduino IDE
 
-# Working modes 
+# Configuration modes 
+
+![](https://i.snag.gy/3QOtwY.jpg)
 
 ## Real mode
 
-When 
+When configured in real mode the shown RPM will match sim RPM
+To enable real mode uncheck 'Always use tachometer full range'
+
+## Full scale mode
+
+When configured in full scale mode shown RPM will be stretched to the maximum tachometer RPM. 
+To enable full scale mode check 'Always use tachometer full range'
+
 
 # Side notes
 
