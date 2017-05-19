@@ -16,6 +16,7 @@
 The signal pin is supported exclusively on the digital pin 9 (D9)
 
 - Open template filler and set tachometer enabled to "1"
+
  ![](https://i.snag.gy/G8DCXt.jpg)
 
 - Save sketch
