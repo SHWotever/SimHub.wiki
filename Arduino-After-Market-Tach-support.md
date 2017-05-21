@@ -5,8 +5,8 @@
 - TIP-120 Darlington Transistor - 1 pcs
 - 2.2Kohm resistor - 1 pcs
 - Wires
-- 12V diode - 1 pcs
-- 12V Power supply - 1 pcs
+- 12V diode - 1 pcs 
+- 12V Power supply - 1 pcs - My own tach consumption was measured to 130mA so any 500mA power supply should be enough.
 
 # Wiring 
 
