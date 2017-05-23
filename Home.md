@@ -7,7 +7,7 @@
 
 ## Audio Control Plugin
 
-Audio control plugin provides ability to get audio data from the current sound card, audio peak and simple FFT data (frequancy data). It also allows to trigger a sound using SimHub events mappings
+Audio control plugin provides ability to get audio data from the current sound card, audio peak and simple FFT data (frequency data). It also allows to trigger a sound using SimHub events mappings
 
 ### Play a sound
 
