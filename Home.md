@@ -1,11 +1,21 @@
 # SimHub Manual
 
+# Arduino Support
+
+[Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
+
+# Nextion Support
+
+![](https://i.snag.gy/cTomif.jpg)
+
+[Nextion documentation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
+
 
 # Additional plugins
 
 ## Shell Plugin
 
-`Shell Plugin` allows to add actions in SimHub pointing to anything which can be started by windows.
+_`Shell Plugin` allows to add_ actions in SimHub pointing to anything which can be started by windows.
 
 Examples : 
 - Shortcut to a program
