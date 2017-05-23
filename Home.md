@@ -9,7 +9,7 @@
 - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-MAX7219-Matrix-Wiring)
 - [WS2812B RGB Leds](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
 - [20x4 LCD wiring and configuration](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-20x4-I2C-LCD)
-- 
+- ....
 
 # Nextion Support
 
