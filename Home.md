@@ -21,6 +21,10 @@ To add en entry copy it in the `ShellMacros` folder of SimHub, then restart SimH
 
 _The `Joystick plugin` must be activated prior to it's utilization_
 
+`Joystick plugin` allows to manage inputs of DirectInput gamepads/joysticks/wheels
+ 
+When enabled you can use your device to trigger actions in SimHub (ie : changing current screen)
+
 ## Audio Control Plugin
 
 _The `Audio Control Plugin` must be activated prior to it's utilization_
