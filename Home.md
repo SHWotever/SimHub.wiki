@@ -17,6 +17,12 @@
 
 - [Nextion documentation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
 
+# Dash Studio
+
+- [Introduction](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio)
+- [Tutorial](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Creation-Tutorial)
+- [Keyboard Shortcuts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio-Designer-Shortcuts)
+
 
 # Additional plugins
 
