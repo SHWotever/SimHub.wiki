@@ -1,4 +1,4 @@
-## # Recommended Arduinos
+# Recommended Arduinos
 
 - Arduino UNO
 - Arduino NANO v3 (ATmega328)
