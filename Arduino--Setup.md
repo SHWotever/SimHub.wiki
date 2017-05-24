@@ -1,4 +1,4 @@
-# Recommended Arduinos
+## # Recommended Arduinos
 
 - Arduino UNO
 - Arduino NANO v3 (ATmega328)
@@ -27,6 +27,12 @@ Lot of setups should work stock with the arduino usb powering but you may need t
 
 ![](https://i.snag.gy/jhKkEI.jpg)
 
-- Enable all the features you want for instance if you want to enable two TM1638 modules set `2` in the tm1638 enabled module
+- Enable all the features you want. For instance if you want to enable two TM1638 modules set `2` in the tm1638 enabled module
 
 **All the used pins must be unique, the setup defaults can reuse some pins between features (there are not enough pins to fit all the combinations), please change be pins to ensure that the used pins are unique**
+
+- Save the configured sketch by pressing on `Save sketch`
+- Optional but recommended : Save current setup by clicking on `Save profile` for later modifications
+- Open your arduino IDE previously configured and open the sketch : `C:\Program Files (x86)\SimHub\_Addons\Arduino\DisplayClientV2\DisplayClientV2.ino`
+
+
