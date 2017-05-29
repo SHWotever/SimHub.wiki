@@ -7,7 +7,7 @@ Try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from 
 
 https://github.com/marcoschwartz/LiquidCrystal_I2C or this one https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
 
-Also trying this 0x27 address instead of the 0x3f address should help.
+Also trying these addresses should help : `0x27` or `0x3f` 
 
 # Wiring
 ![](https://i.snag.gy/rnJHX3.jpg)
