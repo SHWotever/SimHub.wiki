@@ -1,13 +1,17 @@
 ![](http://img.dxcdn.com/productimages/sku_138611_1_small.jpg)
 
-Warning, this LCD comes with various chip even from DX, please take into consideration that SimHub may not support it out of box, see FAQ for additional troubleshooting
+> Warning, this LCD comes with various chip even from DX, please take into consideration that SimHub may not support it out of box
+
+Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
 If display does not works
 Try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try this one :
 
-https://github.com/marcoschwartz/LiquidCrystal_I2C or this one https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
+- https://github.com/marcoschwartz/LiquidCrystal_I2C -
+- https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
+- https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/NewliquidCrystal_1.3.4.zip
 
-Also trying these addresses should help : `0x27` or `0x3f` 
+
 
 # Wiring
 ![](https://i.snag.gy/rnJHX3.jpg)
