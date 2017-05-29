@@ -4,8 +4,7 @@
 
 Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
-If display does not works
-Try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try this one :
+If display still does not works, try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try these ones for each I2C address :
 
 - https://github.com/marcoschwartz/LiquidCrystal_I2C -
 - https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
