@@ -14,3 +14,8 @@ If display still does not works, try replacing the I2C lcd library (delete the o
 
 # Wiring
 ![](https://i.snag.gy/rnJHX3.jpg)
+
+- Uno, Ethernet, Nano : A4 (SDA), A5 (SCL)
+- Mega2560 : 20 (SDA), 21 (SCL)
+- Leonardo : 2 (SDA), 3 (SCL)
+- Due : 20 (SDA), 21 (SCL), SDA1, SCL1
