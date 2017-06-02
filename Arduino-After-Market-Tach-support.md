@@ -10,7 +10,7 @@
 
 # Wiring 
 
-![](https://i.snag.gy/VE4UBL.jpg)
+![](https://i.snag.gy/KQBVnb.jpg)
 
 # Arduino configuration
 
