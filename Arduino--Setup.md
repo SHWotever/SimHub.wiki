@@ -10,29 +10,35 @@ Lot of setups should work stock with the arduino usb powering but you may need t
 - Connect the ground to the arduino ground and components
 - Connect the 5V of your power supply to all the components. **Don't connect the 5v to the arduino 5V.**
 
-# Arduino IDE preparation
-
-- Download arduino IDE : https://www.arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.zip (1.6.3 recommanded) 
-- Unzip arduno IDE
-- Go into `C:\Program Files (x86)\SimHub\_Addons\Arduino`
-- Copy the content of the libraries folder `C:\Program Files (x86)\SimHub\_Addons\Arduino\Libraries` into your arduino libraries folder
 
 # Sketch configuration
-- Go into `C:\Program Files (x86)\SimHub\_Addons\Arduino\DisplayClientV2\SetupAssistant`
-- Open TemplateFiller.exe
+Open arduino setup tool, when it asks for Arduino IDE download press OK, a window will open to donwlaad the required arduino componenents
 
-![](https://i.snag.gy/E56If1.jpg)
+- Open arduino setup tool
+
+![](https://i.snag.gy/x1R4w0.jpg)
+
+-  When it asks for Arduino IDE download press OK
+
+![](https://i.snag.gy/OqXhTE.jpg)
+
+- The tool is now ready !
+
+![](https://i.snag.gy/KB7wan.jpg)
 
 - Give a unique name to your arduino (it is required to give SimHub ability to support multiple arduinos)
 
-![](https://i.snag.gy/jhKkEI.jpg)
+![](https://i.snag.gy/EK2vYW.jpg)
 
 - Enable all the features you want. For instance if you want to enable two TM1638 modules set `2` in the tm1638 enabled module
 
 **All the used pins must be unique, the setup defaults can reuse some pins between features (there are not enough pins to fit all the combinations), please change be pins to ensure that the used pins are unique**
 
-- Save the configured sketch by pressing on `Save sketch`
-- Optional but recommended : Save current setup by clicking on `Save profile` for later modifications
-- Open your arduino IDE previously configured and open the sketch : `C:\Program Files (x86)\SimHub\_Addons\Arduino\DisplayClientV2\DisplayClientV2.ino`
+- Select your arduino comport and board and click "upload to arduino"
+
+![](https://i.snag.gy/hVMWfY.jpg)
+
+- Optional but recommended : Save current setup with `Profile\Save profile` menu for later modifications
+- You can now close the setup tool.
 
 
