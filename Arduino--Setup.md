@@ -12,7 +12,7 @@ Lot of setups should work stock with the arduino usb powering but you may need t
 
 
 # Sketch configuration
-Open arduino setup tool, when it asks for Arduino IDE download press OK, a window will open to donwlaad the required arduino componenents
+Open arduino setup tool, when it asks for Arduino IDE download press OK, a window will open to download the required arduino componenents
 
 - Open arduino setup tool
 
