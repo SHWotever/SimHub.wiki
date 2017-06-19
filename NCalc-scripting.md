@@ -83,6 +83,16 @@ exemple :
 value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
 ```
 
+##### `changed(delay, value)`
+Returns true after a value change, delay is configured by `blinkdelay` (in milliseconds), else always returns false. 
+
+exemple : 
+```ini
+...
+value=if(changed(750,[DataCorePlugin.GameData.NewData.Gear]),'['+[DataCorePlugin.GameData.NewData.Gear]+']', format([DataCorePlugin.GameData.NewData.SpeedKmh],'0'))
+```
+Will return the current gear after a gear change otherwise the current speed
+
 ##### `progress(startvalue, endvalue, currentvalue, [steps])`
 
 returns a value from 0 to 100, the steps parameter allows to create steps 
