@@ -186,8 +186,7 @@ Exports a new event available for events mapping
 
 Syntax :
 * name : NCalc expression of the event name to export, they 
-* trigger : NCalc expression of the trigger (must be boolean), event will only be triggered when value goes from true to false
-
+* trigger : NCalc expression of the trigger (must be boolean), event will only be triggered when value goes from false to true 
 Exemple : 
 ```ini
 [ExportEvent]
