@@ -1,6 +1,6 @@
 ## Script file
 
-Create a new `ini` file in  `NCalcScripts` folder it will automatically loaded at ACHub startup
+Create a new `ini` file in  `NCalcScripts` folder it will automatically loaded at SimHub startup
 
 ## Script structure and execution
 
