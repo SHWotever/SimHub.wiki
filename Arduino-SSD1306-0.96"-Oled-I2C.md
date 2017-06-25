@@ -2,6 +2,10 @@
 
 Only the 0.96" display has been tested, others may not be supported
 
+# Restrictions
+
+Actually only one oled display is supported. On multiple usb they will be replicated accross the devices and will show the same data.
+
 # Wiring
 ![](https://cdn.pbrd.co/images/1lG0nAX5Z.png)
 
