@@ -93,6 +93,26 @@ value=if(changed(750,[DataCorePlugin.GameData.NewData.Gear]),'['+[DataCorePlugin
 ```
 Will return the current gear after a gear change otherwise the current speed
 
+##### `isincreasing(delay, value)`
+Returns true after a value increase, delay is configured by `delay` (in milliseconds), else always returns false. 
+
+exemple : 
+```ini
+...
+value=isincreasing(500,round([DataCorePlugin.GameData.NewData.SpeedKmh],0))
+```
+Will return true for 500 ms after a raising speed
+
+##### `isdecreasing(delay, value)`
+Returns true after a value decrease, delay is configured by `delay` (in milliseconds), else always returns false. 
+
+exemple : 
+```ini
+...
+value=isdecreasing(500,round([DataCorePlugin.GameData.NewData.SpeedKmh],0))
+```
+Will return true for 500 ms after a lowering speed
+
 ##### `progress(startvalue, endvalue, currentvalue, [steps])`
 
 returns a value from 0 to 100, the steps parameter allows to create steps 
