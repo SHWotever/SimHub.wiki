@@ -21,7 +21,9 @@ If somehow the game connection does not works here a review list :
 
 ### Codemasters Games
 
-- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. 
+- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. If required you can change SimHub Codemasters UDP port in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
+
+![](https://i.snag.gy/uSVB39.jpg)
 
 ### Project CARS 
 
