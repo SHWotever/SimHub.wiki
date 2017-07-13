@@ -43,3 +43,8 @@ If somehow the game connection does not works here a review list :
 
 - Make sure you have a SDK warning at ATS/ETS2 startup
 - Install C++ redistrubuable for VS2012 x64 : https://download.microsoft.com/download/D/3/B/D3B72629-7D95-49ED-A4EC-7FF105754124/VSU4/vcredist_x64.exe
+### ETS2 / ATS
+
+- Make sure you have a SDK warning at ATS/ETS2 startup
+- Install C++ redistrubuable for VS2012 x64 : https://download.microsoft.com/download/D/3/B/D3B72629-7D95-49ED-A4EC-7FF105754124/VSU4/vcredist_x64.exe
+- Some other telemetry apps use a fork of the original telemetry plugin, sadly they are not compatible with the one used with Simhub, please remove them to make SimHub works.
