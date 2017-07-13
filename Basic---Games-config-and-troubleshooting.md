@@ -1,0 +1,30 @@
+# Configure games
+
+When a game requires configuration you will find instructions directly accessible from SimHub : 
+
+![](https://i.snag.gy/UIgsju.jpg)
+
+# Games troubleshooting
+
+If somehow the game connection does not works here a review list :
+
+- Does your game is legal ? If not it's probably why SimHub won't work. Steam shop is a good way to solve this ...
+- Try to reboot your computer
+- Try to run SimHub as administrator.
+
+## Game specific troubleshooting
+
+### Assetto corsa
+
+- Some mods may mess up AC shared memory, please try first official AC tracks and cars
+- Some Alternate launchers such as Content Manager, runs AC as administrator, please run SimHub as administrator in this case
+
+### Codemasters Games
+
+- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. 
+
+### Project CARS 
+
+- Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info, you can disable PCARS UDP telemetry reading from SimHub in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
+
+![](https://i.snag.gy/nEjwC9.jpg)
