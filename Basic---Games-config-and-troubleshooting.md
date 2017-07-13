@@ -28,3 +28,7 @@ If somehow the game connection does not works here a review list :
 - Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info, you can disable PCARS UDP telemetry reading from SimHub in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
 
 ![](https://i.snag.gy/nEjwC9.jpg)
+
+### RFactor 2
+
+- If you have some problems with opponnents data displaying instead of you own data (Dash displaying speed from opponent for instance) makes sure that you are running to the latest plugin version coming from SimHub.
