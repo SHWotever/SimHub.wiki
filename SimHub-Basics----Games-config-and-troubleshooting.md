@@ -32,3 +32,7 @@ If somehow the game connection does not works here a review list :
 ### RFactor 2
 
 - If you have some problems with opponnents data displaying instead of you own data (Dash displaying speed from opponent for instance) makes sure that you are running to the latest plugin version coming from SimHub.
+
+### Dirt 3 
+
+- Telemetry only works on DIRT 3 GFWL edition, Codemasters broke it in the new steam edition
