@@ -4,6 +4,8 @@
 
 # Arduino Support
 
+![](https://i.snag.gy/jH9tAk.jpg)
+
 - [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
 - TM1638
 - TM1637
