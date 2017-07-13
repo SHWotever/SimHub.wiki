@@ -56,7 +56,7 @@ Add a mp3 file to the `Sounds` folder, restart SimHub, you can now map events or
 
 ## Shell Plugin
 
-_`Shell Plugin` allows to add_ actions in SimHub pointing to anything which can be started by windows.
+`Shell Plugin` allows to add actions in SimHub pointing to anything which can be started by windows.
 
 Examples : 
 - Shortcut to a program
