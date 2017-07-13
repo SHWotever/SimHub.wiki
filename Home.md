@@ -1,6 +1,6 @@
 # Supported games and data
 
-- [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Basic---Games-config-and-troubleshooting)
+- [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 
 # Arduino Support
 
