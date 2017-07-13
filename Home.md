@@ -1,5 +1,7 @@
 # SimHub Manual
 
+- [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Basic---Games-config-and-troubleshooting)
+
 # Arduino Support
 
 - [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
