@@ -27,19 +27,7 @@
 
 # Additional plugins
 
-## Shell Plugin
 
-_`Shell Plugin` allows to add_ actions in SimHub pointing to anything which can be started by windows.
-
-Examples : 
-- Shortcut to a program
-- Batch files
-- AutoHotKey scripts
-- ... much more ...
- 
-To add en entry copy it in the `ShellMacros` folder of SimHub, then restart SimHub, the new actions will be available in input and event mappings
-
-![](https://i.snag.gy/xMSuNW.jpg)
 
 ## Joystick plugin
 
@@ -64,3 +52,18 @@ Audio control plugin provides ability to get audio data from the current sound c
 Add a mp3 file to the `Sounds` folder, restart SimHub, you can now map events or inputs to `AudioControlPlugin.Play_XXX`
 
 ![](https://i.snag.gy/EZrltY.jpg)
+
+
+## Shell Plugin
+
+_`Shell Plugin` allows to add_ actions in SimHub pointing to anything which can be started by windows.
+
+Examples : 
+- Shortcut to a program
+- Batch files
+- AutoHotKey scripts
+- ... much more ...
+ 
+To add en entry copy it in the `ShellMacros` folder of SimHub, then restart SimHub, the new actions will be available in input and event mappings
+
+![](https://i.snag.gy/xMSuNW.jpg)
