@@ -39,7 +39,7 @@ When enabled you can use your device to trigger actions in SimHub (ie : changing
 
 ## Audio Control Plugin
 
-_The `Audio Control Plugin` must be activated prior to it's utilization_
+_The `Audio Control Plugin` must be activated n the settings panel prior to it's utilization_
 
 Audio control plugin provides ability to get audio data from the current sound card, audio peak and simple FFT data (frequency data). It also allows to trigger a sound using SimHub events mappings
 
@@ -67,3 +67,7 @@ Examples :
 To add en entry copy it in the `ShellMacros` folder of SimHub, then restart SimHub, the new actions will be available in input and event mappings
 
 ![](https://i.snag.gy/xMSuNW.jpg)
+
+## Keyboard Emulator Plugin
+
+_The `Keyboard Emulator Plugin` must be activated n the settings panel prior to it's utilization_
