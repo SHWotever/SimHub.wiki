@@ -1,4 +1,4 @@
-# SimHub Manual
+# Supported games
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Basic---Games-config-and-troubleshooting)
 
