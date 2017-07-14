@@ -29,7 +29,7 @@ When you click on the binding button the binding editor will open :
 
 # Result formatting 
 
-The data coming from the game or as a result of a computation may not display properly. You may want to format it.
+The data coming from the game or as a result of a formula may not display properly. You may want to format it.
 There is differents formats strings depending of the data types.
 - Numbers : 
 
