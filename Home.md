@@ -26,6 +26,7 @@
 
 - [Introduction](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio)
 - [Tutorial](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Creation-Tutorial)
+- [DashStudio Bindings](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Bindings)
 - [Keyboard Shortcuts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio-Designer-Shortcuts)
 
 
