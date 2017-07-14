@@ -1,14 +1,31 @@
 Dash Studio offers a way to change dynamically any property of a component when a dash is running.
 
-# Binding editor and binding status
+# Binding Button and binding status
 
 Basically you can makes dynamic any component property offering a `fx` (function) button in the property grid :
 
 ![](https://i.snag.gy/cguzwx.jpg)
 
-The binding buttons appears in two colours : 
+The binding buttons appears in two colours defining the binding status of the property : 
 * `Gray` : Notifies when a binding is defined on the property, **the value will not change** when the dash is running
 * `Green` : Notifies when a binding is defined on the property, **the value will change** when the dash is running using the binding formula when the dash is running
+
+# Binding Editor overview
+
+When you click on the binding button the binding editor will open :
+![](https://i.snag.gy/bct048.jpg)
+
+1. `Binding mode` :
+    - None : No binding, The property will be "static" (gray)
+    - Formula : Define a binding. The property will be "dynamic" (green)
+2. `Ncalc Formula` : You define here the formula which will get evaluated when the dash is running.
+3. `Insert function` : Opens a ncalc function reference library
+4. `Insert property` : Opens the available properties list, default display mode will hide game specific properties,check `Show game specific properties` to show them.
+5. `Result format` *: , Allows to define a format string compliant with the .net framework strings. Some common formats are suggested in the dropdown list.   
+6. `Raw Result` : Will show the result (or errors) of the ncalc formula.
+7. `Formatted result` *: (only available when the target component property is a text property), Allows to preview the result after formatting.
+
+*Only available when the target component property is a text property
 
 # Bindings refresh rate
 
