@@ -21,11 +21,25 @@ When you click on the binding button the binding editor will open :
 2. `Ncalc Formula` : You define here the formula which will get evaluated when the dash is running.
 3. `Insert function` : Opens a ncalc function reference library
 4. `Insert property` : Opens the available properties list, default display mode will hide game specific properties,check `Show game specific properties` to show them.
-5. `Result format` *: Allows to define a format string compliant with the .net framework strings. Some common formats are suggested in the dropdown list.   
+5. `Result format` *: Allows to define a format string compliant with the .net framework strings. Some common formats are suggested in the dropdown list. See "Result formatting" for detailed informations  
 6. `Raw Result` : Will show the result (or errors) of the ncalc formula.
 7. `Formatted result` *:  Allows to preview the result after formatting.
 
 *Only available when the target component property is a text property
+
+# Result formatting 
+
+The data coming from the game or as a result of a computation may not display properly. You may want to format it.
+There is differents formats strings depending of the data types.
+- Numbers : 
+| Format string  | Result        |
+| -------------- | ------------- |
+|0	| 123(default)|
+|0.000	|123.457|
+|00000	|00123|
+|0000.0000|	0123.4568|
+|#,#.00	|1,234.46|
+|#.########	|123.45678|
 
 # Bindings refresh rate
 
