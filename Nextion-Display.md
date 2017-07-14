@@ -121,7 +121,7 @@ newlap=virtmessage
 # Add a new dynamic component 
 ## In nextion editor
 
-**Always set `vscope` to `global`**
+**Always set `vscope` to `global`, components and pages names must be in lower case**
 
 ![](PastedPicture-2016-04-22-09-07-41.jpg)
 
