@@ -32,14 +32,15 @@ When you click on the binding button the binding editor will open :
 The data coming from the game or as a result of a computation may not display properly. You may want to format it.
 There is differents formats strings depending of the data types.
 - Numbers : 
+
 | Format string  | Result        |
 | -------------- | ------------- |
-|0	| 123(default)|
-|0.000	|123.457|
-|00000	|00123|
-|0000.0000|	0123.4568|
-|#,#.00	|1,234.46|
-|#.########	|123.45678|
+| 0	| 123 |
+| 0.00	| 123.45 |
+| 00000	| 00123 |
+| 0000.0000|	0123.4568 |
+| #,#.00	| 1,234.46 |
+| #.########	| 123.45678 |
 
 # Bindings refresh rate
 
