@@ -80,3 +80,14 @@ We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000
 The result will now be 2 for `1 646 RPM`
 
 > But captain ! Why I don't get `1` ? i got `2` instead !
+
+Indeed `round` will round to the closest integer.
+
+Let's change that.
+
+```
+Truncate([DataCorePlugin.GameData.NewData.Rpms] / 1000)
+```
+
+We have replaced the `round` function by `truncate` which only keeps the integer part of the value.
+The result will now be 1 for `1 646 RPM`
