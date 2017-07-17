@@ -59,7 +59,7 @@ The formula is self-explonary.
 
 > But captain ! Why I don't get `1` ? i got `1.646` instead !
 
-Indeed if the rpm was `1646`, the correct result is `1.646`
+Indeed if the rpm was `1 646`, the correct result is indeed `1.646`
 
 We have now two ways to fix this :
 * Rounding
@@ -77,6 +77,6 @@ Round([DataCorePlugin.GameData.NewData.Rpms] / 1000, 0)
 ```
 We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters have surrounding 
 
-The result will now be 2 for `1.646 RPM`
+The result will now be 2 for `1 646 RPM`
 
 > But captain ! Why I don't get `1` ? i got `2` instead !
