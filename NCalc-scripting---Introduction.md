@@ -4,7 +4,7 @@ Ncalc is used into Simhub as a calculation engine. It's used to create some uniq
 
 It's not easy to let the game run while you are trying to make a proper formula. SimHub offers a "replay" feature : 
 
-The record / Replay is acessible in the top of the window : 
+The record / Replay is accessible in the top of the window : 
 
 ![](https://i.imgur.com/DTL6HOf.png)
 
@@ -48,7 +48,7 @@ Congratulation you have made your first ncalc formula !
 
 # I love the maths, do you ?
 
-Now that we know how to insert a property let's do some basic maths. or instance we want do get RPMs at the "K" format (1 for 1000RPM) We need to divide the rpm by 1000. 
+Now that we know how to insert a property let's do some basic maths. For instance we want do get RPMs at the "K" format (1 for 1000RPM). We need to divide the rpm by 1000. 
 
 Here is the result formula 
 ```
@@ -75,7 +75,7 @@ NCalc Offers a set of functions, lets use them to round it.
 ```
 Round([DataCorePlugin.GameData.NewData.Rpms] / 1000, 0)
 ```
-We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters are surrounded by `(` and `)`
+We ask the 'Round' function to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters are surrounded by `(` and `)`
 
 The result will now be 2 for `1 646 RPM`
 
