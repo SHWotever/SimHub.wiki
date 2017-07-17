@@ -75,7 +75,7 @@ NCalc Offers a set of functions, lets use them to round it.
 ```
 Round([DataCorePlugin.GameData.NewData.Rpms] / 1000, 0)
 ```
-We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters have surrounding 
+We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters are surrounded by `(` and `)`
 
 The result will now be 2 for `1 646 RPM`
 
