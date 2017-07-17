@@ -24,7 +24,9 @@ The editor can be accessed for some easy formula testing from the properties lis
 
 # Ncalc References
 
-*  (https://ncalc.codeplex.com/wikipage?title=operators&referringTitle=Home) 
+* [Value types](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Language-basics#values)
+* [Operators](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Language-basics#operators)
+* [SimHub additionnal Functions](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting#additional-ncalc-functions)
 
 # Getting the speed, where all begins.
 
@@ -46,7 +48,35 @@ Congratulation you have made your first ncalc formula !
 
 # I love the maths, do you ?
 
-Ncalc offers you a way to do some maths, 
+Now that we know how to insert a property let's do some basic maths. or instance we want do get RPMs at the "K" format (1 for 1000RPM) We need to divide the rpm by 1000. 
 
-You can follow
+Here is the result formula 
+```
+[DataCorePlugin.GameData.NewData.Rpms] / 1000
+``` 
 
+The formula is self-explonary. 
+
+> But captain ! Why I don't get `1` ? i got `1.646` instead !
+
+Indeed if the rpm was `1646`, the correct result is `1.646`
+
+We have now two ways to fix this :
+* Rounding
+* Truncating
+
+NCalc Offers a set of functions, lets use them to round it.
+
+* Click on Insert function and double click on 'Round'
+
+![](https://i.imgur.com/nRycc3N.png)
+
+* Then modify the formula according to this 
+```
+Round([DataCorePlugin.GameData.NewData.Rpms] / 1000, 0)
+```
+We ask the 'Round' fuction to use `[DataCorePlugin.GameData.NewData.Rpms] / 1000` as a value and `0` as the rounding point, the function "parameters" are separated by a "," and all the a parameters have surrounding 
+
+The result will now be 2 for `1.646 RPM`
+
+> But captain ! Why I don't get `1` ? i got `2` instead !
