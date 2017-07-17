@@ -48,7 +48,7 @@ Congratulation you have made your first ncalc formula !
 
 # I love the maths, do you ?
 
-Now that we know how to insert a property let's do some basic maths. For instance we want do get RPMs at the "K" format (1 for 1000RPM). We need to divide the rpm by 1000. 
+Now that we know how to insert a property let's do some basic maths. For instance we want to get RPMs at the "K" format (1 for 1000RPM). We need to divide the rpm by 1000. 
 
 Here is the result formula 
 ```
