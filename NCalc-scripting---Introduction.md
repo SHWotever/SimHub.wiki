@@ -107,7 +107,24 @@ In the visible property open the binding editor and type
 
 Raw result will now show `True` or `False` which means that the result of your formula is a `boolean`
 
+## Showing the gear when the gear has changed otherwise the speed
 
+We can combine one or more of the previous concepts to create some combined displays.
+Let's say that we only have a tm1637  with only 4 characters available. So we want it to display our current gear when we change it otherwise the speed. 
 
+For this we will use the `changed` function who returns `true` for a defined amount of time. We will also use the 'if' function allowing to switch between two values depending of a `boolean` result
+
+```
+if(changed(500, [DataCorePlugin.GameData.NewData.Gear]),'[' + [DataCorePlugin.GameData.NewData.Gear] + ']', truncate([DataCorePlugin.GameData.NewData.SpeedLocal]))
+```
+
+Lets explain that miracle
+
+* 'if' 
+    * The value of  [DataCorePlugin.GameData.NewData.Gear] has changed during the last 500 ms (changed function)
+* Then return
+    * '[' + [DataCorePlugin.GameData.NewData.Gear] + ']' : which will return the gear like this '[4]'
+* Else return 
+    * truncate([DataCorePlugin.GameData.NewData.SpeedLocal]) : the truncated speed (with no decimal part)
 
 
