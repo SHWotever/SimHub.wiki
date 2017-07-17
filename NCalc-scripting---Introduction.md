@@ -91,3 +91,23 @@ Truncate([DataCorePlugin.GameData.NewData.Rpms] / 1000)
 
 We have replaced the `round` function by `truncate` which only keeps the integer part of the value.
 The result will now be 1 for `1 646 RPM`
+
+# Lets play with logical operators.
+
+We've just seen how to manipulate numbers, Ncalc offers ways to manipulate boolean values. Boolean are a kind of values representing `true `or `false` this kind of value is used in the "visible" properties of the DashStudio componenents for instance.
+
+## Showing a text when the speed goes over 200KMH
+In the visible property open the binding editor and type 
+
+```
+[DataCorePlugin.GameData.NewData.FilteredSpeedLocal] > 100
+```
+
+![](https://i.imgur.com/bVWr6sD.png)
+
+Raw result will now show `True` or `False` which means that the result of your formula is a `boolean`
+
+
+
+
+
