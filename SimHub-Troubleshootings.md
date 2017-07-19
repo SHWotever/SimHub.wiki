@@ -5,7 +5,7 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 * Make sure to have the .net Framework installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
 * Make sure the your system is up to date (Windows seven must have at least the SP1 update)
 
-# SimHub won't work Anymore 
+# SimHub won't work anymore 
 
 Please follow these guides in the order they are ordered and must be executed in the given order
 
@@ -18,7 +18,7 @@ Please follow these guides in the order they are ordered and must be executed in
 - Reinstall SimHub
 - Try to start Simhub
 
-## User settings reset 
+## Local User settings reset 
 
 You will only lose a few user settings such as "license activation" or "start minimized"
 
@@ -29,4 +29,8 @@ You will only lose a few user settings such as "license activation" or "start mi
 * Delete the `SimHubWpf` Folder
 
 ![](https://i.imgur.com/FA5NZrc.png)
-* Try to start Sim!hub
+* Try to restart SimHub
+
+## Full reset
+
+
