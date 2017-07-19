@@ -44,4 +44,4 @@ You will only lose a few user settings such as "license activation" or "start mi
 
 ## Discord Help
 
-Oh oh ... You tried everything behind with no success ? You can still join the Discord Channel for additionnal help : https://discord.gg/Ph2gFy
+Oh oh ... You tried everything above with no success ? You can still join the Discord Channel for additionnal help : https://discord.gg/Ph2gFy
