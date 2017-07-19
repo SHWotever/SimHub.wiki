@@ -1,6 +1,6 @@
 If Somehow SimHub won't work anymore or does not start here is a list of instructions which should solve the problem.
 
-# SimHub never started
+# SimHub never started or the Arduino setup tool crashes
 
 * Make sure to have the .net Framework installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
 * Make sure the your system is up to date (Windows seven must have at least the SP1 update)
@@ -44,4 +44,4 @@ You will only lose a few user settings such as "license activation" or "start mi
 
 ## Discord Help
 
-Oh oh ... You tried everything above with no success ? You can still join the Discord Channel for additionnal help : https://discord.gg/Ph2gFy
+Oh oh ... You tried everything above with no success ? You can still join the Discord Channel for additional help : https://discord.gg/Ph2gFy
