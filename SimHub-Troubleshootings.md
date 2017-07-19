@@ -33,4 +33,15 @@ You will only lose a few user settings such as "license activation" or "start mi
 
 ## Full reset
 
+- Uninstall simhub
+- Go to "C:\Program Files (x86)\SimHub" and make a copy of all the subfolders (they contains all your display configuration/lap history ...)
 
+![](https://i.imgur.com/khcXbEu.png)
+
+- Delete everything included the subfolders
+- Reinstall SimHub
+- Try to start Simhub
+
+## Discord Help
+
+Oh oh ... You tried everything behind with no success ? You can still join the Discord Channel for additionnal help : https://discord.gg/Ph2gFy
