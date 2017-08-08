@@ -15,6 +15,7 @@ RX => TX
 TX => RX
 ```
 
+> **Warning ! Trap inside ! Take care, TX goes to RX**
 
 # Template structure
 
