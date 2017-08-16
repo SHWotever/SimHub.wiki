@@ -27,6 +27,24 @@ If somehow the game connection does not works here a review list :
 
 ![](https://i.snag.gy/uSVB39.jpg)
 
+#### Samples config 
+
+- Dirt 4
+
+![](https://i.imgur.com/B9DowSF.png)
+
+- Dirt Rally
+
+![](https://i.imgur.com/bWSOAys.png)
+
+- F1 2015
+
+![](https://i.imgur.com/rYvX2v9.png)
+
+- F1 2016
+
+![](https://i.imgur.com/KPiivad.png)
+
 ### Project CARS 
 
 - Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info, you can disable PCARS UDP telemetry reading from SimHub in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
