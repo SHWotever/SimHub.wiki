@@ -16,7 +16,7 @@ The custom protocol is only available in multiple usb mode to ensure the message
 
 ## Arduino side
 
-On the arduino side, the custom message handler can ben found at the end of the sketch
+On the arduino side, the custom message handler can be found at the end of the sketch
 
 ![](https://i.imgur.com/vE0SDFl.png)
 
