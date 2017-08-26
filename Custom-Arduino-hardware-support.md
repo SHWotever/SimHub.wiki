@@ -26,7 +26,7 @@ On the arduino side, the custom message handler can be found at the end of the s
 
 * The message is sent as a string and ends with a new line (\n, added by simhub automatically). it can contains anything except '\n'
 * Empty messages are never sent
-* The message is sent only when the text is sent
+* The message is sent only when it changes
 
 # Custom message example
 
