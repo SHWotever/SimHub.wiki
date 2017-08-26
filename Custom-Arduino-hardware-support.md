@@ -2,6 +2,8 @@
 
 Despite the out of box supported components you may want to implement your own hardware and/or logic, it's now possible to add custom message which will be received by the arduino
 
+This feature will be available from 5.4.1 version
+
 # Basics 
 
 ## Computer side
