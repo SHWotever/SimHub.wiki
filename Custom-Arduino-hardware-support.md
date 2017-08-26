@@ -18,6 +18,8 @@ On the arduino side, the custom message handler can ben found at the end of the 
 
 ![](https://i.imgur.com/vE0SDFl.png)
 
+**Don't forget to save your resulting sketch before any update or install of Simhub, the sketch would be overwritten with the latest SimHub version**
+
 ## Message format
 
 * The message is sent as a string and ends with a new line (\n, added by simhub automatically). it can contains anything except '\n'
