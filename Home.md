@@ -20,6 +20,7 @@
 - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-SSD1306-0.96%22-Oled-I2C)
 - [After Market Tach Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Tach-support)
 - [After Market Boost Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Boost-Gauge)
+- [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
 - [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/TroubleShoot-comport-conflicts)
 
 # Nextion Support
