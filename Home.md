@@ -11,7 +11,7 @@
 ![](https://i.snag.gy/jH9tAk.jpg)
 
 - [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
-- TM1638
+- [TM1638](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637
 - MAX7219/MAX7221 7 segment display 
 - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-MAX7219-Matrix-Wiring)
