@@ -1,4 +1,6 @@
 # Dual color model
+![](https://i.imgur.com/MF6fOVM.png)
+
 This model is the most easy to use, and can be daisy chained in a few seconds using the ribbon cable :
 
 to add another module you simply need to add an aditionnal strobe (stb wire connected from arduino to the first module.
