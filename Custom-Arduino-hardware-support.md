@@ -10,7 +10,7 @@ This feature will be available from 5.4.1 version
 
 The message is built around ncalc, you can specify a message formula, the arduino will receive it in text format, the message is sent when the value changes and when it's not empty (the empty messages are not sent).
 
-**The custom protocol is only available in multiple usb mode to ensure the message is sent to the correct arduino. (Multiple usb can be used on a single arduino)**
+**The custom protocol is only available in multiple usb mode. It's a measure to ensure the message is sent to the correct arduino. (Multiple usb can be used even on a single arduino)**
 
 ![](https://i.imgur.com/bYGoI1G.png)
 
