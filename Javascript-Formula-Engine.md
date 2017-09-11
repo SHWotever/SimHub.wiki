@@ -1,6 +1,6 @@
 SimHub now offers a full javascript engine as an alternative to the legacy NCALC engine.
 
-It relies on Jint (https://github.com/sebastienros/jint) The engine is full ECMAScript 5.1 compliant. 
+It relies on Jint (https://github.com/sebastienros/jint). The engine is full ECMAScript 5.1 compliant. 
 
 # Execution scope
 
