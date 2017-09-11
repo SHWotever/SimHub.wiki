@@ -50,8 +50,22 @@ Minvalue=0
 Maxvalue=100
 value=js:return $prop("SerialDashPlugin.ComputedRPMPercent");
 ```
-> Obviously ini file does not allow multiline js formulas, but you can add complex function using Common functions
+> Obviously ini file does not allow multiline scritps, but you can add complex function using [Common functions](#common-functions) and use them in the ini file
 
-# Your first js formula
+# Anatomy of a formula 
+
+All the formulas must return a result.
+
+# Accessing simhub properties (game datas)
+
+The function `$prop(propertyname)` allows you to access any SimHub property 
+
+
+
+
+# Your first Javascript formula
+
+# Get the speed
+
 
 
