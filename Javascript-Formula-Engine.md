@@ -50,7 +50,7 @@ Minvalue=0
 Maxvalue=100
 value=js:return $prop("SerialDashPlugin.ComputedRPMPercent");
 ```
-
+> Obviously ini file does not allow multiline js formulas, but you can add complex function using Common functions
 
 # Your first js formula
 
