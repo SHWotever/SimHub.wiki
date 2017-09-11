@@ -36,7 +36,7 @@ Simhub offers two types of formula :
 ![](https://i.imgur.com/pHGizZz.png)
 
 - Ini files, they are used for Nextion mappings or LCD templates
-Simply use the "js:" prefix in fort of your formula to specify the use of the JS engine :
+Simply use the "js:" prefix in front of your formula to specify the use of the JS engine :
 
 ```ini
 [Progressbar]
@@ -54,18 +54,35 @@ value=js:return $prop("SerialDashPlugin.ComputedRPMPercent");
 
 # Anatomy of a formula 
 
-All the formulas must return a result.
-
+All the formulas must return a result using the `return` keyword. If no result is given the result will be evaluated as 
+`null`
 # Accessing simhub properties (game datas)
 
 The function `$prop(propertyname)` allows you to access any SimHub property 
 
+# Your first Javascript formulas
 
+## Get the RPMS or a stalled text
+```javascript
+// Read the current rpm
+var rpm = $prop('DataCorePlugin.GameData.NewData.Rpms');
+// if rpm value is zero return "stalled" text
+if(rpm==0){
+	return "Stalled";
+}
+// Otherwise return the current rpm
+return format(rpm,"0");
+```
 
+## Get a text with all the race top 5 drivers names 
 
-# Your first Javascript formula
-
-# Get the speed
-
-
-
+```js
+var a = new Array();
+for(i=1;i<=5;i++){
+	var dn = drivername(i);
+	if(dn!=null){
+		a.push(dn);
+	}
+}
+return a.join(", ");
+```
