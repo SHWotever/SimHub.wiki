@@ -8,7 +8,7 @@ The formulas written are all executed separately in their own environment, it me
 
 The JS engine is reinitialized on the formula scope when any errors occurs with a 30s timeout between retries, please make sure to avoid any execution errors, all the errors are logged (inside the "log" folder).
 
-# Sotring data accross formula evaluations
+# Storing data accross formula evaluations
 
 The engine is not running inside a browser so common properties such as `window` or `document` does not exists,
 As an alternative you can use the root property to store data across calls for instance, here is an evaluation counter :
