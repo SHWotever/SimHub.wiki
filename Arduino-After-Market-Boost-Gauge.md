@@ -18,6 +18,10 @@ NB : If you don't use the default pin (D5) please ensure to use a PWM Pin.
 
 ![](https://i.snag.gy/1mdcTY.jpg)
 
+# Arduino Setup 
+
+See : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
+
 # Calibration
 
 Follow the steps given into arduino plugin :
