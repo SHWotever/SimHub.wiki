@@ -51,7 +51,7 @@ To show real rpm from 3000 to car max rpm on the tachometer using the full range
 
 - Using a multimeter : 
    - Measure your power source, you should read 12v, if not change your power source
-   ![](https://i.imgur.com/SdLZMTy.png)
+   ![](https://i.imgur.com/VFdZWvI.png)
 
    - Measure the arduino output signal, you should read 2.5 to 3.0V when SimHub "test max" is activated in the tach configuration, if not check your arduino configuration
    ![](https://i.imgur.com/jR2GrTH.png)
