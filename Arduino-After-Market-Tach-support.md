@@ -45,7 +45,24 @@ To show real rpm from 3000 to car max rpm on the tachometer using the full range
 
 ![](https://i.snag.gy/TRJ4gF.jpg)
 
+# Troubleshooting
+
+- Make sure you have configured the sketch 
+
+- Using a multimeter : 
+   - Measure your power source, you should read 12v, if not change your power source
+   ![](https://i.imgur.com/SdLZMTy.png)
+
+   - Measure the arduino output signal, you should read 2.5 to 3.0V when SimHub "test max" is activated in the tach configuration, if not check your arduino configuration
+   ![](https://i.imgur.com/jR2GrTH.png)
+
+   - Measure tach signal, You should read someting like 2.5 3.0V when SimHub "test max" is activated in the tach configuration, if not check your wiring
+   ![](https://i.imgur.com/3syEwUr.png)
+
+
 # Side notes
 
 - Speed of the tachometer is highly related to the tachometer itself
 - Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
+
+
