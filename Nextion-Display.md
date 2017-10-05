@@ -18,7 +18,9 @@ TX => RX
 ```
 
 > **Warning ! Trap inside ! Take care, TX goes to RX**
-> Always make sure Simhub is closed before uploading.
+
+> **Always make sure Simhub is closed before uploading.**
+
 # Template structure
 
 Nextion template is made of three parts :
