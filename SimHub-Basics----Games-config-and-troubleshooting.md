@@ -45,6 +45,10 @@ If somehow the game connection does not works here a review list :
 
 ![](https://i.imgur.com/KPiivad.png)
 
+- Grid Autoport
+
+![](https://i.imgur.com/eRxwcLN.png)
+
 ### Project CARS 
 
 - Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info, you can disable PCARS UDP telemetry reading from SimHub in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
@@ -59,6 +63,7 @@ If somehow the game connection does not works here a review list :
 ### Dirt 3 
 
 - Telemetry only works on DIRT 3 GFWL edition, Codemasters broke it in the new steam edition
+
 
 ### ETS2 / ATS
 
