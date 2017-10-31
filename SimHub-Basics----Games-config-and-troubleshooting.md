@@ -10,7 +10,7 @@ If somehow the game connection does not works here a review list :
 
 - Does your game is legal ? If not it's probably why SimHub won't work. Steam shop is a good way to solve this ...
 - Try to reboot your computer
-- Try to run SimHub as administrator.
+- Try to run SimHub as administrator. You can configure SimHub to run as administrator in the Settings.
 
 ## Game specific troubleshooting
 
