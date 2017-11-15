@@ -3,6 +3,7 @@
 - Arduino UNO
 - Arduino NANO v3 (ATmega328)
 - Arduino MEGA
+- Arduino Micro (Some features such as Tachometer are not supported due to library incompatibility)
 
 # Powering considerations
 
