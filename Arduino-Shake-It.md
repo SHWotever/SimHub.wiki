@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=0UWmvRivmQg
+
 # Wiring 
 ## DK Motor shield (Or clone)
 Using the shield stacked on arduino UNO 
