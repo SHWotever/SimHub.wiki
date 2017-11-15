@@ -21,6 +21,36 @@ TX => RX
 
 > **Always make sure Simhub is closed before uploading.**
 
+# Wiring nextion through an Arduino Micro
+
+```
+MICRO => Nextion
+GND   =>   GND
+VCC   =>   5V
+RX1   =>   TX
+TX0   =>   RX
+```
+
+Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
+It offers the structure to add gamepad support, please not that it's just a sample with a single button and you must add your own logic.
+
+Upload to nextion will not work using the Itead nextion editor but Simhub offers an alternative uploader.
+
+- Build your template using the editor using the "compile" button : 
+
+![](https://i.imgur.com/wyhLz9Z.png)
+
+- Open build folder :
+
+![](https://i.imgur.com/IgpevCI.png)
+
+- double click on your template file :
+
+![](https://i.imgur.com/b1Wg9MB.png)
+
+- Choose your arduino  serial port and click on upload, you're ready ! 
+
+![](https://i.imgur.com/ek8O7h3.png)
 # Template structure
 
 Nextion template is made of three parts :
