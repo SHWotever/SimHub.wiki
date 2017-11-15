@@ -1,3 +1,5 @@
+Warning ! ShakeIt plugin is only available in beta state on, the discord server
+
 https://www.youtube.com/watch?v=0UWmvRivmQg
 
 # Wiring 
