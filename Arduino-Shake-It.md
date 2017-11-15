@@ -1,0 +1,17 @@
+# Wiring 
+## DK Motor shield (Or clone)
+Using the shield stacked on arduino UNO 
+![](https://i.imgur.com/mI3nq6n.png)
+
+> You can eventually push the power source up to 12v for more power ,at your own responsability
+
+##  Adafruit Motor Shield V2 (Or clone)
+Using an arduino UNO , 7v to 12v power source can be plugged on the arduino power plug
+![](https://i.imgur.com/JNRebZj.png)
+
+# Arduino setup
+
+- Enable the motor shields using the arduino setup tool 
+https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
+
+- Enable Shake It plugin in SimHub settings
