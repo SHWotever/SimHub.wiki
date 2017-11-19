@@ -29,6 +29,10 @@ If somehow the game connection does not works here a review list :
 
 #### Samples config 
 
+The config files can be found in : `{Documents}\MyGames\{GameName}\hardwaresettings\hardware_settings_config.xml`
+
+Exemple : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware_settings_config.xml`
+
 - Dirt 4
 
 ![](https://i.imgur.com/B9DowSF.png)
