@@ -4,6 +4,10 @@ Despite the out of box supported components you may want to implement your own h
 
 This feature will be available from 5.4.1 version
 
+# Warning
+
+Please understand that mods made using custom protocol are under your own responsibility and I can't give support for each specific cases.  
+
 # Basics 
 
 ## Computer side
