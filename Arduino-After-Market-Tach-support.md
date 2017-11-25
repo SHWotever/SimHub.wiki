@@ -1,5 +1,5 @@
 # Important notes - Please read before
-**- There are thousands tach models and copies of various quality available, they may or may not work correctly, please take it into consideration before buying parts.**
+- **There are thousands tach models and copies of various quality available, they may or may not work correctly, please take it into consideration before buying parts.**
 - Speed of the tachometer is highly related to the tachometer itself
 - Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
 
