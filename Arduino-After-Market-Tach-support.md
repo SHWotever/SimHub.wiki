@@ -1,3 +1,8 @@
+# Important notes - Please read before
+**- There are thousands tach models and copies of various quality available, they may or may not work correctly, please take it into consideration before buying parts.**
+- Speed of the tachometer is highly related to the tachometer itself
+- Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
+
 # Components
 
 - After market tachometer
@@ -59,10 +64,5 @@ To show real rpm from 3000 to car max rpm on the tachometer using the full range
    - Measure tach signal, You should read someting like 2.5 3.0V when SimHub "test max" is activated in the tach configuration, if not check your wiring
    ![](https://i.imgur.com/3syEwUr.png)
 
-
-# Side notes
-
-- Speed of the tachometer is highly related to the tachometer itself
-- Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
 
 
