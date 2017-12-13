@@ -17,7 +17,7 @@ Open arduino setup tool, when it asks for Arduino IDE download press OK, a windo
 
 - Open arduino setup tool
 
-![](https://i.snag.gy/x1R4w0.jpg)
+![](https://i.imgur.com/wK0ntcq.png)
 
 -  When it asks for Arduino IDE download press OK
 
