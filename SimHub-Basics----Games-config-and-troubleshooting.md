@@ -2,7 +2,7 @@
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
 
-![](https://i.snag.gy/UIgsju.jpg)
+![](https://i.imgur.com/wy7wzSC.png)
 
 # Games troubleshooting
 
