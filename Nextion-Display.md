@@ -106,28 +106,30 @@ In nextion editor All pages must have in `Preinitialize event` the `sendme` inst
 
 ![](PastedPicture-2016-04-22-08-36-36.jpg)
 
-# Hide page
-You can add a page in order to show it only when binded to `events` or `inputs`
+# Pages roles
+You can set the role of each page by adding the pagesroles section
+- skip means that simhub won't cycle on it (when using cycling actions)
+- ingame means that simhub will cycle on the page when in game
+- idle means that simhub will cycle on the page when idle
 
-Just add to the `skippedpages` section the page
 
 Syntax :
 
 ```ini
-; Ignore these pages from SimHub rotation
-[skippedpages]
-{pagename}=skip
+[pagesroles]
+{pagename}={role1}[,{role2}]
 ```
 
 Exemple
 ```ini
-; Ignore these pages from SimHub rotation
-[skippedpages]
-printer=skip
-system=skip 
-virtmessage=skip
+[pagesroles]
+idle=idle
+printer=idle
+system=idle,skip 
+homealt=ingame
+laphistory=ingame
+telemetry=ingame
 ```
-
 
 # Create virtual pages 
 
