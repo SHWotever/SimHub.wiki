@@ -66,8 +66,12 @@ Exemple : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 
 ### Dirt 3 
 
-- Telemetry only works on DIRT 3 GFWL edition, Codemasters broke it in the new steam edition
+- Telemetry only works natively on DIRT 3 GFWL edition
 
+Dirt 3 Complete Edition telemetry is broken and may crash at the beginning or the end of the race :
+Thanks to RoccoC a fix is available here : 
+Fix page : https://github.com/RoccoC/DiRTTelemetryErrorFix
+download link : https://github.com/RoccoC/DiRTTelemetryErrorFix/raw/master/bin/DiRTTelemetryErrorFix_Release.zip
 
 ### ETS2 / ATS
 
