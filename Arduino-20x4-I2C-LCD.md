@@ -1,6 +1,6 @@
 ![](http://img.dxcdn.com/productimages/sku_138611_1_small.jpg)
 
-**Warning, this LCD comes with various chip even from DX, please take into consideration that SimHub may not support it out of box**
+### **Warning, this LCD comes with various chip even from DX, please take into consideration that SimHub may not support it out of box**
 
 Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
