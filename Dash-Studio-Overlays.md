@@ -9,6 +9,6 @@ Make sure to set your game in windowed or borderless windowed mode, vsync is str
 # Performances
 
 SimHub overlays are not a d3d graphic hook, it's a series of borderless windows, shown over the game in these conditions the result can vary a lot.
-- Performances will vary a lot depending off the game settings. Make sure to enable vsync when possible.
+- Performances will vary a lot depending of the game settings. Make sure to enable vsync when possible.
 - Reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 - Try to enable the HTML rending mode of simhub (accessible by clicking on "more" on each overlay)
