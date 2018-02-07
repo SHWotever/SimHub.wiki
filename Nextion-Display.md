@@ -1,6 +1,7 @@
 # WARNING !
 
 Unfair sellers sells a chenese version of the nextion, these are branded TJCxxxxx, they are not supported by the nextion editor and would be useless with SimHub, make sure to buy a real nextion (model starting with NXTxxxx)
+
 ![](https://i.snag.gy/8jrkBY.jpg)
 
 # Wiring nextion display
