@@ -6,6 +6,13 @@
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 
+Thanks to @The Iron Wolf for it's amazing job on RF2 plugin : https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin
+
+Thanks to nlhans and funbit for ETS2/ATS plugin : https://github.com/Funbit/ets2-telemetry-server / https://github.com/nlhans/ets2-sdk-plugin
+
+Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorSharedMemoryMap
+
+
 # Arduino Support
 
 ![](https://i.snag.gy/jH9tAk.jpg)
