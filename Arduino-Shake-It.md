@@ -5,6 +5,9 @@ https://www.youtube.com/watch?v=0UWmvRivmQg
 # Wiring 
 
 ##  Adafruit Motor Shield V2 (Or clone)
+
+This is the recommended board
+
 Using an arduino UNO , 7v to 12v power source can be plugged on the arduino power plug
 ![](https://i.imgur.com/JNRebZj.png)
 
