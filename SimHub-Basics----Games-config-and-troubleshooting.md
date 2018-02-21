@@ -1,3 +1,7 @@
+# Where to download 
+
+You can download latest version of SimHub Here : http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/
+
 # Configure games
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
