@@ -17,7 +17,7 @@ Using an arduino UNO , 7v to 12v power source can be plugged on the arduino powe
 
 SimHub supports up to 3 stacked boards : 
 
-See https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shields
+See https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shields#addressing-the-shields
 
 SimHub is using the following addresses : 
 
