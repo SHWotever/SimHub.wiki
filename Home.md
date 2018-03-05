@@ -28,6 +28,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 - [After Market Tach Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Tach-support)
 - [After Market Boost Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Boost-Gauge)
 - [Press buttons](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Press-Buttons)
+- [ShakeIt Vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
 - [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/TroubleShoot-comport-conflicts)
 
