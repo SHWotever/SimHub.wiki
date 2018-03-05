@@ -52,7 +52,7 @@ https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
 
 - Test the motors :
 
-![](https://i.imgur.com/vd18BHW.png)
+   ![](https://i.imgur.com/vd18BHW.png)
 
 # ShakeIt Configuation 
 
