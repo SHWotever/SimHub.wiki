@@ -13,6 +13,7 @@ Using an arduino UNO , 7v to 12v power source can be plugged on the arduino powe
 
 ## DK Motor shield (Or clone), Board not recommanded !!!
 
+The DK Motor shield have power issue with SimHub, this is still under investigations.
 
 Using the shield stacked on arduino UNO 
 ![](https://i.imgur.com/mI3nq6n.png)
