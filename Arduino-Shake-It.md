@@ -21,9 +21,9 @@ See https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/stacking-shi
 
 SimHub is using the following addresses : 
 
-- Shield 1(0x60); // Default address, no jumpers
-- Shield 2(0x61); // Rightmost jumper closed
-- Shield 3(0x62)
+- Shield 1 : 0x60, Default address, no jumpers
+- Shield 2 : 0x61, Rightmost jumper closed
+- Shield 3 : 0x62
 
 
 ## DK Motor shield (Or clone), Board not recommanded !!!
