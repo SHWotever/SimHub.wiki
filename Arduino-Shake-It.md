@@ -46,6 +46,10 @@ https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
    - 3 : When leaving the settings the plugin will be enabled
 ![](https://i.imgur.com/9L8k5Vm.png)
 
+- Make sure arduino is enabled :
+
+   ![](https://i.imgur.com/46qQXtn.png)
+
 # ShakeIt Configuation 
 
 ## Effects configuration 
