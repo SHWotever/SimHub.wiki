@@ -18,6 +18,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 ![](https://i.snag.gy/jH9tAk.jpg)
 
 - [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
+- [Multiple arduino support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Multiple-devices-support)
 - [TM1638](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637
 - MAX7219/MAX7221 7 segment display 
