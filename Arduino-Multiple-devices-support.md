@@ -31,3 +31,13 @@ All the other features will be replicated on all the arduinos (Tach, boost, Gear
      ![](https://i.imgur.com/905Eu5U.png)
 
 - Simhub will now connect to the configured devices.
+
+# Trouble shooting and tips
+
+- Multi USB **requires** unique names for each arduino
+- Each arduino have a fixed display order : 
+      - TM1638 
+      - Other seven segments 
+      - LCD
+- Always make sure your multiple USB configuration match your actual hardware setup
+- If you add a display to a previously configured device, make sure your multiple USB configuration match your actual hardware setup
