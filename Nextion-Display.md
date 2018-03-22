@@ -100,7 +100,7 @@ Connect two USB TTL (`RX` => `TX`, `TX` => `RX`)
 
 In nextion editor click on `Create mapping file` in main toolbar
 
-![](PastedPicture-2016-04-22-08-31-13.jpg)
+![](https://i.imgur.com/XkZnBmX.png)
 
 Structure file will be created alongside `HMI` file
 
@@ -169,6 +169,7 @@ newlap=virtmessage
 ![](PastedPicture-2016-04-22-09-07-41.jpg)
 
 Only the green properties can be mapped inside SimHub
+
 
 
 ### Map a component to simhub
