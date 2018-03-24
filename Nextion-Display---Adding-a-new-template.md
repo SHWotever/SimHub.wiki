@@ -1,5 +1,7 @@
 # Upload the design
 
+**Before uploading make sure SimHub is closed !**
+
 ## Open SimHub nextion editor 
 
 ![](https://i.imgur.com/F3Hhvt3.png)
