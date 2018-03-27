@@ -38,7 +38,7 @@ TX0   =>   RX
 ```
 
 Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
-It offers the structure to add gamepad support, please not that it's just a sample with a single button and you must add your own logic.
+It offers the structure to add gamepad support, please note that it's just a sample with a single button and you must add your own logic.
 
 Upload to nextion will not work using the Itead nextion editor but Simhub offers an alternative uploader.
 
