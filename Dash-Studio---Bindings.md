@@ -7,7 +7,7 @@ Basically you can makes dynamic any component property offering a `fx` (function
 ![](https://i.snag.gy/cguzwx.jpg)
 
 The binding buttons appears in two colours defining the binding status of the property : 
-* `Gray` : Notifies when a binding is defined on the property, **the value will not change** when the dash is running
+* `Gray` : Notifies when there is no binding defined on the property, **the value will not change** when the dash is running
 * `Green` : Notifies when a binding is defined on the property, **the value will change** when the dash is running using the binding formula when the dash is running
 
 # Binding Editor overview
