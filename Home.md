@@ -1,5 +1,5 @@
 # SimHub General
-- Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mediafire](http://www.mediafire.com/folder/k485g76wi7w27/SimHub)
+- Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/HubPackage.6.03.8.zip)
 - [SimHub troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Troubleshootings)
 
 # Supported games and data
