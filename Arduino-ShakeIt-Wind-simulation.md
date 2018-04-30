@@ -1,0 +1,46 @@
+# Parts required
+- Arduino uno
+- Adafruit Motor shield v2
+- 12V **3pins** fan(s)
+- 12V power source
+
+Estimated BOM : 
+For one fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 15€
+For two fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 20€
+
+## Optional parts
+- 3d Printed Fan shroud (https://www.thingiverse.com/thing:2884277)
+
+![](https://i.imgur.com/dYLyD8S.png)
+
+# Wiring 
+
+## Identifying fan pins
+
+For this wiring you need to identify GND and 12v pins of the fan, don't trust the color codes to identify the 12v pin, please refer to the connector, GND is always black hopefully : 
+
+![](https://i.imgur.com/tcoXVPm.png)
+
+## Plugging to the Shield  
+![](https://i.imgur.com/cHlobAl.png)
+
+## Arduino
+
+Stack the shield to the arduino, and plug the 12v power source to the barrel jack of the arduino 
+
+![](https://i.imgur.com/sXbUYeZ.png)
+
+# Uploading the sketch 
+
+See [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
+
+![](https://i.imgur.com/Uf77aPw.png)
+
+# Configure Shake It 
+See [ShakeIt](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It) for general instructions.
+
+## Enable speed effect 
+![](https://i.imgur.com/avvxKI3.png)
+
+## Configure the channel to output to the motor 
+![](https://i.imgur.com/gAKvADJ.png)
