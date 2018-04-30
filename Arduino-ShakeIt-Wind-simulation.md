@@ -9,9 +9,9 @@ For one fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling)
 For two fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 20€
 
 ## Optional parts
-- 3d Printed Fan shroud (https://www.thingiverse.com/thing:2884277)
-
-![](https://i.imgur.com/dYLyD8S.png)
+- 3d Printed Fan shroud et support (https://www.thingiverse.com/thing:2884277)
+![](https://i.imgur.com/sPVzKkV.png)
+![](https://i.imgur.com/m1PeZci.png)
 
 # Wiring 
 
