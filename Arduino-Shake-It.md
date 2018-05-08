@@ -26,14 +26,14 @@ SimHub is using the following addresses :
 - Shield 3 : 0x62
 
 
-## DK Motor shield (Or clone), Board not recommanded !!!
+## DK Motor shield (Or clone), Board not recommanded
 
-The DK Motor shield have power issue with SimHub, this is still under investigations.
+The DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
 
 Using the shield stacked on arduino UNO 
 ![](https://i.imgur.com/mI3nq6n.png)
 
-> You can eventually push the power source up to 12v for more power ,at your own responsability
+> You can eventually push the power source up to 12v for more power,at your own responsability
 
 # Arduino setup
 
