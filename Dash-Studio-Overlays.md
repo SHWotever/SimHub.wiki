@@ -13,3 +13,12 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows,
 - Reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 - Try to enable the HTML rending mode of simhub (accessible by clicking on "more" on each overlay)
 ![](https://i.imgur.com/h9rB1K7.png)
+
+# PCAR2
+
+Project cars 2 does not offer borderless option in the menu, you can enable it using startup options inside steam :
+
+```
+-windowed -borderless
+```
+![](https://i.imgur.com/MRHO0i4.png)
