@@ -44,6 +44,8 @@ TX0   =>   RX
 Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
 It offers the structure to add gamepad support, please note that it's just a sample with a single button and you must add your own logic.
 
+**In order to compile the sketch please use the arduino IDE in C:\Program Files (x86)\SimHub\\_Addons\Arduino\ArduinoIDE\arduino-1.6.13 it contains all the required libraries**
+
 Upload to nextion will not work using the Itead nextion editor but Simhub offers an alternative uploader.
 
 - Build your template using the editor using the "compile" button : 
