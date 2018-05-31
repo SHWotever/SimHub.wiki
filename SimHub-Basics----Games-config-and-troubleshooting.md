@@ -14,8 +14,9 @@ If somehow the game connection does not works here a review list :
 
 - Does your game is legal ? If not it's probably why SimHub won't work. Steam shop is a good way to solve this ...
 - Try to reboot your computer
-- Try to run SimHub as administrator. You can configure SimHub to run as administrator in the Settings.
-- Most games will be only recognised when you enter in a race (AC, Codemasters ...)
+- Try to run SimHub as administrator. Steam randomly starts games as administrator which will prevent simhub from working . You can configure SimHub to run as administrator in the Settings to avoid connectivity problems.
+- Most games will be only recognized when you enter in a race (AC, Codemasters ...)
+- Your antivirus/firewall is not your friend in this situation, try to disable it and restart both Simhub and the game to check if it is causing troubles. (Some antiviruses blocks codemasters telemetry for instance)
 
 ## Game specific troubleshooting
 
@@ -28,9 +29,9 @@ If somehow the game connection does not works here a review list :
 
 ### Codemasters Games
 
-- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. If required you can change SimHub Codemasters UDP port in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
+- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. If required you can change SimHub Codemasters UDP port in the simhub settings :
 
-![](https://i.snag.gy/uSVB39.jpg)
+![](https://i.imgur.com/z6YciV8.png)
 
 #### Samples config 
 
