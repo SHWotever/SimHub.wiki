@@ -10,3 +10,7 @@ If your speedo can work on 5V you can plug it directly to a free arduino pin.
 
 # Arduino configuration
 ![](https://i.imgur.com/91SvsF6.png)
+
+# Calibration 
+![](https://i.imgur.com/5pDtds7.png)
+
