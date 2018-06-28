@@ -12,5 +12,7 @@ If your speedo can work on 5V you can plug it directly to a free arduino pin.
 ![](https://i.imgur.com/91SvsF6.png)
 
 # Calibration 
+
+Note : the arduino can't emulate frequencies under 34Hz, you may have to fit the minimum speed according to the minimum frequency possible (~15-20kmh)
 ![](https://i.imgur.com/5pDtds7.png)
 
