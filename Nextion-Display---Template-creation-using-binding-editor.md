@@ -17,7 +17,33 @@ The process of creating a template works as follows :
 
 Simhub uses a custom version of the nextion editor bundled with it. In your start menu you will find it under the name "Simhub nextion editor" 
 
+![](https://i.imgur.com/XcVf25A.png)
+
 ### Create a new template 
 Create a new template and save it inside simhub nextion templates folder (usually `C:\Program Files (x86)\SimHub\NextionTemplate`)
 
-![](https://i.imgur.com/XcVf25A.png)
+![](https://i.imgur.com/GyPwGmH.gif)
+
+### Configure the template to talk correcty with SimHub
+
+**These two next steps are critical for simhub to work correctly make sure not to forget it when you will add another page !**
+
+#### In all pages "preinitialize" event put :
+```
+baud=115200
+sendme
+```
+
+![](https://i.imgur.com/xH4FBmS.gif)
+
+### Create your skeleton
+**I won't cover in details the editor usage since it only relies on the itead editor manipulation, you can refer to the manufacturer documentation**
+https://nextion.itead.cc/editor_guide/
+
+Create your skeleton by putting all the texts/progressbars/Images required. it will act as a skeleton, , here a few advices to make your life easier :
+- Dont use too much pictures, fonts, and avoid leaving unused pictures in your template, it will slow down upload. 
+- Uses clean default text and values in your template.
+- Give proper names to your texts and component names. 
+
+
+
