@@ -26,7 +26,7 @@ Create a new template and save it inside simhub nextion templates folder (usuall
 
 ### Configure the template to talk correcty with SimHub
 
-**These two next steps are critical for simhub to work correctly make sure not to forget it when you will add another page !**
+**This step is critical for simhub to work correctly make sure not to forget it when you will add another page !**
 
 #### In all pages "preinitialize" event put :
 ```
@@ -36,15 +36,38 @@ sendme
 
 ![](https://i.imgur.com/xH4FBmS.gif)
 
-### Create your skeleton
+### Create your skeleton (Nextion template)
 **I won't cover in details the editor usage since it only relies on the itead editor manipulation, you can refer to the manufacturer documentation**
 https://nextion.itead.cc/editor_guide/
 
-Create your skeleton by putting all the texts/progressbars/Images required. it will act as a skeleton, , here a few advices to make your life easier :
+Create your skeleton by putting all the texts/progressbars/Images required. it will act as a skeleton, 
+A few advice to make your life easier :
 - Dont use too much pictures, fonts, and avoid leaving unused pictures in your template, it will slow down upload. 
 - Uses clean default text and values in your template.
 - Give proper names to your texts and component names. 
 - **Keep consistant in your component names !** If on multiple pages you have a text showing speed for instance, always give it the same name, so you will be able to map all of them in one shot later.
+- Only use lower cases component names !
 - You can create a "idle page", ideally it should be the first one, so if Simhub is not running if will show anyway.
+
+You can find a little step by step video (click to view) :  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/0zFuGD6DXZ8/0.jpg)](https://www.youtube.com/watch?v=0zFuGD6DXZ8)
+
+### Upload the template to the nextion
+
+**If you use an arduino micro as a bridge please see dedicated iunstructions here : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro**
+
+**Before uploading always close simhub to avoid any conflicts !**
+
+![](https://i.imgur.com/d2jvNL6.gif)
+
+### Generate the SimHub structure file.
+
+Before going to simhub, make sure to generate the structure file, and after any changes to your nextion template : 
+![](https://i.imgur.com/erI8AOH.png)
+
+### Configure SimHub 
+
+In simhub choose your template, your nextion serial port,check use editor and hit `apply` : 
+
 
 
