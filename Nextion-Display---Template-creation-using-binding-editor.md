@@ -67,7 +67,7 @@ Before going to simhub, make sure to generate the structure file, and after any 
 
 ### Configure SimHub 
 
-In simhub choose your template, your nextion serial port,check use editor and hit `apply` : 
+In simhub choose your template, your nextion serial port,check use editor, set is as enabled and hit `apply` : 
 
-
+![](https://i.imgur.com/C4LxRQ6.gif)
 
