@@ -117,6 +117,8 @@ To delete a virtual page simply right click on the page and hit delete :
 
 ![](https://i.imgur.com/SfXjfzW.gif)
 
+You can reorganize virtual pages using right click menu, however virtual pages will always be placed after real pages. Real pages order must be changed in nextion editor.
+
 ### Components mappings and roles
 
 The mappings allows you to set which data will be shown on the component, only the properties which can be controlled on the nextion are shown.
