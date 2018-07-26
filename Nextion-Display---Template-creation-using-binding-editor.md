@@ -44,6 +44,7 @@ Create your skeleton by putting all the texts/progressbars/Images required. it w
 - Dont use too much pictures, fonts, and avoid leaving unused pictures in your template, it will slow down upload. 
 - Uses clean default text and values in your template.
 - Give proper names to your texts and component names. 
-- **Keep consistant in your component names !**, if on multiple pages you have a text showing speed, always give it the same name, so you will be able to map them in one shot later.
+- **Keep consistant in your component names !** If on multiple pages you have a text showing speed for instance, always give it the same name, so you will be able to map all of them in one shot later.
+- You can create a "idle page", ideally it should be the first one, so if Simhub is not running if will show anyway.
 
 
