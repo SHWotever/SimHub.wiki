@@ -117,7 +117,7 @@ To delete a virtual page simply right click on the page and hit delete :
 
 ![](https://i.imgur.com/SfXjfzW.gif)
 
-### Mappings
+### Components mappings and roles
 
 The mappings allows you to set which data will be shown on the component, only the properties which can be controlled on the nextion are shown.
 
@@ -131,4 +131,7 @@ The mappings offers 4 levels of binding taken by priority :
 
 Roles and bindings can be combined, the priority evaluation will be evaluated per property (it's possible to set a tewt on all pages, and color on a single page for instance)
 
-It's highly suggested to use as much possible the "all pages" bindings and roles, it will avoid you the repetitive task to map the same things on all similar pages.
+It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages.
+
+The formulas are written using NCALC or JS (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
+
