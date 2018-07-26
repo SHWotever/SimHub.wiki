@@ -6,7 +6,8 @@ Since 6.5.0 Simhub offers an editor to edit nextion mappings.
 
 The process of creating a template works as follows :
 
-- Create the nextion template using the nextion editor, this will act as a "skeleton" containing pages, fonts, texts slots ... when this template is done it's uploaded to the nextion.
+- Create the nextion template using the nextion editor, this will act as a "skeleton" containing pages, fonts, texts slots - When this template is done it's uploaded to the nextion.
+- Configure simhub to use the new template
 - Create the "mapping" in SimHub, the mapping will allow to give life to your nextion template, define roles for your pages, set text for each pages, trigger a page when an event occurs ...
 
 # Detailled process 
@@ -68,6 +69,6 @@ Before going to simhub, make sure to generate the structure file, and after any 
 ### Configure SimHub 
 
 In simhub choose your template, your nextion serial port,check use editor, set is as enabled and hit `apply` : 
-
+>If the template does not appears make sure you have saved your nextion template inside the correct folder 
 ![](https://i.imgur.com/C4LxRQ6.gif)
 
