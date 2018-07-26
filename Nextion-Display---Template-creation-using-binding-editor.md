@@ -69,6 +69,66 @@ Before going to simhub, make sure to generate the structure file, and after any 
 ### Configure SimHub 
 
 In simhub choose your template, your nextion serial port,check use editor, set is as enabled and hit `apply` : 
->If the template does not appears make sure you have saved your nextion template inside the correct folder 
-![](https://i.imgur.com/C4LxRQ6.gif)
+>If the template does not appears make sure you have saved your nextion template inside the correct folder (see 
+![](#create-a-new-template)
 
+### Edit the mapping using editor
+
+The editor uses the template file to draw a preview of the template and easily configure the data to be shown.
+It's heavily based on the names of the components and pages,so it's not recommended to rename later components in the nextion template, r the editor would lose your mappings.
+
+Hit edit mapping to open the editor.
+
+![](https://i.imgur.com/WLFKjkj.png)
+
+
+### Editor overview 
+
+![](https://i.imgur.com/gYDsAgI.png)
+
+-1. Pages list
+-2. Components list
+-3. Page roles, defines when the page will be shown or if it will be allowed in the current mode (game running or not)
+-4. Mappings and roles : allows to set the data shown in the template
+-5. Virtual touch areas : Allows to set some touch areas handled by simhub in order to trigger actions such as next page ...)
+-6. Event triggers, event triggers allows to show the page for a defined time after an event as been triggered (such as new lap...)
+
+### Pages roles
+
+For each page you must set one or more roles, these roles will be used by SimHub to choose which page will be shown depending if the game is running or not.
+
+![](https://i.imgur.com/EgnQaRt.png)
+
+There are three options available which can be combined :
+- Idle : The page will be allowed and will be accessible by next/previous navigation on the nextion **when the game is not running**
+- Ingame : The page will be allowed and will be accessible by next/previous navigation on the nextion **when the game is running**
+- Skip : The page won't be shown in next/previous navigation, but if the page is shown using event trigger or tactile navigation (buttons, touch areas ..) the page will be left shown by SimHub
+
+If no options is choosen simhub won't allow to show the page.
+
+### Virtual pages
+
+Virtual pages allow to duplicate a real page in order to show different data without copying the real page in the nextion template. The typical use case would be a message page, duplicated for each type of message (best lap/new lap/TC ...)
+You can only create virtual pages based on a real one. To create a virtual page right click on a real page. It will act just like a real page. 
+
+![](https://i.imgur.com/fgyNYA0.gif)
+
+To delete a virtual page simply right click on the page and hit delete :
+
+![](https://i.imgur.com/SfXjfzW.gif)
+
+### Mappings
+
+The mappings allows you to set which data will be shown on the component, only the properties which can be controlled on the nextion are shown.
+
+![](https://i.imgur.com/EHwSVsI.png)
+
+The mappings offers 4 levels of binding taken by priority :
+- This page bindings : formulas set for a specific property on this page
+- This page role : Roles allows to set a content in a few seconds on a component on this page
+- All pages bindings : formulas set for a specific property for components with the same name on all pages
+- All pages roles : Roles allows to set a content in a few seconds for components with the same name on all pages
+
+Roles and bindings can be combined, the priority evaluation will be evaluated per property (it's possible to set a tewt on all pages, and color on a single page for instance)
+
+It's highly suggested to use as much possible the "all pages" bindings and roles, it will avoid you the repetitive task to map the same things on all similar pages.
