@@ -137,4 +137,5 @@ It's highly suggested to use as much possible the "all pages" mappings and roles
 
 The formulas are written using NCALC or JS (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
 
-
+Click action is available on any component where `send component Id` is enabled on `touch release event` in the nextion editor
+![](https://i.imgur.com/Qvrlpok.png)
