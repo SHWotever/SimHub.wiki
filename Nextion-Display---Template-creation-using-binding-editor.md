@@ -125,13 +125,13 @@ The mappings allows you to set which data will be shown on the component, only t
 
 ![](https://i.imgur.com/EHwSVsI.png)
 
-The mappings offers 4 levels of binding taken by priority :
-- This page bindings : formulas set for a specific property on this page
+The mappings offers 4 levels of mappings taken by priority for each property :
+- This page mappings: formulas set for a specific property on this page
 - This page role : Roles allows to set a content in a few seconds by choosing a role in the list on a component on this page
-- All pages bindings : formulas set for a specific property for components with the same name on all pages
+- All pages mappings : formulas set for a specific property for components with the same name on all pages
 - All pages roles : Roles allows to set a content in a few seconds by choosing a role in the list for components with the same name on all pages
 
-Roles and bindings can be combined, the priority evaluation will be evaluated per property (it's possible to set a tewt on all pages, and color on a single page for instance)
+Roles and bindings can be combined, the priority evaluation will be evaluated per property (text, background color ...)  so it's possible to set a text on all pages, and color on a single page for instance.
 
 It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages.
 
