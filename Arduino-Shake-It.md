@@ -56,6 +56,8 @@ https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
 
 # ShakeIt Configuation 
 
+
+
 ## Effects configuration 
 ![](https://i.imgur.com/K2z1uLT.png)
 - 1 : Enable live preview : Enable live output graph (10), the graph will show the real time output of the effect 
@@ -89,6 +91,10 @@ https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
 - 2 : General power : Controls all the motors power at a time, 
 - 3 : Mixer : For each output you can balance precisely all the available effects
 
+## How to configure effects
+
+Default settings are neutral you need to configure Simhub to match your hardware needs and your tastes.
+To configure it you can enable "Live output preview" to see in real time the effects. You can also use the record/replay feature to tune it later out of game. (see https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction#getting-live-data-while-working)
 
 ## Fanatec pedals vibration motor support
 
