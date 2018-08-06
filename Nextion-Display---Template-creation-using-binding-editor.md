@@ -75,7 +75,7 @@ In simhub choose your template, your nextion serial port,check use editor, set i
 ### Edit the mapping using editor
 
 The editor uses the template file to draw a preview of the template and easily configure the data to be shown.
-It's heavily based on the names of the components and pages,so it's not recommended to rename later components in the nextion template, r the editor would lose your mappings.
+It's heavily based on the names of the components and pages, so it's not recommended to rename later components in the nextion template, otherwise the editor would lose the mappings.
 
 Hit edit mapping to open the editor.
 
@@ -86,12 +86,12 @@ Hit edit mapping to open the editor.
 
 ![](https://i.imgur.com/gYDsAgI.png)
 
--1. Pages list
--2. Components list
--3. Page roles, defines when the page will be shown or if it will be allowed in the current mode (game running or not)
--4. Mappings and roles : allows to set the data shown in the template
--5. Virtual touch areas : Allows to set some touch areas handled by simhub in order to trigger actions such as next page ...)
--6. Event triggers, event triggers allows to show the page for a defined time after an event as been triggered (such as new lap...)
+1. Pages list
+2. Components list
+3. Page roles, defines when the page will be shown or if it will be allowed in the current mode (game running or not)
+4. Mappings and roles : allows to set the data shown in the template
+5. Virtual touch areas : Allows to set some touch areas handled by simhub in order to trigger actions such as next page ...)
+6. Event triggers, event triggers allows to show the page for a defined time after an event as been triggered (such as new lap...)
 
 ### Pages roles
 
@@ -102,7 +102,7 @@ For each page you must set one or more roles, these roles will be used by SimHub
 There are three options available which can be combined :
 - Idle : The page will be allowed and will be accessible by next/previous navigation on the nextion **when the game is not running**
 - Ingame : The page will be allowed and will be accessible by next/previous navigation on the nextion **when the game is running**
-- Skip : The page won't be shown in next/previous navigation, but if the page is shown using event trigger or tactile navigation (buttons, touch areas ..) the page will be left shown by SimHub
+- Skip : The page won't be shown in next/previous navigation, but if the page is shown using event trigger or touch navigation (buttons, touch areas ..) the page will be left shown by SimHub.
 
 If no options is choosen simhub won't allow to show the page.
 
@@ -133,9 +133,28 @@ The mappings offers 4 levels of mappings taken by priority for each property :
 
 Roles and bindings can be combined, the priority evaluation will be evaluated per property (text, background color ...)  so it's possible to set a text on all pages, and color on a single page for instance.
 
-It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages.
+It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages. That's why it's very important to name similar things with the same name on all pages.
 
 The formulas are written using NCALC or JS (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
 
+### Components "On Click" event
+
 Click action is available on any component where `send component Id` is enabled on `touch release event` in the nextion editor
+
 ![](https://i.imgur.com/Qvrlpok.png)
+
+### Virtual touch areas
+
+Virtual touch areas allows you to create virtual touch areas on the screen and associate an action (ie nextpage ...). Virtual touch areas definitions are shared across all pages and can be enabled and disabled per page. By default it will only be enabled on the page where it has been created.
+
+The position is defined in screen percentages to avoid any issue if the template is resized or if the mapping is reused on another screen model.
+
+![](https://i.imgur.com/5WKyeof.png)
+
+### Event triggers
+
+Event triggers allows you to show the page temporary after an event occurred, the page shown can be dismissed using next/previous/back actions.
+
+![](https://i.imgur.com/TV0EqlC.png)
+
+
