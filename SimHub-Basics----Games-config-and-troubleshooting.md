@@ -8,6 +8,12 @@ When a game requires configuration you will find instructions directly accessibl
 
 ![](https://i.imgur.com/wy7wzSC.png)
 
+# Check if Simhub is connecting
+
+After entering in a race Switch to SimHub you will see in the title "Game connected" (Most of the games Simhub will show as deconnected when you are in the menus)
+
+![](https://i.imgur.com/uwwcPMF.png)
+
 # Games troubleshooting
 
 If somehow the game connection does not works here a review list :
