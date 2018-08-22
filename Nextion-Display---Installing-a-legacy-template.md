@@ -40,7 +40,7 @@ Copy these files into `C:\Program Files (x86)\SimHub\NextionTemplate`
 
 Restart simhub if it was running to take the new files into account
 Then in nextion settings :
-![](https://i.imgur.com/nODRCCN.png)
+![](https://i.imgur.com/NRtPOZG.png)
 - 1 - Choose the right Com port (if not done yet)
 - 2 - Choose the template file (previously copied)
 - 3 - Choose the mapping file (previously copied)
