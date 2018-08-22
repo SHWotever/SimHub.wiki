@@ -37,7 +37,10 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 
 ![](https://i.snag.gy/cTomif.jpg)
 
-- [Nextion documentation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
+- [Nextion wiring and upload](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
+- [Installing a legacy template (HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Installing-a-legacy-template)
+- [Installing an editor template (new version : HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Installing-an-%22editor%22-template)
+- [Template creation using mapping editor](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Template-creation-using-mapping-editor)
 
 # Dash Studio
 
