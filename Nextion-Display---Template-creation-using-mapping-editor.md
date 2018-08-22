@@ -135,7 +135,7 @@ Roles and bindings can be combined, the priority evaluation will be evaluated pe
 
 It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages. That's why it's very important to name similar things with the same name on all pages.
 
-The formulas are written using NCALC or JS (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
+The formulas are written using NCALC or JavaScript (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
 
 ### Components "On Click" event
 
@@ -157,4 +157,12 @@ Event triggers allows you to show the page temporary after an event occurred, th
 
 ![](https://i.imgur.com/TV0EqlC.png)
 
+### Condition trigger
 
+Condition trigger allows you to show the page as long as the formula result is "true". This kind of page switch can't be cancelled like event mappings and will last as long as the condition is true, when the condition will return to false, Simhub will switch back to the last page shown.
+
+![](https://i.imgur.com/XsFFy6e.png)
+
+### Editor Demo : 
+
+See here : https://www.youtube.com/watch?v=OjImrsHalLY
