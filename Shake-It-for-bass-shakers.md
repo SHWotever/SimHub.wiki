@@ -58,3 +58,13 @@ In single frequency mode, SimHub will only modulate audio gain
 ![](https://i.imgur.com/JI9W5Ku.png)
 
 In frequency range mode, SimHub will modulate the output frequency in depending of the current effect power, the lowest effects will use the "from" frequency, while highest effects will use the "to" frequency
+
+### Modulation setup
+
+![](https://i.imgur.com/I4jnXQT.png)
+
+Modulation allows you to set how effects will be held over time, it offers 3 options :
+- Light: the current volume will be held exaclty as long as it has been detected in game telemetry
+- Adaptive : the current effect volume will be held longer if they are higher, this mode is useful for games like dirt rally where big jumps reception can be really short and be felt even if the shock is massive
+- Fat : all effects will be held longer no matter their volume, this mode is not recommanded
+
