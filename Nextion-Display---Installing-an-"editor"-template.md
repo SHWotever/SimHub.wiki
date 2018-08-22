@@ -28,22 +28,22 @@ The design will now upload.
 
 ### Copy the required files 
 
-Coming with the template you will find two additional files (`.hmistruct` and `.ini`) :
+Coming with the template you will find two additional files (`.hmistruct` and `.hmijmap`) :
 
-![](https://i.imgur.com/shm43PX.png)
+![](https://i.imgur.com/ZHRL2IX.png)
 
 Copy these files into `C:\Program Files (x86)\SimHub\NextionTemplate` 
 
-![](https://i.imgur.com/8xse0Hs.png)
+![](https://i.imgur.com/26R1Ju8.png)
 
 ### Configure SimHub 
 
 Restart simhub if it was running to take the new files into account
 Then in nextion settings :
-![](https://i.imgur.com/NRtPOZG.png)
+![](https://i.imgur.com/fWZNm3f.pngg)
 - 1 - Choose the right Com port (if not done yet)
 - 2 - Choose the template file (previously copied)
-- 3 - Choose the mapping file (previously copied)
+- 3 - Check use editor
 - 4 - Click Apply
 
 You're set-up !
