@@ -19,7 +19,16 @@
 - Connect the rear output to your amplifier (usually black plug)
 - Plug your bass shakers to amplifier
 
-# Shake It configuration
+# Shake It for bass shakers configuration
+
+## Enable the plugin
+In simhub settings, make sure to enable the plugin :
+
+![](https://i.imgur.com/GxoVe1H.png)
+
+Then you can access plugin using the left menu :
+
+![](https://i.imgur.com/XQwxHJt.png)
 
 ## Simple Output configuration
 
@@ -41,8 +50,7 @@ Then you can enable your sound card and choose your channels mappings :
 ![](https://i.imgur.com/hJw1YGW.png)
 
 ## Effect configuration
-You can enable and disable effects separately and associate an frequency (see you bass shakers manual for optimal frequencies).
-
+You can enable and disable effects separately ungin the "on/off" toggle on each effect, and associate an frequency (see you bass shakers manual for optimal frequencies).
 
 ![](https://i.imgur.com/7a20ywz.png)
 
