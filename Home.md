@@ -33,7 +33,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 - [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
 - [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/TroubleShoot-comport-conflicts)
 
-# Tactile Feedback 
+# Tactile Feedback and wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
 - [ShakeIt for wind simulation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-ShakeIt-Wind-simulation)
 - [ShakeIt for bass shakers](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Shake-It-for-bass-shakers)
