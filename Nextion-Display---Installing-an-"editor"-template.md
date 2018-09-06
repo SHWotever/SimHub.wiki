@@ -45,5 +45,6 @@ Then in nextion settings :
 - 2 - Choose the template file (previously copied)
 - 3 - Check use editor
 - 4 - Click Apply
+- 5 - Dont forget to check "enabled"
 
 You're set-up !
