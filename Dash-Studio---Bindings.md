@@ -38,6 +38,7 @@ There is differents formats strings depending of the data types.
 | 0	| 123 |
 | 0.00	| 123.45 |
 | 00000	| 00123 |
+| 0\\%	| 123% |
 | 0000.0000|	0123.4568 |
 | #,#.00	| 1,234.46 |
 | #.########	| 123.45678 |
