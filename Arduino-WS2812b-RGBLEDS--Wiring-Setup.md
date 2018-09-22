@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Simhub only offers one ws2812b output on the arduino Leds can come in various form factors and can be cascaded (single leds, 8x strand, circle ...) 
+Simhub only offers one ws2812b output on the arduino. Leds can come in various form factors and can be cascaded (single leds, 8x strand, circle ...) 
 
 ![](https://i.imgur.com/ihIiqoI.png)
 ## Wiring
