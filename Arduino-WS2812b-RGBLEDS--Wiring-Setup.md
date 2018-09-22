@@ -13,6 +13,7 @@ DIN -> D6
 ```
  
 LEDS have a direction ! Do not mix uy DI/DIN with DO/DOUT !  DO/DOUT can be used to cascade another strand 
+
 ![](https://i.imgur.com/KQrDlPx.png)
 
 ## Arduino Setup 
