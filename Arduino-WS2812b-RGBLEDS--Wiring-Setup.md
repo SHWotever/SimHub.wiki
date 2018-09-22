@@ -23,6 +23,9 @@ The wiring for this project is really quite simple you have three wires which ne
 *  DIN   -- BLUE   --  D4
 * 4-7VDC  -- RED    --  5V
  
+> LEDS have a direction ! Do not mix uy DI/DIN with DO/DOUT !  DO/DOUT can be used to cascade another strand 
+![](https://i.imgur.com/KQrDlPx.png)
+
 **Setup Assistant**
 
 This process is also very simple and does not require much effort.
