@@ -64,6 +64,9 @@ GND => GND
 5V or VCC => 5V or VIN
 D6 or 6 => DIN
 ```
+> LEDS have a direction ! Do not mix uy DI/DIN with DO/DOUT !  DO/DOUT can be used to cascade another strand 
+![](https://i.imgur.com/KQrDlPx.png)
+
 
 #### Sketch configuration
 
