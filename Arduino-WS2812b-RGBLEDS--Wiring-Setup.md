@@ -12,7 +12,7 @@ DIN -> D6
 4-7VDC -> 5V
 ```
  
-LEDS have a direction ! Do not mix uy DI/DIN with DO/DOUT !  DO/DOUT can be used to cascade another strand 
+LEDS have a direction ! Do not mix uy DI/DIN with DO/DOUT !  DO/DOUT can be used to cascade another strand/leds, but can't be used as an output. 
 
 ![](https://i.imgur.com/KQrDlPx.png)
 
