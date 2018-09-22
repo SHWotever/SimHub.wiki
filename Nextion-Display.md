@@ -41,10 +41,67 @@ RX1   =>   TX
 TX0   =>   RX
 ```
 
-Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
-It offers the structure to add gamepad support, please note that it's just a sample with a single button and you must add your own logic.
+In order to draw enough power from the arduino micro (for the 4.3 and more nextion screens) you may have to solder the J1 jumper of the arduino :
 
-**In order to compile the sketch please use the arduino IDE in C:\Program Files (x86)\SimHub\\_Addons\Arduino\ArduinoIDE\arduino-1.6.13 it contains all the required libraries**
+![](https://i.imgur.com/wns05hf.png)
+
+
+## Uploading Arduino Micro sketch
+
+Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
+It offers the structure to add gamepad support, **please note that it's just a sample with a single button and you must add your own logic.**
+
+**In order to compile the sketch please use the arduino IDE in `C:\Program Files (x86)\SimHub\\_Addons\Arduino\ArduinoIDE\arduino-1.6.13` it contains all the required libraries**
+
+### Optionnal : enabling led support 
+
+WS2812b leds can be added to the arduino micro
+
+#### WS2812b Leds wiring
+```
+Aduino Micro => Leds
+GND => GND
+5V or VCC => 5V or VIN
+D6 or 6 => DIN
+```
+
+#### Sketch configuration
+
+In order to enable leds you have to configure the sketch in the Aduino IDE :
+
+- Before (**leds disabled**):
+```c
+// ----- LEDS ---------
+// Uncomment to enable leds
+// #define INCLUDE_WS2812B 
+// How many leds
+#define WS2812B_RGBLEDCOUNT 8
+// Data pin
+#define WS2812B_DATAPIN 6
+// 0 left to right, 1 right to left
+#define WS2812B_RIGHTTOLEFT 1
+```
+- After (**leds enabled**), change `WS2812B_RGBLEDCOUNT` according to how many leds are plugged
+```c
+// ----- LEDS ---------
+// Uncomment to enable leds
+#define INCLUDE_WS2812B 
+// How many leds
+#define WS2812B_RGBLEDCOUNT 8
+// Data pin
+#define WS2812B_DATAPIN 6
+// 0 left to right, 1 right to left
+#define WS2812B_RIGHTTOLEFT 1
+```
+
+
+#### Enabling leds into simhub :
+![](https://i.imgur.com/jNLcUbH.png)
+
+The leds can be configured in Arduino/Leds
+![](https://i.imgur.com/BPJClOW.png)
+
+## Uploading Nextion template through arduino Micro
 
 Upload to nextion will not work using the Itead nextion editor but Simhub offers an alternative uploader.
 
