@@ -5,8 +5,15 @@ You can download latest version of SimHub Here : http://www.racedepartment.com/d
 # Configure games
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
+> Note : This message only appears to show instructions for the current game, It does not indicates if the game has been correctly configured or not
 
 ![](https://i.imgur.com/wy7wzSC.png)
+
+# Automatic game configuration
+
+If the game has been detected as installed and SimHub has the ability to configure the game for you you will see the following message allowing to install the plugin or configure the game : 
+
+![](https://i.imgur.com/rUTl2hc.png)
 
 # Check if Simhub is connecting
 
@@ -67,9 +74,7 @@ Exemple : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 
 ### Project CARS 
 
-- Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info, you can disable PCARS UDP telemetry reading from SimHub in the config file `C:\Program Files (x86)\SimHub\SimHubWPF.exe.config`
-
-![](https://i.snag.gy/nEjwC9.jpg)
+- Project cars UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info.
 
 ### RFactor 2
 
