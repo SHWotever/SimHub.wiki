@@ -28,6 +28,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-SSD1306-0.96%22-Oled-I2C)
 - [After Market Tach Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Tach-support)
 - [After Market Boost Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Boost-Gauge)
+- [After Market Speedo](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Speedo-support)
 - [Press buttons](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Press-Buttons)
 - [ShakeIt Vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
