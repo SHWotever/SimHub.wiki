@@ -1,9 +1,6 @@
-IF you can't access to Dashstudio using your phone or tablet here is a review list :
-
 # I can't access to the dash
 
-
-## Check is simhub server is running :
+### Check is simhub server is running :
 
 Open a browser and open http://127.0.0.1:8888, the dash list will show as it would on your mobile device.
 
@@ -13,9 +10,52 @@ If it does not shows, the TCP port (8888) may be used by another app you can try
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
-## Check your firewall
+### Open your firewall
 
-Simhub will open the windows defender firewall at install. However it can't control other vendors firewalls or antiviruses. Make sure to allow in your firewall incoming connections to SimHub (port 8888 and 8889 by default)
+Simhub will open the windows defender firewall at install. However it can't control other vendors firewalls or antiviruses. Make sure to allow in your firewall incoming connections to SimHub (port 8888 and 8889 by default).
+
+Take care some firewalls are part of antiviruses suites and are well hidden), I can't give specific instructions as it is specific to each antivirus suite/firewall, you need to refer to your vendor manual.
+
+### Make sure to use chrome on Android/PC or Safari on IOS
+
+These will give the best compatibility and performances for each platforms.
+
+Take care of stock browsers coming on some android devices, they are most of the time outdated engines and does not offers a correct compatibility 
+
+### Check your network configuration
+
+Make sure to be on the same lan network than your computer, avoid any guest wifi, different subnetworks between wifi and wired network.
+
+
+### Try to reboot your router
+
+Try to reboot your router as some models can be quite erratic (I've encountered this case a few times)
+
+### Avoid any VPN softwares 
+
+VPN softwares can isolate your local computer and prevent SimHub access
+
+# Dash is lagging
+
+### Try to reboot your router
+
+Try to reboot your router as some models can be quite erratic (I've encountered this case a few times)
+
+### Make sure to have a correct wifi connection
+
+Proper low latency communication requires a proper network ;)
+
+## Avoid stealing the bandwith
+
+Cut any torrent/downloads using the wifi 
 
 ## Make sure to use chrome on Android/PC or Safari on IOS
 
+These will give the best compatibility and performances for each platforms.
+
+Take care of stock browsers coming on some android devices, they are most of the time outdated engines and does not offers a correct compatibility 
+
+## Maybe your device is outdated or not properly optimized ?
+
+Ipad retina does not works well as it's not capable to handle it's resolution.
+Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. 
