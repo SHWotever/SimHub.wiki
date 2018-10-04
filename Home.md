@@ -43,7 +43,7 @@
 - [Nextion wiring and upload](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
 - [Nextion wiring through an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
 - [Installing a legacy template (HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Installing-a-legacy-template)
-- [Installing an editor template (new version : HMI + HMISTRUCT + .hmijmap files)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Installing-an-%22editor%22-template)
+- [Installing an editor template (new version : HMI + HMISTRUCT + .hmijmap files)](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
 - [Template creation using mapping editor](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Template-creation-using-mapping-editor)
 - [Migrating legacy templates to editor templates](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
 # Dash Studio
