@@ -1,4 +1,4 @@
-# SimHub General
+# SimHub general
 - Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/)
 - [SimHub troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Troubleshootings)
 - [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
@@ -10,7 +10,7 @@
 
 
 
-# Arduino Support
+# Arduino support
 
 ![](https://i.snag.gy/jH9tAk.jpg)
 
@@ -36,7 +36,7 @@
 - [ShakeIt for wind simulation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-ShakeIt-Wind-simulation)
 - [ShakeIt for bass shakers](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Shake-It-for-bass-shakers)
 
-# Nextion Support
+# Nextion support
 
 ![](https://i.snag.gy/cTomif.jpg)
 
