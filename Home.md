@@ -1,16 +1,13 @@
 # SimHub General
-- Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/HubPackage.6.04.4.zip)
+- Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/)
 - [SimHub troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Troubleshootings)
+- [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 
-Thanks to @The Iron Wolf for it's amazing job on RF2 plugin : https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin
 
-Thanks to nlhans and funbit for ETS2/ATS plugin : https://github.com/Funbit/ets2-telemetry-server / https://github.com/nlhans/ets2-sdk-plugin
-
-Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorSharedMemoryMap
 
 
 # Arduino Support
@@ -32,7 +29,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 - [Press buttons](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Press-Buttons)
 - [ShakeIt Vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
-- [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
+- [TroubleShoot Serial Ports conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
@@ -110,3 +107,10 @@ The `Keyboard Emulator Plugin` allows you to bind any supported SimHub inputs (J
 
  ![](https://i.snag.gy/UR7qap.jpg)
 
+# Special thanks !
+
+Thanks to @The Iron Wolf for it's amazing job on RF2 plugin : https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin
+
+Thanks to nlhans and funbit for ETS2/ATS plugin : https://github.com/Funbit/ets2-telemetry-server / https://github.com/nlhans/ets2-sdk-plugin
+
+Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorSharedMemoryMap
