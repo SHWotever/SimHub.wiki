@@ -5,6 +5,10 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 * Make sure to have the .net Framework 4.6.2 installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
 * Make sure the your system is up to date (Windows seven must have at least the SP1 update)
 
+# Simhub exe disappears or antivirus detects SimHub
+
+Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory) some antiviruses can detect simhub as a Virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
+
 # SimHub won't work anymore 
 
 Please follow these guides in the order they are ordered and must be executed in the given order
