@@ -16,7 +16,7 @@ The record / Replay is accessible in the top of the window :
 You can now replay your record infinitely by pressing "replay"
 
 # NCalc Editor
-See [Binding Editor overview](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Bindings#binding-editor-overview)
+See [Binding Editor overview](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Bindings#binding-editor-overview)
 
 The editor can be accessed for some easy formula testing from the properties list, it will be accessible too from DashStudio bindings, Screen editor or even Led Layout editor : 
 
@@ -24,9 +24,9 @@ The editor can be accessed for some easy formula testing from the properties lis
 
 # Ncalc References
 
-* [Value types](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Language-basics#values)
-* [Operators](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Language-basics#operators)
-* [SimHub additionnal Functions](https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting#additional-ncalc-functions)
+* [Value types](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Language-basics#values)
+* [Operators](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Language-basics#operators)
+* [SimHub additionnal Functions](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting#additional-ncalc-functions)
 
 # Getting the speed, where all begins.
 

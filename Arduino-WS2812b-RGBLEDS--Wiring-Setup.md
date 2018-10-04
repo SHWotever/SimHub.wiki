@@ -18,7 +18,7 @@ LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be 
 
 ## Arduino Setup 
 
-See : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
+See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
 You must configure how many leds are plugged (not how many strands !)
 ![](https://i.imgur.com/YZuwmJZ.png)

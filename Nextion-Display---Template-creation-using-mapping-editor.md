@@ -55,7 +55,7 @@ You can find a little step by step video (click to view) :
 
 ### Upload the template to the nextion
 
-**If you use an arduino micro as a bridge please see dedicated iunstructions here : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro**
+**If you use an arduino micro as a bridge please see dedicated iunstructions here : https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro**
 
 **Before uploading always close simhub to avoid any conflicts !**
 
@@ -135,7 +135,7 @@ Roles and bindings can be combined, the priority evaluation will be evaluated pe
 
 It's highly suggested to use as much possible the "all pages" mappings and roles, it will avoid you the repetitive task to map the same things on all similar pages. That's why it's very important to name similar things with the same name on all pages.
 
-The formulas are written using NCALC or JavaScript (see wiki https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction)
+The formulas are written using NCALC or JavaScript (see wiki https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction)
 
 ### Components "On Click" event
 

@@ -10,7 +10,7 @@ For two fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling)
 
 ## More power ?
 
-For high amps fans like boat blowers you might want to use Monster moto shield instead of Motor shield v2 : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It#monster-moto-shield
+For high amps fans like boat blowers you might want to use Monster moto shield instead of Motor shield v2 : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#monster-moto-shield
 
 ## Optional parts
 - 3d Printed Fan shroud et support (https://www.thingiverse.com/thing:2884277)
@@ -36,12 +36,12 @@ Stack the shield to the arduino, and plug the 12v power source to the barrel jac
 
 # Uploading the sketch 
 
-See [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
+See [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
 
 ![](https://i.imgur.com/Uf77aPw.png)
 
 # Configure Shake It 
-See [ShakeIt](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It) for general instructions.
+See [ShakeIt](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It) for general instructions.
 
 ## Enable speed effect 
 ![](https://i.imgur.com/avvxKI3.png)

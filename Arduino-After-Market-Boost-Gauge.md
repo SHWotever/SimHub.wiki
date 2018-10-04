@@ -24,7 +24,7 @@ NB : If you don't use the default pin (D5) please ensure to use a PWM Pin.
 
 # Arduino Setup 
 
-See : https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
+See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
 # Calibration
 

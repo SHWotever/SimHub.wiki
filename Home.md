@@ -1,11 +1,11 @@
 # SimHub general
 - Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/)
-- [SimHub troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Troubleshootings)
-- [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
+- [SimHub troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Troubleshootings)
+- [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Supported games and data
 
-- [Games config and troubleshooting](https://github.com/zegreatclan/AssettoCorsaTools/wiki/SimHub-Basics----Games-config-and-troubleshooting)
+- [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 
 
 
@@ -14,45 +14,45 @@
 
 ![](https://i.snag.gy/jH9tAk.jpg)
 
-- [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
-- [Multiple arduino support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Multiple-devices-support)
-- [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Tm1638-Display-Wiring)
+- [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
+- [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
+- [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637 7 segment display
 - MAX7219/MAX7221 7 segment display 
-- [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-MAX7219-Matrix-Wiring)
-- [WS2812B RGB Leds](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
-- [20x4 LCD wiring and configuration](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-20x4-I2C-LCD)
+- [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
+- [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
+- [20x4 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-I2C-LCD)
 - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
-- [After Market Tach Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Tach-support)
-- [After Market Boost Gauge](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Boost-Gauge)
-- [After Market Speedo](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Speedo-support)
-- [Press buttons](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Press-Buttons)
-- [ShakeIt Vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
-- [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
-- [TroubleShoot Serial Ports conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
+- [After Market Tach Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support)
+- [After Market Boost Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Boost-Gauge)
+- [After Market Speedo](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Speedo-support)
+- [Press buttons](https://github.com/zegreatclan/SimHub/wiki/Arduino-Press-Buttons)
+- [ShakeIt Vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
+- [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
+- [TroubleShoot Serial Ports conflicts](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Tactile Feedback and Wind Simulation 
-- [ShakeIt for vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
-- [ShakeIt for wind simulation](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-ShakeIt-Wind-simulation)
-- [ShakeIt for bass shakers](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Shake-It-for-bass-shakers)
+- [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
+- [ShakeIt for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
+- [ShakeIt for bass shakers](https://github.com/zegreatclan/SimHub/wiki/Shake-It-for-bass-shakers)
 
 # Nextion support
 
 ![](https://i.snag.gy/cTomif.jpg)
 
-- [Nextion wiring and upload](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display)
-- [Nextion wiring through an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
-- [Installing a legacy template (HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Installing-a-legacy-template)
+- [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display)
+- [Nextion wiring through an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
+- [Installing a legacy template (HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-a-legacy-template)
 - [Installing an editor template (new version : HMI + HMISTRUCT + .hmijmap files)](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
-- [Template creation using mapping editor](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Template-creation-using-mapping-editor)
-- [Migrating legacy templates to editor templates](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
+- [Template creation using mapping editor](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Template-creation-using-mapping-editor)
+- [Migrating legacy templates to editor templates](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
 # Dash Studio
 
-- [Introduction](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio)
-- [Tutorial](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Creation-Tutorial)
-- [DashStudio Bindings](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio---Bindings)
-- [Keyboard Shortcuts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio-Designer-Shortcuts)
-- [Dash Studio Overlays](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Dash-Studio-Overlays)
+- [Introduction](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio)
+- [Tutorial](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Creation-Tutorial)
+- [DashStudio Bindings](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Bindings)
+- [Keyboard Shortcuts](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio-Designer-Shortcuts)
+- [Dash Studio Overlays](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio-Overlays)
 
 # Additional plugins
 

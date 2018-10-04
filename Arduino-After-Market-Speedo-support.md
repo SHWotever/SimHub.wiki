@@ -5,7 +5,7 @@
 - **Since speedos are mostly found in old clusters their characteristics will vary a lot. _I can't and I won't_ give any advices on how you have to wire your speedo, but google should help you ;)**
 
 # Wiring 
-Depending of your tach it may require 5V or 12V signal. If it supports only 12v you may need to use a 5v to 12v wiring (identical to the [Tach wiring](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-After-Market-Tach-support/) )
+Depending of your tach it may require 5V or 12V signal. If it supports only 12v you may need to use a 5v to 12v wiring (identical to the [Tach wiring](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support/) )
 If your speedo can work on 5V you can plug it directly to a free arduino pin.
 
 # Arduino configuration

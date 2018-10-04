@@ -52,7 +52,7 @@ Using the shield stacked on arduino UNO
 # Arduino setup
 
 - Enable the motor shields using the arduino setup tool 
-https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
+https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
 - Enable Shake It plugin in SimHub settings
    - 1 : Go to settings / plugins
@@ -108,7 +108,7 @@ https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup
 ## How to configure effects
 
 Default settings are neutral you need to configure Simhub to match your hardware needs and your tastes.
-To configure it you can enable "Live output preview" to see in real time the effects. You can also use the record/replay feature to tune it later out of game. (see https://github.com/zegreatclan/AssettoCorsaTools/wiki/NCalc-scripting---Introduction#getting-live-data-while-working)
+To configure it you can enable "Live output preview" to see in real time the effects. You can also use the record/replay feature to tune it later out of game. (see https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction#getting-live-data-while-working)
 
 ## Fanatec pedals vibration motor support
 
