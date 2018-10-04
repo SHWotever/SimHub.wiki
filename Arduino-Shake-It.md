@@ -25,10 +25,24 @@ SimHub is using the following addresses :
 - Shield 2 : 0x61, Rightmost jumper closed
 - Shield 3 : 0x62
 
+## Monster Moto Shield
+
+Monster moto shield can be used for higher power requirements like boat blowers. 
+
+> Note There are various boards quality available, and defective boards happens more often as it should. You can test your board using the sparkfun sample code http://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/MonsterMoto_Shield_Example.pde
+
+**For high power applications you might need to add a passive cooling (heatsink, or eventually active (heatsink + fan ) to the board chips**
+
+Just plug the shield to the arduino : 
+
+![](https://i.imgur.com/1yt29DU.png)
+
 
 ## DK Motor shield (Or clone), Board not recommanded
 
+
 The DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
+
 
 Using the shield stacked on arduino UNO 
 ![](https://i.imgur.com/mI3nq6n.png)
