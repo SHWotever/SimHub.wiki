@@ -26,6 +26,11 @@ Take care of stock browsers coming on some android devices, they are most of the
 
 Make sure to be on the same lan network than your computer, avoid any guest wifi, different subnetworks between wifi and wired network.
 
+### Make sure to use the correct IP
+
+Your computer IP may have changed and you may need to update your favourites. Go in the mobile access assistant to take the latest address
+
+If you want to ensure a stable IP address you can allocate a static IP in your router configuration.
 
 ### Try to reboot your router
 
