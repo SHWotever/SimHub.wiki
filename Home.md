@@ -16,8 +16,8 @@
 
 - [Arduino Setup](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino--Setup)
 - [Multiple arduino support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Multiple-devices-support)
-- [TM1638](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Tm1638-Display-Wiring)
-- TM1637
+- [TM1638 7 segment display with optinnal leds](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Tm1638-Display-Wiring)
+- TM1637 7 segment display
 - MAX7219/MAX7221 7 segment display 
 - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-MAX7219-Matrix-Wiring)
 - [WS2812B RGB Leds](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
