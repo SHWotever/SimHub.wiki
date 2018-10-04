@@ -1,6 +1,6 @@
 # SimHub general
 - Downloads : [RaceDepartment](http://www.racedepartment.com/downloads/simhub-diy-sim-racing-dash.10252/) or [Mirror](http://www.simhubdash.com/downloads/)
-- [SimHub troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Troubleshootings)
+- [SimHub general troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Troubleshootings)
 - [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Supported games and data
