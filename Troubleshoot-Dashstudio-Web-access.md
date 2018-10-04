@@ -12,7 +12,7 @@ If it does not shows, the TCP port (8888) may be used by another app you can try
 
 ### Open your firewall
 
-Simhub will open the windows defender firewall at install. However it can't control other vendors firewalls or antiviruses. Make sure to allow in your firewall incoming connections to SimHub (port 8888 and 8889 by default).
+Simhub will open the windows defender firewall at install. However it can't control other vendors firewalls or antiviruses. Make sure to allow in your firewall incoming connection to SimHub (port 8888 and 8889 by default).
 
 Take care some firewalls are part of antiviruses suites and are well hidden), I can't give specific instructions as it is specific to each antivirus suite/firewall, you need to refer to your vendor manual.
 
@@ -24,11 +24,11 @@ Take care of stock browsers coming on some android devices, they are most of the
 
 ### Check your network configuration
 
-Make sure to be on the same lan network than your computer, avoid any guest wifi, different subnetworks between wifi and wired network.
+Make sure to be on the same lan network than your computer, avoid any guest WiFi, different subnetworks between wifi and wired network.
 
 ### Make sure to use the correct IP
 
-Your computer IP may have changed and you may need to update your favourites. Go in the mobile access assistant to take the latest address
+Your computer IP may have changed and you may need to update your favorites. Go in the mobile access assistant to take the latest address
 
 If you want to ensure a stable IP address you can allocate a static IP in your router configuration.
 
@@ -46,21 +46,21 @@ VPN softwares can isolate your local computer and prevent SimHub access
 
 Try to reboot your router as some models can be quite erratic (I've encountered this case a few times)
 
-### Make sure to have a correct wifi connection
+### Make sure to have a correct WiFi connection
 
 Proper low latency communication requires a proper network ;)
 
-## Avoid stealing the bandwith
+### Avoid stealing the bandwidth
 
-Cut any torrent/downloads using the wifi 
+Cut any torrent/downloads using the WiFi 
 
-## Make sure to use chrome on Android/PC or Safari on IOS
+### Make sure to use chrome on Android/PC or Safari on IOS
 
 These will give the best compatibility and performances for each platforms.
 
 Take care of stock browsers coming on some android devices, they are most of the time outdated engines and does not offers a correct compatibility 
 
-## Maybe your device is outdated or not properly optimized ?
+### Maybe your device is outdated or not properly optimized ?
 
 Ipad retina does not works well as it's not capable to handle it's resolution.
 Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. 
