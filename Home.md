@@ -32,7 +32,7 @@ Thanks to Dan Allongo for RF1 plugin : https://github.com/dallongo/rFactorShared
 - [Press buttons](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Press-Buttons)
 - [ShakeIt Vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Custom-Arduino-hardware-support)
-- [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/TroubleShoot-comport-conflicts)
+- [TroubleShoot comport conflicts](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/AssettoCorsaTools/wiki/Arduino-Shake-It)
