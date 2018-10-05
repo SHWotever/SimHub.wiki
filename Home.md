@@ -58,7 +58,7 @@
 
 # Additional plugins
 
-- [Joystick Plugin : read wheel/gamepads/wheels inputs](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Joystick plugin)
+- [Joystick Plugin : read wheel,gamepads,wheels inputs](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Joystick plugin)
 - [Keyboard Emulator Plugin : emulate keyboard](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Keyboard-Emulator-Plugin)
 - [Audio control plugin : get audio data and play sounds](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Audio-Control-Plugin)
 - [Shell plugin : start external app/script as an action](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Audio-Control-Plugin)
