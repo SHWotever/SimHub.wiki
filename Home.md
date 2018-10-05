@@ -60,55 +60,6 @@
 
 
 
-## Joystick plugin
-
-_The `Joystick plugin` must be activated prior to it's utilization_
-
-`Joystick plugin` allows to manage inputs of DirectInput gamepads/joysticks/wheels
- 
-When enabled you can use your device to trigger actions in SimHub (ie : changing current screen)
-
-## Audio Control Plugin
-
-_The `Audio Control Plugin` must be activated n the settings panel prior to it's utilization_
-
-Audio control plugin provides ability to get audio data from the current sound card, audio peak and simple FFT data (frequency data). It also allows to trigger a sound using SimHub events mappings
-
-### Exposed properties
-
-![](https://i.snag.gy/ghPrdV.jpg)
-
-### Play a sound
-
-Add a mp3 file to the `Sounds` folder, restart SimHub, you can now map events or inputs to `AudioControlPlugin.Play_XXX`
-
-![](https://i.snag.gy/EZrltY.jpg)
-
-
-## Shell Plugin
-
-`Shell Plugin` allows to add actions in SimHub pointing to anything which can be started by windows.
-
-Examples : 
-- Shortcut to a program
-- Batch files
-- AutoHotKey scripts
-- ... much more ...
- 
-To add en entry copy it in the `ShellMacros` folder of SimHub, then restart SimHub, the new actions will be available in input and event mappings
-
-![](https://i.snag.gy/xMSuNW.jpg)
-
-## Keyboard Emulator Plugin
-
-_The `Keyboard Emulator Plugin` must be activated n the settings panel prior to it's utilization_
-
-The `Keyboard Emulator Plugin` allows you to bind any supported SimHub inputs (Joystick, TM1638 buttons, arduino buttons) on a keyboard combination.
-
-> NB : for more complex cases, such as keyboard macro, you can use `Autohotkey` in combination of to the `Shell Plugin` 
-
- ![](https://i.snag.gy/UR7qap.jpg)
-
 # Special thanks !
 
 Thanks to @The Iron Wolf for it's amazing job on RF2 plugin : https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin
