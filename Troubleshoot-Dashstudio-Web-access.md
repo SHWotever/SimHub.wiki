@@ -40,7 +40,7 @@ Try to reboot your router as some models can be quite erratic (I've encountered 
 
 VPN softwares can isolate your local computer and prevent SimHub access
 
-# Dash is lagging
+# Dash is lagging or randomly disconnecting
 
 ### Try to reboot your router
 
