@@ -35,6 +35,7 @@ If you want to ensure a stable IP address you can allocate a static IP in your r
 ### Do not use https
 
 Make sure to type `http://ip:8888` not `https://ip:8888`
+Some browser recently enforced https automatic suggestion.
 
 ### Try to reboot your router
 
