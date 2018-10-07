@@ -24,7 +24,10 @@ Take care of stock browsers coming on some android devices, they are most of the
 
 ### Check your network configuration
 
-Make sure to be on the same lan network than your computer, avoid any guest WiFi, different subnetworks between wifi and wired network.
+Make sure to be on the same lan network than your computer : 
+* Avoid any guest WiFi. 
+* Also avoid WiFi repeaters which could prevent you to reach your computer.
+* Avoid different subnetworks between wifi and wired network. 
 
 ### Make sure to use the correct IP
 
