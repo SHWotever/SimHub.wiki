@@ -32,6 +32,10 @@ Your computer IP may have changed and you may need to update your favorites. Go 
 
 If you want to ensure a stable IP address you can allocate a static IP in your router configuration.
 
+### Do not use https
+
+Make sure to type `http://ip:8888` not `https://ip:8888`
+
 ### Try to reboot your router
 
 Try to reboot your router as some models can be quite erratic (I've encountered this case a few times)
