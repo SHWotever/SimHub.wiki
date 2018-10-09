@@ -10,6 +10,14 @@ If it does not shows, the TCP port (8888) may be used by another app you can try
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
+### Check if framewhork 4.7.2 has been correctly installed
+
+If the previous test fails, make sure the framework 4.7.2 has been installed : https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-10
+
+**Warning** the Framework 4.7.2 is not supported on the following deprecated windows 10 versions, you will need to update windows before :
+* Windows 10 1507
+* Windows 10 1511
+
 ### Open your firewall
 
 Simhub will open the windows defender firewall at install. However it can't control other vendors firewalls or antiviruses. Make sure to allow in your firewall incoming connection to SimHub (port 8888 and 8889 by default).
