@@ -10,7 +10,7 @@ If it does not shows, the TCP port (8888) may be used by another app you can try
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
-### Check if framewhork 4.7.2 has been correctly installed
+### Check if framework 4.7.2 has been correctly installed
 
 If the previous test fails, make sure the framework 4.7.2 has been installed : https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-10
 
