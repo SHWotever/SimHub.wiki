@@ -55,7 +55,7 @@ You can find a little step by step video (click to view) :
 
 ### Upload the template to the nextion
 
-**If you use an arduino micro as a bridge please see dedicated iunstructions here : https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro**
+**If you use an arduino micro as a bridge please see dedicated iunstructions here : https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#uploading-nextion-template-through-arduino-micro**
 
 **Before uploading always close simhub to avoid any conflicts !**
 
