@@ -3,6 +3,16 @@
 Simhub only offers one ws2812b output on the arduino. Leds can come in various form factors and can be cascaded (single leds, 8x strand, circle ...) 
 
 ![](https://i.imgur.com/ihIiqoI.png)
+
+## Caution to RGB encoding !
+
+Some ws2812b may have a different RGB encoding and colors may be reversed. Simhub offers a way to configure the encoding at setup, but you can't mix encoding between multiple cascaded strands. 
+
+
+![](https://i.imgur.com/DjgXfA0.png)
+
+See [#known-strands-which-have-a-different-encoding](#known-strands-which-have-a-different-encoding-) for a list of knwon models having this "difference"
+
 ## Wiring
 
 ```
@@ -22,4 +32,9 @@ See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
 You must configure how many leds are plugged (not how many strands !)
 ![](https://i.imgur.com/YZuwmJZ.png)
+
+## Known strands which have a different encoding
+
+![](https://i.imgur.com/01nVO9l.png)
+
 
