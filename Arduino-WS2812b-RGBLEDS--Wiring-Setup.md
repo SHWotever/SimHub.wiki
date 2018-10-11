@@ -11,7 +11,7 @@ Some ws2812b may have a different RGB encoding and colors may be reversed. Simhu
 
 ![](https://i.imgur.com/DjgXfA0.png)
 
-See [#known-strands-which-have-a-different-encoding](#known-strands-which-have-a-different-encoding-) for a list of knwon models having this "difference"
+See [#known-strands-which-have-a-different-encoding](#known-strands-which-have-a-different-encoding) for a list of knwon models having this "difference"
 
 ## Wiring
 
