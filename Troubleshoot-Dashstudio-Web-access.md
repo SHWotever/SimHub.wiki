@@ -64,7 +64,7 @@ Try to reboot your router as some models can be quite erratic (I've encountered 
 
 ### Make sure to have a correct WiFi connection
 
-Proper low latency communication requires a proper network ;)
+Proper low latency communication requires a proper network ;) Unstable connections will break Simhub data transmission and force reconnects
 
 ### Avoid stealing the bandwidth
 
@@ -80,3 +80,10 @@ Take care of stock browsers coming on some android devices, they are most of the
 
 Ipad retina does not works well as it's not capable to handle it's resolution.
 Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. 
+
+### Adapt the rendering speed to your conditions
+
+If you are in this case, nothing is lost, you can adapt Simhub to send data slower in order to keep your device "breathing" : 
+You change the update speed and enable the data update control (data update control with regulate the data sent to the device depending of the data actually rendered on the device, this is not suitable in any situation but can avoid drowning your device in case in bulky network or slow device
+
+![](https://i.imgur.com/fbxHcoC.png)
