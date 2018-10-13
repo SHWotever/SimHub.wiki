@@ -33,6 +33,9 @@ See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 You must configure how many leds are plugged (not how many strands !)
 ![](https://i.imgur.com/YZuwmJZ.png)
 
+## Some advanced leds usage examples : 
+https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
+
 ## Known strands which have a different encoding
 
 ![](https://i.imgur.com/01nVO9l.png)
