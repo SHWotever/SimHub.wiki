@@ -4,3 +4,5 @@ However UDP data can only be received by only one application. To get around thi
 To enable UDP forwarding Simply go into the game settings to choose the port and enable it for the games you may want :
 
 ![](https://i.imgur.com/ykiuJiF.png)
+
+For more complex use cases (multiple redirections, another IP ...) you can use the UDP relay plugin : https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--UDP-Relay
