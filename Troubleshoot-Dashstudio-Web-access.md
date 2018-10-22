@@ -1,3 +1,11 @@
+# Index 
+
+- [I can't access to the dash](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access#i-cant-
+access-to-the-dash)
+- [I can't change/scroll through pages](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access#i-
+cant-changescroll-through-pages)
+- [Dash is lagging or randomly disconnecting](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access#dash-is-lagging-or-randomly-disconnecting)
+
 # I can't access to the dash
 
 ### Check is simhub server is running :
