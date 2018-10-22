@@ -56,6 +56,11 @@ Try to reboot your router as some models can be quite erratic (I've encountered 
 
 VPN softwares can isolate your local computer and prevent SimHub access
 
+# I can't change/scroll through pages
+
+Make sure to do it when game is running as simhub has roles affected to pages (when in game or out of game/idle) 
+When no page is defined in the dash for the current mode, Simhub will lock the dash to the first page available.
+
 # Dash is lagging or randomly disconnecting
 
 ### Try to reboot your router
