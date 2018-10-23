@@ -33,6 +33,10 @@ See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 You must configure how many leds are plugged (not how many strands !)
 ![](https://i.imgur.com/YZuwmJZ.png)
 
+## Testing your leds
+
+During the setup you can configure the sketch in "testing" mode, it will light up all the leds in red. This won't totally ensure you that your hardware is totally working but it's a first test to do in case of issues.
+
 ## Some advanced leds usage examples : 
 https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
 
