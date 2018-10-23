@@ -35,7 +35,9 @@ You must configure how many leds are plugged (not how many strands !)
 
 ## Testing your leds
 
-During the setup you can configure the sketch in "testing" mode (see Arduino setup capture above), it will light up all the leds in red. This won't totally ensure you that your hardware is totally working but it's a first test to do in case of issues.
+During the setup you can configure the sketch in "testing" mode (see Arduino setup capture above), it will light up all the leds in red. This won't totally ensure you that your hardware is totally working but it's a first test to do in case of issues. If all leds are not lighting up, check your wiring and eventually change the first led strand showing issues. 
+
+ws2812b Leds works like a "chain", if one led is not working it may not send data to the next one and all the next leds would be dead.
 
 ## Some advanced leds usage examples : 
 https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
