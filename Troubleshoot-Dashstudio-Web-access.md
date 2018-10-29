@@ -89,6 +89,6 @@ Some devices may not be properly optimized such as Samsung galaxy A6 even if the
 ### Adapt the rendering speed to your conditions
 
 If you are in this case, nothing is lost, you can adapt Simhub to send data slower in order to keep your device "breathing" : 
-You change the update speed and enable the data update control (data update control with regulate the data sent to the device depending of the data actually rendered on the device, this is not suitable in any situation but can avoid drowning your device in case in bulky network or slow device
+You can change the update speed and enable the data update control. Data update control will regulate the data sent to the device depending of the data actually rendered on the device, this is not suitable in any situation but can avoid drowning your device in case in bulky network or slow device
 
 ![](https://i.imgur.com/fbxHcoC.png)
