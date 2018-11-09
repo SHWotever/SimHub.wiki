@@ -31,7 +31,7 @@
 - [Press buttons](https://github.com/zegreatclan/SimHub/wiki/Arduino-Press-Buttons)
 - [ShakeIt Vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
-- [TroubleShoot Serial Ports conflicts](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
+- [BMW E36 Water temperature, Fuel gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino----BMW-E36-Water-temperature,-Fuel-gauge)
 
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
