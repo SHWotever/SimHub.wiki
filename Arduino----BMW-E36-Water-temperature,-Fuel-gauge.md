@@ -13,7 +13,7 @@ If your gauge can work on 5V PWM you can plug it directly to a free arduino pin.
 # E36 WIRING using arduino nano or uno 
 
 ## WIRING
-**Wiring courtesy of Melly (aka Marguux)**
+**Wiring courtesy of Melly (aka Morguux)**
 ![](https://i.snag.gy/gq0SlJ.jpg)
 
 ## Arduino pinout
