@@ -12,14 +12,21 @@ If your gauge can work on 5V PWM you can plug it directly to a free arduino pin.
 
 # E36 WIRING using arduino nano or uno 
 
+## WIRING
 **Wiring courtesy of Melly (aka Marguux)**
 ![](https://i.snag.gy/gq0SlJ.jpg)
 
-Arduino
+## Arduino pinout
+
 - set tach to arduino pin 2 
 - set speedo to arduino pin 3 
 - set fuel to arduino pin 5
 - set temp to arduino pin 6
+
+> Ready to use arduino nano/uno setup tool profile : 
+   http://simhubdash.com/wiki/e36_cluster.tfp
+   ![](https://i.imgur.com/2aEQWkw.png)
+
 
 # CALIBRATION
 
