@@ -76,3 +76,6 @@ Modulation allows you to set how effects will be held over time, it offers 3 opt
 - Adaptive : the current effect volume will be held longer if they are higher, this mode is useful for games like dirt rally where big jumps reception can be really short and be felt even if the shock is massive
 - Fat : all effects will be held longer no matter their volume, this mode is not recommanded
 
+## Known issues
+
+- RF2 Callaway Corvette C7 GT3-R mod does not reports wheel grip preventing the wheel slide/lock/ acceleration lock to work.
