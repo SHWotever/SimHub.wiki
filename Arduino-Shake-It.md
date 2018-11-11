@@ -38,7 +38,7 @@ Just plug the shield to the arduino :
 ![](https://i.imgur.com/1yt29DU.png)
 
 
-## DK Motor shield (Or clone), Board not recommanded
+## DK Motor shield (Or clone), Board not recommended
 
 
 The DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
@@ -47,7 +47,7 @@ The DK Motor shield has limited power, if you can you should take the Adafruit M
 Using the shield stacked on arduino UNO 
 ![](https://i.imgur.com/mI3nq6n.png)
 
-> You can eventually push the power source up to 12v for more power,at your own responsability
+> You can eventually push the power source up to 12v for more power, at your own responsibility
 
 # Arduino setup
 
@@ -107,8 +107,8 @@ https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
 ## How to configure effects
 
-Default settings are neutral you need to configure Simhub to match your hardware needs and your tastes.
-To configure it you can enable "Live output preview" to see in real time the effects. You can also use the record/replay feature to tune it later out of game. (see https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction#getting-live-data-while-working)
+Default settings are neutral, you need to configure Simhub to match your hardware needs and your tastes.
+To configure it, you can enable "Live output preview" to see the effects in real time. You can also use the record/replay feature to tune it later out of game. (see https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction#getting-live-data-while-working)
 
 ## Fanatec pedals vibration motor support
 
