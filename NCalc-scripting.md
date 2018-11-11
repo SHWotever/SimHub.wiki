@@ -20,7 +20,7 @@ Script is executed just before displaying screens and so can access to all the v
 
 #### NCalc variables
 
-All properties arte available to ncalc engine
+All properties are available to ncalc engine
 ex : 
 Reading game value exemple : 
 ```ini
@@ -48,7 +48,7 @@ https://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
 
 #####  `isnull(value, replacementvalue)`
 
-if `value` is null returns `replacementvalue` else returns `value`
+if `value` is null, returns `replacementvalue`, else returns `value`
 
 exemple : 
 ```ini
@@ -64,7 +64,7 @@ exemple :
 value=if(isnull([DataCorePlugin.GameData.NewData.Gear],'No Gear','Gear')
 ```
 ##### `format(value, format)`
-returns formated value with provided format
+returns formatted value with provided format
 
 exemple : 
 ```ini
