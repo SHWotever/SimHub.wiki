@@ -4,14 +4,14 @@
 
 Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
-If display still does not works, try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try these ones for each I2C address :
+If your display still does not work, try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try these ones for each I2C address :
 
 - https://github.com/marcoschwartz/LiquidCrystal_I2C -
 - https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
 - https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/NewliquidCrystal_1.3.4.zip
 
 **Warning**
-* The library must be replaced inside the SimHub arduinoide folder here `C:\Program Files (x86)\SimHub\_Addons\Arduino\ArduinoIDE\arduino-1.6.13\libraries`
+* The library must be replaced inside the SimHub ArduinoIDE folder here `C:\Program Files (x86)\SimHub\_Addons\Arduino\ArduinoIDE\arduino-1.6.13\libraries`
 * If the downloaded library does not comes with the exact name `LiquidCrystal_I2C` please rename it to this exact name.
 * Make sure to delete the old library folder `LiquidCrystal_I2C` before copying the new one
 
