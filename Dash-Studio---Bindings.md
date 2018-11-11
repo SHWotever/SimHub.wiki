@@ -2,7 +2,7 @@ Dash Studio offers a way to change dynamically any property of a component when 
 
 # Binding Button and binding status
 
-Basically you can makes dynamic any component property offering a `fx` (function) button in the property grid :
+Basically you can make any component property dynamic, offering a `fx` (function) button in the property grid :
 
 ![](https://i.snag.gy/cguzwx.jpg)
 
@@ -30,7 +30,7 @@ When you click on the binding button the binding editor will open :
 # Result formatting 
 
 The data coming from the game or as a result of a formula may not display properly. You may want to format it.
-There is differents formats strings depending of the data types.
+There are differently formatted strings depending of the data types.
 - Numbers : 
 
 | Format string  | Result        |
@@ -47,7 +47,7 @@ There is differents formats strings depending of the data types.
 
 When you define a binding on a property the formula will be evaluated for each data refresh incoming from the game up to the display refresh rate (~60 FPS).
 
-Sometimes you may want a component to refresh slower :
+Sometimes, you may want a component to refresh slower :
 * For readability
 * For performances
 
