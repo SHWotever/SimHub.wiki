@@ -1,12 +1,12 @@
 ## Prerequisites
 
-Simhub only offers one ws2812b output on the arduino. Leds can come in various form factors and can be cascaded (single leds, 8x strand, circle ...) 
+Simhub only offers one WS2812B output on the arduino. Leds can come in various form factors and can be wired together (single leds, 8x strand, circle ...) 
 
 ![](https://i.imgur.com/ihIiqoI.png)
 
-## Caution to RGB encoding !
+## Caution for RGB encoding !
 
-Some ws2812b may have a different RGB encoding and colors may be reversed. Simhub offers a way to configure the encoding at setup, but you can't mix encoding between multiple cascaded strands. 
+Some WS2812B modules may have a different RGB encoding and colors may be reversed. Simhub offers a way to configure the encoding at setup, but you can't mix encoding between multiple cascaded strands. 
 
 
 ![](https://i.imgur.com/DjgXfA0.png)
@@ -22,7 +22,7 @@ DIN -> D6
 4-7VDC -> 5V
 ```
  
-LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be used to cascade another strand/leds, and can't be used as an intput. 
+LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be used to cascade another strand/leds, and can't be used as an input. 
 
 ![](https://i.imgur.com/KQrDlPx.png)
 
@@ -30,14 +30,14 @@ LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be 
 
 See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
-You must configure how many leds are plugged (not how many strands !)
+You must configure how many total leds are connected (not how many strands !)
 ![](https://i.imgur.com/YZuwmJZ.png)
 
-## Testing your leds
+## Testing your Leds
 
 During the setup you can configure the sketch in "testing" mode (see Arduino setup capture above), it will light up all the leds in red. This won't totally ensure you that your hardware is totally working but it's a first test to do in case of issues. If all leds are not lighting up, check your wiring and eventually change the first led strand showing issues. 
 
-ws2812b Leds works like a "chain", if one led is not working it may not send data to the next one and all the next leds would be dead.
+WS2812B Leds works like a "chain", if one led is not working it may not send data to the next one and all the next leds would be dead.
 
 ## Some advanced leds usage examples : 
 https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
