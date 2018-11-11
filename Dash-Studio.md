@@ -1,13 +1,13 @@
 # Dash Studio
 
-## What is dash studio ?
+## What is Dash Studio ?
 
 Dash studio is WYSYWIG DASH editor, with a full editor and ability to use every data available in supported games.
 
 ![](DashStudio_DashPreview.gif) 
 
 
-Dash Studio is powered by WPF a full graphics accelerated technology.
+Dash Studio is powered by WPF, a fully graphics accelerated technology.
 
 ## Enable dash studio
 
@@ -20,14 +20,7 @@ Dash Studio is powered by WPF a full graphics accelerated technology.
 
 ## Import a dashboard
 
-In SimHub installation folder copy your downloaded dashboard folder into the `DashTemplates` folder.
-
-Dashboard folder stucture should be the following :
-
-- DashTemplates
-   - MyDashboard
-    	- MyDashboard.djson
-
+Double click on your downloaded .simhubdash file and it will be automatically imported into SimHub
 
 Custom dashboard may require custom font. In order to install them right click on the font and click on `install` :
 
@@ -36,7 +29,7 @@ Custom dashboard may require custom font. In order to install them right click o
  
 ## Share a dashboard
 
-Simply copy and share your dashboard folder available in `DashTemplates` folder
+Simply click on the "more" tab on a dash and click "Export Dashboard"
 
 ## Run Dashboard
 
