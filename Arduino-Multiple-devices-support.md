@@ -18,13 +18,13 @@ All the other features will be replicated on all the arduinos (Tach, boost, Gear
 - Enable multiple USB in Simhub
      ![](https://i.imgur.com/5Ffh6KH.png)
 
-- _[Optionnal, recommended for a first setup]_ In the multi USB settings remove all the previously detected devices :
+- _[Optional, recommended for a first setup]_ In the multi USB settings remove all the previously detected devices :
      ![](https://i.imgur.com/dUvWWOF.png)
 
 - Press Scan now, and waid for the button to unlock, all the detected devices should appear in the list
      ![](https://i.imgur.com/XTGdnRI.png)
 
-- Optionally, reorder devices, since all the arduino are aggregated as a single big device, the order maters 
+- Optionally, reorder devices, since all the arduino are aggregated as a single big device, the order matters 
      ![](https://i.imgur.com/59YQrKL.png)
 
 - Press apply to take the new configuration into account 
@@ -32,7 +32,7 @@ All the other features will be replicated on all the arduinos (Tach, boost, Gear
 
 - Simhub will now connect to the configured devices.
 
-# Trouble shooting and tips
+# Troubleshooting and tips
 
 - Multi USB **requires** unique names for each arduino
 - Each arduino have a fixed display order : 
