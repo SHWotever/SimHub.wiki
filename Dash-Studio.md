@@ -2,7 +2,7 @@
 
 ## What is Dash Studio ?
 
-Dash studio is WYSYWIG DASH editor, with a full editor and ability to use every data available in supported games.
+Dash studio is a WYSYWIG DASH editor, with a full editor and ability to use every data available in supported games.
 
 ![](DashStudio_DashPreview.gif) 
 
