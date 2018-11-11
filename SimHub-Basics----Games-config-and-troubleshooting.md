@@ -1,19 +1,19 @@
 # Configure games
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
-> Note : This message only appears to show instructions for the current game, It does not indicates if the game has been correctly configured or not
+> Note : This message only appears to show instructions for the current game, It does not indicate if the game has been correctly configured or not
 
 ![](https://i.imgur.com/wy7wzSC.png)
 
 # Automatic game configuration
 
-If the game has been detected as installed and SimHub has the ability to configure the game for you you will see the following message allowing to install the plugin or configure the game : 
+If the game has been detected as installed and SimHub has the ability to configure the game for you, you will see the following message allowing to install the plugin or configure the game : 
 
 ![](https://i.imgur.com/rUTl2hc.png)
 
 # Check if Simhub is connecting
 
-After entering in a race Switch to SimHub you will see in the title "Game connected" (Most of the games Simhub will show as deconnected when you are in the menus)
+After entering in a race, Switch to SimHub and you will see in the title "Game connected" (Most of the games Simhub will show as disconnected while you are in the menus)
 
 ![](https://i.imgur.com/uwwcPMF.png)
 
@@ -21,17 +21,17 @@ After entering in a race Switch to SimHub you will see in the title "Game connec
 
 If somehow the game connection does not works here a review list :
 
-- Does your game is legal ? If not it's probably why SimHub won't work. Steam shop is a good way to solve this ...
+- Is your game legal ? If not, it's probably why SimHub won't work. Steam store is a good way to solve this ...
 - Try to reboot your computer
 - Your antivirus/firewall is not your friend in this situation, try to disable it and restart both Simhub and the game to check if it is causing troubles. (Some antiviruses blocks codemasters telemetry for instance)
-- Try to run SimHub as administrator. Steam randomly starts games as administrator which will prevent simhub from detecting the game. You can configure SimHub to run as administrator in the Settings to avoid connectivity problems.
+- Try to run SimHub as an administrator. Steam randomly starts games as administrator which will prevent simhub from detecting the game. You can configure SimHub to run as administrator in the Settings to avoid connectivity problems.
 ![](https://i.imgur.com/J3jwWGb.png)
 - Most games will be only recognized when you enter in a race (AC, Codemasters ...)
 
 
 ## Game specific troubleshooting
 
-### Assetto corsa
+### Assetto Corsa
 
 - Some mods may mess up AC shared memory, please try first official AC tracks and cars
 - Some Alternate launchers such as Content Manager, runs AC as administrator, please run SimHub as administrator in this case
