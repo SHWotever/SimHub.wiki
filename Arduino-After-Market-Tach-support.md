@@ -1,11 +1,11 @@
 # Important notes - Please read before
-- **There are thousands tach models and copies of various quality available, they may or may not work correctly, please take it into consideration before buying parts.**
+- **There are thousands of tacho gauge models and copies of varying quality available, they may or may not work correctly, please take this into consideration before buying parts.**
 - Speed of the tachometer is highly related to the tachometer itself
 - Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
 
 # Components
 
-- After market tachometer
+- Aftermarket tachometer
 - Arduino - 1 pcs
 - TIP-120 Darlington Transistor - 1 pcs
 - 2.2Kohm resistor - 1 pcs
@@ -37,7 +37,7 @@ The signal pin is supported exclusively on the digital pin 9 (D9)
 
 When configured in real mode the shown RPM will match sim RPM.
 
-To enable real mode uncheck 'Always use tachometer full range'
+To enable real mode, uncheck 'Always use tachometer full range'
 
 ## Full scale mode
 
