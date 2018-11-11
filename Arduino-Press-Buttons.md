@@ -9,6 +9,7 @@ Any momentary switch will do the trick.
 ## Configuration
 
 Set how many buttons are wired and pins used then upload the sketch
+
 ![](https://i.imgur.com/DmUlqRY.png)
 
 ## Usage 
