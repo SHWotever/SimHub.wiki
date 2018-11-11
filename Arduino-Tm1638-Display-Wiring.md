@@ -3,18 +3,18 @@
 
 This model is the most easy to use, and can be daisy chained in a few seconds using the ribbon cable :
 
-to add another module you simply need to add an aditionnal strobe (stb wire connected from arduino to the first module.
+In order to use an extra module, you simply need to add an additional strobe (stb wire connected from arduino to the first module).
 
-This shematics covers the wiring of two modules, to connect only one you don't need the stb1 wire (dashed orange)
+This schematic covers the wiring of two modules, to connect only one you don't need the stb1 wire (dashed orange)
 
 ![](https://i.imgur.com/6MS88S4.png)
 
 
 
-# Single Color Tm1638
-This model is the most widely found on ebay and such shops, it's smaller than the original version and only supports one led colors.
+# Single Colour TM1638
+This model is the most widely found on ebay and such shops, it's smaller than the original version and only supports one led colour.
 
-**When using this model you must edit the default tm1638 led mappings settings to show only green color (yes green !)**
+**When using this model, you must edit the default tm1638 led mappings settings to show only green color (yes green !)**
 
 ![](https://i.imgur.com/sfDWgXg.png)
 
