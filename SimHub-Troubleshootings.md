@@ -3,11 +3,11 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 # SimHub never started or the Arduino setup tool crashes
 
 * Make sure to have the .net Framework 4.6.2 installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
-* Make sure the your system is up to date (Windows seven must have at least the SP1 update)
+* Make sure the your system is up to date (Windows 7 must have at least the SP1 update installed)
 
-# Simhub exe disappears or antivirus detects SimHub
+# Simhub.exe disappears or antivirus detects SimHub
 
-Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory) some antiviruses can detect simhub as a Virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
+Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory), some antiviruses can detect simhub as a virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
 
 # SimHub won't work anymore 
 
