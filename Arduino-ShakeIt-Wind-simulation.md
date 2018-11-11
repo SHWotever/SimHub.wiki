@@ -1,19 +1,19 @@
 # Parts required
 - Arduino uno
 - Adafruit Motor shield v2
-- 12V **3pins** fan(s)
+- 12V **3 pin** fan(s)
 - 12V power source
 
-Estimated BOM : 
+Estimated Cost : 
 For one fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 15€
 For two fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 20€
 
 ## More power ?
 
-For high amps fans like boat blowers you might want to use Monster moto shield instead of Motor shield v2 : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#monster-moto-shield
+For high amps fans like boat blowers, you may want to use a Monster moto shield instead of a Motor shield v2 : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#monster-moto-shield
 
 ## Optional parts
-- 3d Printed Fan shroud et support (https://www.thingiverse.com/thing:2884277)
+- 3d Printed Fan shroud support (https://www.thingiverse.com/thing:2884277)
 ![](https://i.imgur.com/sPVzKkV.png)
 ![](https://i.imgur.com/m1PeZci.png)
 
@@ -21,7 +21,7 @@ For high amps fans like boat blowers you might want to use Monster moto shield i
 
 ## Identifying fan pins
 
-For this wiring you need to identify GND and 12v pins of the fan, don't trust the color codes to identify the 12v pin, please refer to the connector, GND is always black hopefully : 
+For this wiring, you need to identify the GND and 12v pins of the fan, don't trust the colour codes to identify the 12v pin, please refer to the connector, GND is usually black hopefully : 
 
 ![](https://i.imgur.com/tcoXVPm.png)
 
@@ -30,7 +30,7 @@ For this wiring you need to identify GND and 12v pins of the fan, don't trust th
 You can plug more fans by using the other outputs (M2/M3/M4).
 ## Arduino
 
-Stack the shield to the arduino, and plug the 12v power source to the barrel jack of the arduino 
+Stack the shield to the arduino, and plug the 12v power source to the DC barrel jack of the arduino 
 
 ![](https://i.imgur.com/sXbUYeZ.png)
 
