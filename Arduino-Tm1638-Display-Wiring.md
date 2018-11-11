@@ -1,4 +1,4 @@
-# Dual color model
+# Dual Colour Model
 ![](https://i.imgur.com/MF6fOVM.png)
 
 This model is the most easy to use, and can be daisy chained in a few seconds using the ribbon cable :
@@ -11,7 +11,7 @@ This schematic covers the wiring of two modules, to connect only one you don't n
 
 
 
-# Single Colour TM1638
+# Single Colour Model
 This model is the most widely found on ebay and such shops, it's smaller than the original version and only supports one led colour.
 
 **When using this model, you must edit the default tm1638 led mappings settings to show only green color (yes green !)**
