@@ -3,17 +3,17 @@
 - **There are thousands of models of clusters and and gauges available, requiring different voltages/signals so they may or may not work correctly, please take it into consideration before buying parts.**
 - **NO SUPPORT WILL BE GIVEN for this feature as it relies on used hardware (used clusters) or unknown specs gauges (various gauges which can be found on aliexpress, ebay, amazon ...).**
 
-# Principes 
+# Principles 
 
-Simhub will generate PWM frequencies (0 to 5v signal) for these gauges. BMW36 cluster uses this kind of signal. Other clusters/gauges may vary.
+Simhub will generate PWM frequencies (0 to 5v signal) for these gauges. B36 cluster uses this kind of signal. Other clusters/gauges may vary.
 
-Depending of your gauge it may require 5V PWM or 12V PWM signal. If it supports only 12v you may need to use a 5v to 12v wiring (identical to the [Tach wiring](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support/) )
+Depending of your gauge it may require 5V PWM or 12V PWM signal. If it supports only 12v, you may need to use a 5v to 12v wiring (identical to the [Tach wiring](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support/) )
 If your gauge can work on 5V PWM you can plug it directly to a free arduino pin.
 
 # E36 WIRING using arduino nano or uno 
 
 ## WIRING
-**Wiring courtesy of Melly (aka Morguux)**
+**Wiring courtesy of Melly (aka MorGuux)**
 ![](https://i.snag.gy/gq0SlJ.jpg)
 
 ## Arduino pinout
