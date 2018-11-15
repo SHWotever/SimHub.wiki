@@ -1,8 +1,8 @@
 # Requirements
 
-- One free audio output (can be one sound card, screen jack output for HDMI screens, USB audio card), you need a dedicated sound output
+- One or more dedicated free audio interface (can be one sound card, screen jack output for HDMI screens, USB audio card). Simhub supports up to 8 channels par audio interface  and as many interfaces as required)
 - Dedicated Amplifier
-- Bassshakers (up to 4)
+- Bassshakers
 
 # Wiring 
 
@@ -10,14 +10,18 @@
 
 ## Connect your amplifier to the sound card
 
-### Stereo/mono mode (2 outputs)
+### Predefined Stereo/mono mode (2 outputs)
 - Connect the front or stereo output to your amplifier (usually green plug), 
 - Plug your bass shakers to amplifier
 
-### 4 channels (4 outputs)
+### Predefined 4 channels (4 outputs)
 - Connect the front output to your amplifier (usually green plug)
 - Connect the rear output to your amplifier (usually black plug)
 - Plug your bass shakers to amplifier
+
+### More channels
+
+Using the Advanced Output configuration (see below) you can allocate each channel to the effects you want. (Dont forget to configure your sound card to the appropriate number of channels)
 
 # Shake It for bass shakers configuration
 
