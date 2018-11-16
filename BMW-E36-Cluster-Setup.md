@@ -1,7 +1,7 @@
 # Important notes - Please read before
 
-- **There are thousands of models of clusters and and gauges available, requiring different voltages/signals so they may or may not work correctly, please take it into consideration before buying parts.**
 - **NO SUPPORT WILL BE GIVEN for this feature as it relies on used hardware (used clusters) or unknown specs gauges (various gauges which can be found on aliexpress, ebay, amazon ...).**
+- **There are thousands of models of clusters and and gauges available, requiring different voltages/signals so they may or may not work correctly, please take it into consideration before buying parts.**
 
 # Principles 
 
