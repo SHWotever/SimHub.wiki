@@ -8,3 +8,7 @@ Take care some cheap buttons easily burns do not heat them too much when solderi
 ![](https://i.imgur.com/2RIcYFx.png)
 
 **Avoid A6 and A7 as they don't have digital capability.**
+
+# Usage
+
+Buttons can be used in simhub for any arduino board, or be seen as Gamepad for arduino micro (when enabling the option)
