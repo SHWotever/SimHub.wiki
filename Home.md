@@ -23,6 +23,7 @@
 - MAX7219/MAX7221 7 segment display 
 - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
 - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
+     - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
 - [20x4 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-I2C-LCD)
 - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
 - [After Market Tach Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support)
@@ -33,6 +34,8 @@
 - [ShakeIt Vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
 - [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
 - [BMW E36 Water temperature, Fuel gauge](https://github.com/zegreatclan/SimHub/wiki/BMW-E36-Cluster-Setup)
+
+
 
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
