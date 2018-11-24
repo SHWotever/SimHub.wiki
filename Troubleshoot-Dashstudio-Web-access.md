@@ -37,6 +37,12 @@ Make sure to be on the same lan network than your computer :
 * Also avoid WiFi repeaters which could prevent you to reach your computer.
 * Avoid different subnetworks between wifi and wired network. 
 
+### Make sure your IP conforms to public/private range rules
+
+Sometimes your router may be configured to allocate public IP ranges for your local network, in this case SimHub will fail to suggest you the correct IP.
+
+In this case you can use `ipconfig` from the command prompt in order to get all your available ips : https://i.imgur.com/f5ksvYu.png
+
 ### Make sure to use the correct IP
 
 Your computer IP may have changed and you may need to update your favorites. Go in the mobile access assistant to take the latest address
