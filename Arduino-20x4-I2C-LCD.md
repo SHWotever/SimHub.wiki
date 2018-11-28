@@ -4,16 +4,18 @@
 
 Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
-If your display still does not work, try replacing the I2C lcd library (delete the old LiquidCrystal_I2C folder from arduino) and try these ones for each I2C address :
+If your display still does not work : 
+- Use testing mode in order to show "hello world" on the screen at arduino startup :
+![](https://i.imgur.com/4LrC6tt.png)
+- Verify contrast (it could be too low preventing you to see text), you can adjust contrast using the blue potentiometer on the I2C backpack.
+- Check the I2C address using I2C Scanner https://playground.arduino.cc/Main/I2cScanner, if the 22C scanner can't find the LCD check your wiring. 
+- Try using the alternative I2C LCD library available in the setup tool.
 
-- https://github.com/marcoschwartz/LiquidCrystal_I2C -
-- https://codeload.github.com/marcoschwartz/LiquidCrystal_I2C/zip/master 
-- https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/NewliquidCrystal_1.3.4.zip
+   ![](https://i.imgur.com/0w5C6x7.png)
 
-**Warning**
-* The library must be replaced inside the SimHub ArduinoIDE folder here `C:\Program Files (x86)\SimHub\_Addons\Arduino\ArduinoIDE\arduino-1.6.13\libraries`
-* If the downloaded library does not comes with the exact name `LiquidCrystal_I2C` please rename it to this exact name.
-* Make sure to delete the old library folder `LiquidCrystal_I2C` before copying the new one
+
+
+
 
 # Wiring
 ![](https://i.snag.gy/rnJHX3.jpg)
@@ -22,3 +24,12 @@ If your display still does not work, try replacing the I2C lcd library (delete t
 - Mega2560 : 20 (SDA), 21 (SCL)
 - Leonardo : 2 (SDA), 3 (SCL)
 - Due : 20 (SDA), 21 (SCL), SDA1, SCL1
+
+
+# What if your screen model is not supported after all tests
+
+If your screen model is not supported by one of the embedded libraries into SimHub you can submit your screen library with a working sample code, exact chip model of the I2C backpack and product link for reference as a feature request in https://github.com/zegreatclan/SimHub/issues/new. 
+
+### How to find a working library ?
+
+Trial and error, search google, ask the product seller .... It can be a very long quest.
