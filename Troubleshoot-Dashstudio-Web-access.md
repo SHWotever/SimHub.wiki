@@ -94,7 +94,7 @@ Take care of stock browsers coming on some android devices, they are most of the
 ### Maybe your device is outdated or not properly optimized ?
 
 Ipad retina does not works well as it's not capable to handle it's resolution.
-Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. 
+Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. If you are using such devices see the next point "Adapt the rendering speed to your conditions"
 
 ### Adapt the rendering speed to your conditions
 
