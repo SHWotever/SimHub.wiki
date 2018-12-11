@@ -77,6 +77,10 @@ Try to reboot your router as some models can be quite erratic (I've encountered 
 
 Proper low latency communication requires a proper network ;) Unstable connections will break Simhub data transmission and force reconnects
 
+### Be aware of firewalls
+
+Some firewalls may alter the connection quality and cause issues, try to disable it to see if it improves the situation.
+
 ### Avoid stealing the bandwidth
 
 Cut any torrent/downloads using the WiFi 
