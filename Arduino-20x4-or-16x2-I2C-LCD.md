@@ -5,11 +5,11 @@
 Screens may come with different I2C addresses, trying these addresses should help : `0x27` or `0x3f` 
 
 If your display still does not work : 
-- Use testing mode in order to show "hello world" on the screen at arduino startup :
+- **Use testing mode** in order to show "hello world" on the screen at arduino startup :
 ![](https://i.imgur.com/4LrC6tt.png)
-- Verify contrast (it could be too low preventing you to see text), you can adjust contrast using the blue potentiometer on the I2C backpack.
-- Check the I2C address using I2C Scanner https://playground.arduino.cc/Main/I2cScanner, if the 22C scanner can't find the LCD check your wiring. 
-- Try using the alternative I2C LCD library available in the setup tool.
+- **Verify contrast** (it could be too low preventing you to see text), you can adjust contrast using the blue potentiometer on the I2C backpack.
+- **Check the I2C address** using I2C Scanner https://playground.arduino.cc/Main/I2cScanner, if the 22C scanner can't find the LCD check your wiring. 
+- **Try using the alternative I2C LCD library** available in the setup tool.
 
    ![](https://i.imgur.com/0w5C6x7.png)
 
