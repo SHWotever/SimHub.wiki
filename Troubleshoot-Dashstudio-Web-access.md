@@ -1,3 +1,9 @@
+# How to access dashboards from tablets, phone or remote computer browser
+
+Follow the instructions available in dash studio :
+
+![](https://i.imgur.com/h2hlqHP.png)
+
 # I can't access the dash
 
 ### Check is simhub server is running :
