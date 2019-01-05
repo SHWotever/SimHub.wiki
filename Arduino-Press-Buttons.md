@@ -14,4 +14,4 @@ Set how many buttons are wired and pins used then upload the sketch
 
 ## Usage 
 
-Go into mappings then you can add a mapping to trigger a Simhub action
+Buttons can be used in simhub for any arduino board, or be seen as Gamepad for arduino micro (when enabling the option)
