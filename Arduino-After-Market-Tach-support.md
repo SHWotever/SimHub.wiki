@@ -1,6 +1,6 @@
 # Important notes - Please read before
 - **There are thousands of tacho gauge models and copies of varying quality available, they may or may not work correctly, please take this into consideration before buying parts.**
-- Speed of the tachometer is highly related to the tachometer itself
+- Speed of the tachometer needle is highly related to the tachometer itself
 - Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
 
 # Components
