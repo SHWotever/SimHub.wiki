@@ -6,7 +6,7 @@ Unfair sellers sells a chenese version of the nextion, these are branded TJCxxxx
 
 # Wiring nextion display
 
-> 7" nextion is not advised due to average performance
+> 5" and more nextion sizes are not advised due to average performance
 
 > 4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.
 
