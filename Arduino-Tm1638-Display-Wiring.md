@@ -25,3 +25,13 @@ This model is the most widely found on ebay and such shops, it's smaller than th
 ## Two modules wiring
 
 ![](https://i.imgur.com/TtTpH8o.jpg)
+
+
+## LED Configuration for single color TM1638
+
+Edit the default layout :
+
+![](https://i.imgur.com/LzI2hH4.png)
+
+Replace red with green in the second mapping :
+![](https://i.imgur.com/oZOBjd0.png)
