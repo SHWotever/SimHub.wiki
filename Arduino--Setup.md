@@ -13,7 +13,7 @@ Lots of setups should work stock with the arduino usb powering, but you may need
 
 # Soldering 
 
-Lot of issues (arduino disconnects, display errors ...) are caused by bad quality solders. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
+Most issues (arduino disconnects, display errors ...) are caused by bad quality solders. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
 
 https://learn.adafruit.com/adafruit-guide-excellent-soldering/making-a-good-solder-joint
 ![](https://i.imgur.com/vR3jq7J.png)
