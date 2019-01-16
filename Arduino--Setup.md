@@ -11,6 +11,13 @@ Lots of setups should work stock with the arduino usb powering, but you may need
 - Connect the ground to the arduino ground and components
 - Connect the 5V of your power supply to all the components. **Don't connect the 5v to the arduino 5V.**
 
+# Soldering 
+
+Lot of issues (arduino disconnects, display errors ...) are caused by bad quality solders. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
+
+https://learn.adafruit.com/adafruit-guide-excellent-soldering/making-a-good-solder-joint
+![](https://i.imgur.com/vR3jq7J.png)
+
 
 # Sketch configuration
 Open arduino setup tool, when it asks for Arduino IDE download, Press OK. A window will open to download the required arduino componenents
