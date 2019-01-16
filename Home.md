@@ -16,13 +16,15 @@
 
 ![](https://i.snag.gy/jH9tAk.jpg)
 
-## Arduino sketch setup 
+## General Arduino and wiring 
 
-- [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
+- [Recommended Arduinos](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#recommended-arduinos)
+- [Powering considerations](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#powering-considerations)
+- [Soldering](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#soldering)
+- [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 
 ## Components wiring and configuration
 
-- [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 - [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637 7 segment display
 - [MAX7219/MAX7221 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
