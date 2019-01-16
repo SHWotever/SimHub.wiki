@@ -31,7 +31,7 @@ Open arduino setup tool, when it asks for Arduino IDE download, Press OK. A wind
 
 - Select your arduino comport and board and click "upload to arduino"
 
-![](https://i.snag.gy/hVMWfY.jpg)
+![](https://i.imgur.com/8UeLFHT.png)
 
 - Optional but recommended : Save current setup with `Profile\Save profile` menu for later modifications
 - You can now close the setup tool.
