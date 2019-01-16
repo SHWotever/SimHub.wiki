@@ -17,19 +17,13 @@ Open arduino setup tool, when it asks for Arduino IDE download, Press OK. A wind
 
 - Open arduino setup tool
 
-![](https://i.imgur.com/wK0ntcq.png)
+![](https://i.imgur.com/QfkxzeC.png)
 
--  When it asks for Arduino IDE download, press OK
-
-![](https://i.snag.gy/OqXhTE.jpg)
-
-- The tool is now ready!
-
-![](https://i.snag.gy/KB7wan.jpg)
+![](https://i.imgur.com/wkfGmTI.png)
 
 - Give a unique name to your arduino (it is required to give SimHub ability to support multiple arduinos)
 
-![](https://i.snag.gy/EK2vYW.jpg)
+![](https://i.imgur.com/Tta3wM2.png)
 
 - Enable all the features you want. For instance if you want to enable two TM1638 modules set `2` in the tm1638 enabled module
 
