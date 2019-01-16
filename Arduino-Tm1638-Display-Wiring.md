@@ -7,6 +7,8 @@ In order to use an extra module, you simply need to add an additional strobe (st
 
 This schematic covers the wiring of two modules, to connect only one you don't need the stb1 wire (dashed orange)
 
+**Warning : Be really cautious if you try to un-solder the connector, it looks like the board is double sided and requires _perfect_ soldering to replace it with simple wires. Removing the connector may lead to non working module or display errors (due to improper connection)**
+
 ![](https://i.imgur.com/6MS88S4.png)
 
 
