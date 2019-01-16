@@ -16,7 +16,12 @@
 
 ![](https://i.snag.gy/jH9tAk.jpg)
 
-- [READ ME FIRST : Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
+## Arduino sketch setup 
+
+- [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
+
+## Components wiring and configuration
+
 - [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 - [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637 7 segment display
