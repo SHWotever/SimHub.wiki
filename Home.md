@@ -26,23 +26,32 @@
     - [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 
 ## Components wiring and configuration
+- Displays
+    - [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
+    - TM1637 7 segment display
+    - [MAX7219/MAX7221 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
+- RGB LEDS
+    - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
+        - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
+- LED Matrix
+    - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
+- Text LCD or graphic LCD
+    - [20x4 or 16x2 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-or-16x2-I2C-LCD)
+    - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
+- Inputs
+    - [Press buttons](https://github.com/zegreatclan/SimHub/wiki/Arduino-Press-Buttons)
+    - [Button matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino---Button-matrix)
+- Tactile Feedback and Wind Simulation 
+    - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
+    - [ShakeIt for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
+- Gauges
+    - [After Market Tach Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support)
+    - [After Market Boost Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Boost-Gauge)
+    - [After Market Speedo](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Speedo-support)
+    - [BMW E36 Water temperature, Fuel gauge](https://github.com/zegreatclan/SimHub/wiki/BMW-E36-Cluster-Setup)
+- Custom hardware support
+    - [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
 
-- [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
-- TM1637 7 segment display
-- [MAX7219/MAX7221 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
-- [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
-- [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
-     - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
-- [20x4 or 16x2 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-or-16x2-I2C-LCD)
-- [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
-- [After Market Tach Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Tach-support)
-- [After Market Boost Gauge](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Boost-Gauge)
-- [After Market Speedo](https://github.com/zegreatclan/SimHub/wiki/Arduino-After-Market-Speedo-support)
-- [Press buttons](https://github.com/zegreatclan/SimHub/wiki/Arduino-Press-Buttons)
-- [Button matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino---Button-matrix)
-- [ShakeIt Vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
-- [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
-- [BMW E36 Water temperature, Fuel gauge](https://github.com/zegreatclan/SimHub/wiki/BMW-E36-Cluster-Setup)
 
 
 
