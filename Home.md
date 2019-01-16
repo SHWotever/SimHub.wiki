@@ -18,11 +18,12 @@
 
 ## General Arduino setup and wiring 
 
-- [Recommended Arduinos](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#recommended-arduinos)
-- [Powering considerations](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#powering-considerations)
-- [Soldering](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#soldering)
-- [Sketch configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#sketch-configuration)
-- [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
+- [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
+    - [Recommended Arduinos](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#recommended-arduinos)
+    - [Powering considerations](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#powering-considerations)
+    - [Soldering](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#soldering)
+    - [Sketch configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#sketch-configuration)
+    - [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 
 ## Components wiring and configuration
 
