@@ -20,7 +20,7 @@
 - [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 - [TM1638 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
 - TM1637 7 segment display
-- MAX7219/MAX7221 7 segment display 
+- [MAX7219/MAX7221 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
 - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
 - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
      - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
