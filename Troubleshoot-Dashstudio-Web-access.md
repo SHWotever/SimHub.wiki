@@ -96,18 +96,18 @@ Cut any torrent/downloads using the WiFi
 These will give the best compatibility and performances for each platforms.
 
 Take care of stock browsers coming on some android devices, they are most of the time outdated engines and does not offers a correct compatibility 
-
-### Maybe your device is outdated or not properly optimized ?
-
-Ipad retina does not works well as it's not capable to handle it's resolution.
-Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. If you are using such devices see the next point "Adapt the rendering speed to your conditions"
-
 ### Make sure nothing is running in the background
 
 
 - Make sure to close any other apps than chrome or safari
 - Make sure play store or app store is not currently updating the installed apps (it can take some time if you did not started your device for a long time) and it could seriously impact performances.
 - Try to reboot your device : a fresh start is never bad 
+
+### Maybe your device is outdated or not properly optimized ?
+
+Ipad retina does not works well as it's not capable to handle it's resolution.
+Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. If you are using such devices see the next point "Adapt the rendering speed to your conditions"
+
 
 ### Adapt the rendering speed to your conditions
 
