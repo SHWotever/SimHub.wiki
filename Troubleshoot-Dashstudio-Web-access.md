@@ -102,6 +102,12 @@ Take care of stock browsers coming on some android devices, they are most of the
 Ipad retina does not works well as it's not capable to handle it's resolution.
 Some devices may not be properly optimized such as Samsung galaxy A6 even if the hardware is quite powerful. If you are using such devices see the next point "Adapt the rendering speed to your conditions"
 
+### Close all apps, restart the device
+Other apps may have filled the memory make sure 
+- To close any other apps than chrome or safari
+- Make sure play store is not currently updating all the apps (can take some time if you did not started your device for a long time
+- Try to reboot your device : a fresh start is never bad 
+
 ### Adapt the rendering speed to your conditions
 
 If you are in this case, nothing is lost, you can adapt Simhub to send data slower in order to keep your device "breathing" : 
