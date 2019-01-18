@@ -87,7 +87,10 @@
 - [Shell plugin : start external app/script as an action](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Shell-Plugin)
 - [UDP Relay plugin : redirect udp games data to one or more apps](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--UDP-Relay)
 
+# Formulas Engines 
 
+- [Javascript Formula Engine](https://github.com/zegreatclan/SimHub/wiki/Javascript-Formula-Engine)
+- [NCalc](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction)
 
 # Special thanks !
 
