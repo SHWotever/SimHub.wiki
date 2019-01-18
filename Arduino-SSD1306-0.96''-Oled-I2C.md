@@ -1,6 +1,8 @@
 # Supported displays
 
-Only the 0.96" display has been tested, others may not be supported
+ 0.96" 4pins I2C oled display
+
+![](https://i.imgur.com/rZsORkP.png)
 
 # Restrictions
 
