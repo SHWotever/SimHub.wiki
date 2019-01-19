@@ -40,7 +40,7 @@ In some conditions the motor operation can generate enough parasites to freak ou
 - Make sure your power source is not the bottleneck : some power source does not really deliver what they are rated for and voltage will drop or go crazy when reaching it's limit.
 - Avoid USB HUB (yes yes yes !)
 - Try swapping usb cable/usb port
-- Separate the power supply from the arduino by using the power connector available on the board (and remove the power jumper, see the manufacturer documentation : https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino?view=all#faq-13). 
+- Separate the power supply from the arduino by using the power connector available on the board (and remove the power jumper), see the manufacturer documentation : https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino?view=all#faq-13). 
 - Use small capacitors, see the manufacturer documentation : https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino?view=all#faq-17
 
 ## Monster Moto Shield
