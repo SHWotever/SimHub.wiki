@@ -26,6 +26,23 @@ SimHub is using the following addresses :
 - Shield 2 : 0x61, Rightmost jumper closed
 - Shield 3 : 0x62
 
+### About parasites 
+
+#### Diagnostic
+
+In some conditions the motor operation can generate enough parasites to freak out the arduino board. The symptoms when this happens could be one or more of the following :
+- Disconnects and reconnects during operation
+- Disappearing serial port until unplugging the usb lead plugging it back (which will reset the arduino usb chip)
+- Motors operation freeze or stop during the game
+
+#### Solutions
+
+- Make sure your power source is not the bottleneck : some power source does not really deliver what they are rated for and voltage will drop or go crazy when reaching it's limit.
+- Avoid USB HUB (yes yes yes !)
+- Try swapping usb cable/usb port
+- Separate the power supply from the arduino by using the power connector available on the baord (and remove the power jumper, see the manufacturer documentation : https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino?view=all#faq-13). 
+- Use small capacitors, see the manufacturer documentation : https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino?view=all#faq-17
+
 ## Monster Moto Shield
 
 Monster moto shield can be used for higher power requirements like boat blowers. 
