@@ -35,7 +35,7 @@ If somehow the game connection does not works here a review list :
 
 - Some mods may mess up AC shared memory, please try first official AC tracks and cars
 - Some Alternate launchers such as Content Manager, run AC as administrator, please run SimHub as administrator in this case.
-- Opponents are missing on map and in the leaderboard : Make sure you have enabled the CrewChief plugin inside AC options : https://www.youtube.com/watch?v=RL9F9cq5qYk&t=3s
+- Opponents are missing on map and in the leaderboard : Make sure you have **installed and enabled** the CrewChief plugin inside AC options : see [General instructions](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#configure-games) or  [videos instructions](https://www.youtube.com/watch?v=RL9F9cq5qYk&t=3s).
 
 
 ### Codemasters Games
