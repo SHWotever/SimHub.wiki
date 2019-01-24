@@ -10,8 +10,9 @@ https://www.msi.com/page/afterburner
 
 # Afterburner configuration :
 
-In afterburner make sure to check framerate : 
+In afterburner make sure to check framerate, then you can check any other metrics you want to see available in SimHub : 
+
+**If simhub does not shows Afterburner as connected you probably have too many active monitoring, in this case make sure to uncheck some of them in afterburner settings and restart both simhub and afterburner.**
 
 ![](https://i.imgur.com/Wzzn18x.png)
 
-**If simhub does not shows Afterburner as connected you may have too many active monitoring, in this case make sure to uncheck some of them in afterburner settings and restart both simhub and afterburner.**
