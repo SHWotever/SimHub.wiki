@@ -14,4 +14,4 @@ In afterburner make sure to check framerate :
 
 ![](https://i.imgur.com/Wzzn18x.png)
 
-If simhub does not shows Afterburner as connected you may have too many active monitoring, in this case make sure to uncheck some of them in afterburner settings and restart both simhub and afterburner.
+**If simhub does not shows Afterburner as connected you may have too many active monitoring, in this case make sure to uncheck some of them in afterburner settings and restart both simhub and afterburner.**
