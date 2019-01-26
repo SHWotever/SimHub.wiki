@@ -33,7 +33,7 @@
 - RGB LEDS
     - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
         - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
-   - PL9823 smart leds
+   - [PL9823 smart leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-PL9823-RGBLEDS--Wiring-Setup)
 - LED Matrix
     - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
 - Text LCD or graphic LCD
