@@ -4,6 +4,10 @@ Simhub only offers one WS2812B output on the arduino. Leds can come in various f
 
 ![](https://i.imgur.com/ihIiqoI.png)
 
+## Limitations
+
+As the current state of the sketch, led types (PL9823, WS2812B, ...) can't be mixed on a single arduino
+
 ## Caution for RGB encoding !
 
 Some WS2812B modules may have a different RGB encoding and colors may be reversed. Simhub offers a way to configure the encoding at setup, but you can't mix encoding between multiple cascaded strands. 
