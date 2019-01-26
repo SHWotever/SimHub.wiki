@@ -51,7 +51,8 @@
     - [BMW E36 Water temperature, Fuel gauge](https://github.com/zegreatclan/SimHub/wiki/BMW-E36-Cluster-Setup)
 - Custom hardware support
     - [Custom Arduino hardware support](https://github.com/zegreatclan/SimHub/wiki/Custom-Arduino-hardware-support)
-
+- Simple LEDS 
+    - [Why simple LEDs won't be supported](https://github.com/zegreatclan/SimHub/issues/315)
 
 
 
