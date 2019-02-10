@@ -1,8 +1,8 @@
 # Requirements
 
-- One or more dedicated free audio interface (can be one sound card, screen jack output for HDMI screens, USB audio card). Simhub supports up to 8 channels par audio interface  and as many interfaces as required)
+- One or more dedicated free audio interface (can be one sound card, screen jack output for HDMI screens, USB audio card). Simhub supports **up to 8 channels** per audio interface and as many interfaces as required)
 - Dedicated Amplifier
-- Bassshakers
+- Bass Shakers
 
 # Wiring 
 
