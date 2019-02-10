@@ -19,7 +19,7 @@
 - Connect the rear output to your amplifier (usually black plug)
 - Plug your bass shakers to amplifier
 
-### More channels
+### More channels (up to 8)
 
 Using the Advanced Output configuration (see below) you can allocate each channel to the effects you want. (Dont forget to configure your sound card to the appropriate number of channels)
 
