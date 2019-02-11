@@ -37,6 +37,18 @@ If somehow the game connection does not works here a review list :
 - Some Alternate launchers such as Content Manager, run AC as administrator, please run SimHub as administrator in this case.
 - Opponents are missing on map and in the leaderboard : Make sure you have **installed and enabled** the CrewChief plugin inside AC options : see [General instructions](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#configure-games) or  [videos instructions](https://www.youtube.com/watch?v=bQB6rMPZOro&feature=youtu.be).
 
+### IRACING
+
+- Make sure to have memory telemetry enabled, in `Documents\Iracing\app.ini`
+`irsdkEnableMem` must be set set to `1` and `irsdkLog360Hz` is set to `0`
+
+```
+[Misc]
+...
+irsdkEnableMem=1                        	; enable memory based telemetry
+irsdkLog360Hz=0                         	; Log some telemetry at 360 Hz rather than at 60 Hz
+...
+```
 
 ### Codemasters Games
 
