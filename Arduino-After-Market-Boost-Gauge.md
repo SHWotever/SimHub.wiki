@@ -5,6 +5,8 @@ If turbo is not available in the game or the car, SimHub will then fallback to E
 
 Only this special model has been tested https://www.aliexpress.com/item/LED-Colorful-Universal-tachometer-2-5-60mm-Defi-BF-Oil-Pressure-Gauge-Auto-Gauge-Meter-Car/32706095650.html?spm=a2g0s.9042311.0.0.TWtV3w
 
+**There are thousands of boost gauge models and copies of varying quality available, they may or may not work correctly, please take this into consideration before buying parts.**
+
 # Limitations
 
 The boost gauge may not reach 2kpa due to the arduino signal slightly below 5V. On my particular gauge I reach 1.75-1.8kpa.
