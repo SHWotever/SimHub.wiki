@@ -112,6 +112,8 @@ The leds can be configured in Arduino/Leds
 
 ## Uploading Nextion template through arduino Micro
 
+**Before any upload make sure SimHub is not running !**
+
 Upload to nextion will not work using the Itead nextion editor but Simhub offers an alternative uploader.
 
 - Build your template using the editor using the "compile" button : 
