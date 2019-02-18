@@ -138,7 +138,7 @@ You can redirect any output to your pedals, simply check "send to fanatec brake"
 
 https://eu.realteus.com/products/forcefeel
 
-> Known limitations : currently  separaing outputs between arduino and forcefeel seat is not possible. Work is in progress to solve this.
+> Known limitations : currently  separating outputs between arduino and forcefeel seat is not possible. Work is in progress to solve this.
 
 - Make sure ForceFeel control center is closed.
 - Enable ForceFeel connectivity :
