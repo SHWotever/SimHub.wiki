@@ -133,3 +133,18 @@ To configure it, you can enable "Live output preview" to see the effects in real
 Support only works on standalone pedals (not through the wheel base)
 You can redirect any output to your pedals, simply check "send to fanatec brake" or "send to fanatec throttle" :
 ![](https://i.imgur.com/PcKld8V.png)
+
+## Forcefeel pad support
+
+https://eu.realteus.com/products/forcefeel
+
+> Known limitations : currently  separaing outputs between arduino and forcefeel seat is not possible. Work is in progress to solve this.
+
+- Make sure ForceFeel control center is closed.
+- Enable ForceFeel connectivity :
+![](https://i.imgur.com/l33AZbr.png)
+- Set ShakeIt to 8 outputs :
+![](https://i.imgur.com/iLVbTRS.png)
+
+
+
