@@ -14,9 +14,7 @@ Designs are specific to the nextion, take care not to confuse with DashStudio da
 
 # Wiring nextion display
 
-
-
-> 4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.
+**4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
 
 Parts needed :
 - Nextion display (4.3 or 2.8), 
