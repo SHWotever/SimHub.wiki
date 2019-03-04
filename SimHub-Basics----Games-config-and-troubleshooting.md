@@ -21,13 +21,14 @@ After entering in a race, Switch to SimHub and you will see in the title "Game c
 
 If somehow the game connection does not works here a review list :
 
+- Instructions in simhub are always given for PC, if you use console make sure to open your firewall and replace 127.0.0.1 in game instructions with your computer local IP
+- Most games will be only recognized when you enter in a race (AC, Codemasters ...)
+- Avoid ruynning other telemetry/dash at the same time software (dash ...) on UDP games like codemasters or Forza. (See [Sharing-UDP-data-with-other-applications](https://github.com/zegreatclan/SimHub/wiki/Sharing-UDP-data-with-other-applications) for this case)
 - Is your game legal ? If not, it's probably why SimHub won't work. Steam store is a good way to solve this ...
 - Try to reboot your computer
 - Your antivirus/firewall is not your friend in this situation, try to disable it and restart both Simhub and the game to check if it is causing troubles. (Some antiviruses blocks codemasters telemetry for instance)
 - Try to run SimHub as an administrator. Steam randomly starts games as administrator which will prevent simhub from detecting the game. You can configure SimHub to run as administrator in the Settings to avoid connectivity problems.
 ![](https://i.imgur.com/J3jwWGb.png)
-- Most games will be only recognized when you enter in a race (AC, Codemasters ...)
-
 
 ## Game specific troubleshooting
 
