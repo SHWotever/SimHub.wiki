@@ -5,6 +5,7 @@ Unfair sellers sells a chenese version of the nextion, these are branded TJCxxxx
 ![](https://i.snag.gy/8jrkBY.jpg)
 
 ### 5" and more nextion sizes are not advised due to average performance
+**4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
 
 # Introduction
 
@@ -14,7 +15,6 @@ Designs are specific to the nextion, take care not to confuse with DashStudio da
 
 # Wiring nextion display
 
-**4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
 
 Parts needed :
 - Nextion display (4.3 or 2.8), 
