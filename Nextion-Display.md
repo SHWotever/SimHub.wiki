@@ -4,9 +4,9 @@ Unfair sellers sells a chenese version of the nextion, these are branded TJCxxxx
 
 ![](https://i.snag.gy/8jrkBY.jpg)
 
-### 5" and more nextion sizes are not advised due to average performance
-**4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
-
+** 5" and more nextion sizes are not advised due to average performance **
+** 4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
+** Designs are specific to the nextion, take care not to confuse with DashStudio dashs (which are compatible with computer/phones or USBD480) **
 # Introduction
 
 Nextion is a standalone serial screen. Design is rendered by the screen itself. Despite some performances limitations of the screen due to it's internal MCU, it's still a good alternative for lightweight dash as it can be embedded easily in a wheel with only a single usb port.
