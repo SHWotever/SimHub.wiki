@@ -17,7 +17,13 @@ Nextion is a standalone serial screen. Design is rendered by the screen itself. 
 
 Designs are specific to the nextion, take care not to confuse with DashStudio dashs (which are compatible with computer/phones or USBD480)
 
-# Wiring nextion display
+# Nextion wiring
+
+Nextion can be connected using two methods at choice :
+- USB TTL : The screen will work standalone
+- Arduino Pro Micro : The arduino will emulate a TTL and allow RGB LEDs or buttons to be added
+
+## Wiring nextion display using an usb TTL
 
 
 Parts needed :
@@ -41,7 +47,7 @@ TX => RX
 
 > **Always make sure Simhub is closed before uploading.**
 
-# Wiring nextion through an Arduino Micro
+## Wiring nextion through an Arduino Micro
 
 ```
 MICRO => Nextion
@@ -56,7 +62,7 @@ In order to draw enough power from the arduino micro (for the 4.3 and more nexti
 ![](https://i.imgur.com/wns05hf.png)
 
 
-## Uploading Arduino Micro sketch
+### Uploading Arduino Micro sketch
 
 Upload the sketch found in `C:\Program Files (x86)\SimHub\_Addons\NextionMicroBridge`
 It offers the structure to add gamepad support, **please note that it's just a sample with a single button and you must add your own logic.**
@@ -114,7 +120,7 @@ In order to enable leds you have to configure the sketch in the Aduino IDE :
 The leds can be configured in Arduino/Leds
 ![](https://i.imgur.com/BPJClOW.png)
 
-## Uploading Nextion template through arduino Micro
+### Uploading Nextion template through arduino Micro
 
 **Before any upload make sure SimHub is not running !**
 
