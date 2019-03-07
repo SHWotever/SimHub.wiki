@@ -1,3 +1,9 @@
+# Intruction
+
+Simhub allows to use nextion screens are simple graphics dash, they have a light system footprint, and can be integrated easily as it uses only a single USB connection (see wiring possibilities below).
+
+Mainly targetting DIY lovers, it's an offordable alternative to USBD480 for simple wheel or device embedded dash.
+
 # WARNING !
 
 **5" and more nextion sizes are not advised due to average performance**
