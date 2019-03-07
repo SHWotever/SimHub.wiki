@@ -69,8 +69,10 @@
 
 ![](https://i.snag.gy/cTomif.jpg)
 
-- [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display)
-- [Nextion wiring through an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
+- [Introduction and warnings](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#intruction)
+- [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#nextion-wiring)
+    - [Nextion wiring using USB TTL](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-display-using-an-usb-ttl)
+    - [Nextion wiring using an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
 - [Installing a legacy template (HMI + HMISTRUCT + .ini files)](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-a-legacy-template)
 - [Installing an editor template (new version : HMI + HMISTRUCT + .hmijmap files)](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
 - [Template creation using mapping editor](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Template-creation-using-mapping-editor)
