@@ -71,6 +71,10 @@ Example : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 
 ![](https://i.imgur.com/bWSOAys.png)
 
+- Dirt rally 2.0
+
+![](https://i.imgur.com/FWDApfu.png)
+
 - F1 2015
 
 ![](https://i.imgur.com/rYvX2v9.png)
