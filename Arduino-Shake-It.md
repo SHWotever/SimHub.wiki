@@ -47,7 +47,7 @@ In some conditions the motor operation can generate enough parasites to freak ou
 
 Monster moto shield can be used for higher power requirements like boat blowers. 
 
-> Note There are various boards quality available, and defective boards happens more often as it should. You can test your board using the sparkfun sample code http://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/MonsterMoto_Shield_Example.pde
+**Note There are various boards quality available, and defective boards happens more often as it should. You can test your board using the sparkfun sample code http://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/MonsterMoto_Shield_Example.pde**
 
 **For high power applications you might need to add a passive cooling (heatsink, or eventually active (heatsink + fan ) to the board chips**
 
