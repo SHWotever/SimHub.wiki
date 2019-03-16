@@ -1,6 +1,6 @@
 # Important notes - Please read before
 - **There are thousands of tacho gauge models and copies of varying quality available, they may or may not work correctly, please take this into consideration before buying parts.**
-- **Speed of the tachometer needle is totally related to the tachometer motor itself, cheap models are often slow.**
+- **Speed of the tachometer needle is totally related to the tachometer model itself, cheap models are often slow.**
 - Support inspired by https://www.xsimulator.net/community/threads/arduino-revburner-driving-a-tachometer.5906/
 
 # Components
