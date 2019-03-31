@@ -9,8 +9,7 @@ For one fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling)
 For two fan : Arduino UNO clone 5€ + Shield 6€ + 12v power brick (recycling) + Fan (5€) = 20€
 
 ## More power ?
-
-For high amps fans like boat blowers, you may want to use a Monster moto shield instead of a Motor shield v2 : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#monster-moto-shield
+**Adafruit motor shield V2 is rated for 1.7A (up to 3Amps peak)**. For high power fans like boat blowers, you may want to use a Monster moto shield instead of a Motor shield v2 : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#monster-moto-shield
 
 ## Optional parts
 - 3d Printed Fan shroud support (https://www.thingiverse.com/thing:2884277)
