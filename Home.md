@@ -23,7 +23,7 @@
     - [Powering considerations](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#powering-considerations)
     - [Soldering](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#soldering)
     - [Sketch configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#sketch-configuration)
-    - [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
+- [Multiple arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Multiple-devices-support)
 
 ## Components wiring and configuration
 - Displays
