@@ -10,7 +10,7 @@ In this configuration the following features will be addressable (configurable) 
 
 All the other features will be replicated on all the arduinos (Tach, boost, Gear indicator) ...
 
-# How to configure Multiple USB 
+# How to configure multiple arduinos 
 
 - **At the sketch UPLOAD make sure to use unique names for each aduino !**
 
