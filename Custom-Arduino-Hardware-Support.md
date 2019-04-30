@@ -72,7 +72,7 @@ format([DataCorePlugin.GameData.NewData.SpeedKmh],'0') + ';' + isnull([DataCoreP
 	}
 
 	// Called once per arduino loop, timing can't be predicted, 
-	// but it's called betweene each command sent to the arduino
+	// but it's called between each command sent to the arduino
 	void loop() {
 	}
 
