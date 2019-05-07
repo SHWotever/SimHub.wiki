@@ -44,9 +44,10 @@ RX => TX
 TX => RX
 ```
 
-> **Warning ! Trap inside ! Take care, TX goes to RX**
+- **Warning ! Trap inside ! Take care, TX goes to RX otherwise upload and connection will fail**
+- **Make sure to install the drivers coming with your USB TTL otherwise upload and connection will fail.**
+- **Always make sure Simhub is closed before uploading.**
 
-> **Always make sure Simhub is closed before uploading.**
 
 ## Wiring nextion through an Arduino Micro
 
