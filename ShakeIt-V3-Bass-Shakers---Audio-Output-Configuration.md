@@ -1,5 +1,3 @@
-# ShakeIt V3 Bass Shakers - Audio Output Configuration
-
 ShakeIt allows you to use any audio outputs required, up to 8 channels each, these outputs (sound cards) must be **dedicated** to bass shakers to avoid any conflics between regular sound and generated frequencies.
 
 # Enabling outputs and configuring your sound card(s)
