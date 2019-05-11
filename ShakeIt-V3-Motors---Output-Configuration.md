@@ -1,0 +1,30 @@
+ShakeIt allows you to use many hardware 
+
+- Fans or vibration motors using arduino (motor shield V2, monster moto, pwm ...) **up to 12 channels**
+- Gametrix pads
+- Forcefeel pad
+- Fanatec pedals motors (usb only)
+
+# Enabling outputs and configuring them
+
+In the Shake It plugin go on "Motors output" and enable the output used  :
+
+![](https://i.imgur.com/MbliSNB.png)
+
+## Configuring outputs behaviours :
+
+Each device reacts sensibly differently (latency, minimum voltage to start, to tune this you can access per device settings :
+
+![](https://i.imgur.com/MUdIu8P.png)
+
+![](https://i.imgur.com/uJM2V8I.png)
+
+- Threshold (remove smallest effects) : minimum effect to start the output on the device (from 0 to 100), 
+     - Example : A threshold of 20 will remove any outputs from effects below 20%, so 20 - 100% will be outputed as 0 - 100% on the motors
+- Minimum force (raise output for smallest effects )  : minimum force when the output is started, this is intended to balance devices not starting or too weakly at low voltage/output
+     - Example : A mimimum force of 20% will transform 0 - 100% effects to 20% - 100% to ensure than smallest effects are felt.
+
+NB : Minimum force is applied **AFTER** the threshold,
+
+A typical configuration is to set the threshold at half of the minimum force. 
+
