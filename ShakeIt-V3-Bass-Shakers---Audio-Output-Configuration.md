@@ -16,6 +16,14 @@ A direct shortcut to windows audio settings is available in shakeit
 
 ![](https://i.imgur.com/lpgsDAC.png)
 
+![](https://i.imgur.com/f4X518p.png)
+
+Available settings may vary but you need to choose according to the number of channels you want to use :
+- Stereo : 2 channels
+- Quadriphonic : 4 channels
+- 5.1 : 6 channels
+- 7.1 : 8 channels
+
 # Selecting the "channel mode"
 
 For each sound card you must choose which audio mode you will use:
