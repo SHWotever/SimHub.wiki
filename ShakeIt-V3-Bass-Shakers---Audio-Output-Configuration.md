@@ -45,3 +45,10 @@ Simply enable or disable each effect on the wanted channel :
 You can balance each effect on each channel by enabling "Show per effect gain":
 
 ![](https://i.imgur.com/Oj10J3n.png)
+
+### Troubleshoot channels output and or amplifier
+
+If you have troubles locating the correct output or getting a proper output :
+- Test each output plug using headphones and "test now" buttons inside simhub
+- Make sure your amplifier is correctly plugged and working by playing some musing using your phone for instance.
+- Make sure your sound card does not requires to configure channels on both windows and the driver control panel (refer to your sound card manual)
