@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=0UWmvRivmQg
 
 ##  Adafruit Motor Shield V2 (Or clone)
 
-This is the recommended board
+**This is the recommended board**
 
 Using an arduino UNO , 7v to 12v (4Amps recommended) power source can be plugged on the arduino power plug.  
 If using the arduino power plug the VIN jumper must be installed on the Motor Shield.
