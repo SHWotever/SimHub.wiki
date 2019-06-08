@@ -4,6 +4,16 @@ Follow the instructions available in dash studio :
 
 ![](https://i.imgur.com/h2hlqHP.png)
 
+# Warning 
+
+## IOS
+- Iphone 4/4S or similar generation ipods are not fast enough to work properly
+- IOS devices does not offer landscape orientation lock from the browser, it's possible to do it using jailbreak mods, at your responsability.
+
+## ANDROID
+- Android devices will vary a lot depending how well they are optimized, but due to the huge variety of available devices it's not possible to give a list.
+
+
 # I can't access the dash
 
 ### Check is simhub server is running :
