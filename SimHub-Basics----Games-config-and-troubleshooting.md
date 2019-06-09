@@ -104,7 +104,7 @@ Example : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 ### Forza Horizon 4 / Motorsport 7
 
 Forza uses UDP so all [general troubleshooting tips](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#games-troubleshooting) applies.
-In addition Windows store games like Forza requires to have local network communication unlocked in windows configuration, in order to let Simhub receive telemetry. SimHub tries to unlock it, if it still does not work
+In addition Windows store games like Forza requires to have local network communication unlocked in windows configuration  in order to let Simhub receive telemetry. SimHub tries to unlock it, if it still does not work, you can check using a well-known utility for this purpose :
 
 - Install 
 [Windows 8 AppContainer Loopback Utility](https://telerik-fiddler.s3.amazonaws.com/fiddler/addons/enableloopbackutility.exe)
