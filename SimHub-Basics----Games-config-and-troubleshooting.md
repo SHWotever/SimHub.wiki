@@ -100,6 +100,22 @@ Example : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 
 ![](https://i.imgur.com/eRxwcLN.png)
 
+
+### Forza Horizon 4 / Motorsport 7
+
+Forza uses UDP so all [general troubleshooting tips](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#games-troubleshooting) applies.
+In addition Windows store games like Forza requires to have local network communication unlocked in windows configuration, in order to let Simhub receive telemetry. SimHub tries to unlock it, if it still does not work
+
+- Install 
+[Windows 8 AppContainer Loopback Utility](https://telerik-fiddler.s3.amazonaws.com/fiddler/addons/enableloopbackutility.exe)
+- Start the utility (if it shows a message about orphan sid, you can safely ignore it.
+- Make sure that Forza Horizon 4 / Motorsport 7 is checked, if not, check it (1) and click apply (2)
+![](https://i.imgur.com/2fyjyex.png)
+
+**WARNING** : if the utility shows an error like the following screenshot, it means something in windows is corrupted, sadly for now only a windows reinstall has been able to help, as this step is critical to be able to receive telemetry on the same computer (if you have found another solution do not hesitate to share it !) : ![](https://i.imgur.com/X8C1TeL.png) 
+
+
+
 ### Project CARS 
 
 - Project CARS UDP channel can't be shared, SimHub mainly uses UDP for leaderboard and some advanced game info.
