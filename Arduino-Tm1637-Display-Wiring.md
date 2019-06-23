@@ -1,6 +1,7 @@
 # Introduction
 
 Make sure to buy a 4digit 7 segment **with decimal points** like this one (**keep away from "clock version"**) : 
+
 ![](https://i.imgur.com/N2PCrxE.png)
 
 https://www.aliexpress.com/i/32648785549.html
