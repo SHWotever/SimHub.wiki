@@ -33,3 +33,6 @@ If your gauge can work on 5V PWM you can plug it directly to a free arduino pin.
 
 You can calibrate the gauges the way you want in gauge settings
 ![](https://i.imgur.com/ztIjpGK.png)
+
+## Suggested calibration values for BMW E36 Cluster :
+![](https://i.imgur.com/DShthNh.png)
