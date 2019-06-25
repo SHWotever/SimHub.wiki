@@ -11,6 +11,20 @@ In the Shake It plugin go on "Motors output" and enable the output used  :
 
 ![](https://i.imgur.com/MbliSNB.png)
 
+# Select effects channel allocation
+
+Simply enable or disable each effect on the wanted channel :
+ 
+![](https://i.imgur.com/97pdav1.png)
+
+NB : For clarity only affects added to the current profile are available for configuration
+
+### Fine effects balance
+
+You can balance each effect on each channel by enabling "Show per effect gain":
+
+![](https://i.imgur.com/Oj10J3n.png)
+
 ## Configuring outputs behaviours :
 
 Each device reacts sensibly differently (latency, minimum voltage to start, to tune this you can access per device settings :
