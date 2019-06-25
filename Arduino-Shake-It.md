@@ -57,6 +57,22 @@ Just plug the shield to the arduino :
 
 ![](https://i.imgur.com/1yt29DU.png)
 
+## PWM Fans
+
+SimHub supports up to two PWM fans (4 pins connector)
+**Make sure to pick a fan capable of totally stopping** 
+Lot of PWM fans will have a minimum speed but won't totally stop, alternatively you can add a simple switch on the power line.
+
+![](https://i.imgur.com/0iZwcOi.png)
+- Plug 12 V to a 12v power source
+- GND to arduino and power source ground
+- PWM pin to arduino 
+    - Arduino Uno : pins 9 or 10
+    - Arduino Leonardo pins : 9, 10 or 11
+    - Arduino Mega pins : 11, 12 or 13
+- Tach pin can be left unplugged
+
+Calibration : Some fans will reach their maximum speed fastly, or not start at low output, you can calibrate the "bounds" at sketch upload by defining "min" and "max" values
 
 ## DK Motor shield (Or clone), Board not recommended
 
