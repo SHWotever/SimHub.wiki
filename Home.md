@@ -9,9 +9,6 @@
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 - [Sharing UDP data with other applications](https://github.com/zegreatclan/SimHub/wiki/Sharing-UDP-data-with-other-applications)
 
-
-
-
 # Arduino support
 
 ![](https://i.snag.gy/jH9tAk.jpg)
@@ -60,6 +57,7 @@
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
     - [Arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#wiring)
+    - [Arduino PWM Fans](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#pwm-fans)
     - [Fanatec pedals support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#fanatec-pedals-vibration-motor-support)
     - [Forcefeel support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#forcefeel-pad-support)
 - [ShakeIt for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
