@@ -48,6 +48,9 @@ Simply enable or disable each effect on the wanted channel :
 
 ![](https://i.imgur.com/kxkBm97.png)
 
+NB : For clarity only affects added to the current profile are available for configuration
+
+
 ### Fine effects balance
 
 You can balance each effect on each channel by enabling "Show per effect gain":
