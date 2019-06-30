@@ -11,6 +11,8 @@ Only this special model has been tested https://www.aliexpress.com/item/LED-Colo
 
 The boost gauge may not reach 2kpa due to the arduino signal slightly below 5V. On my particular gauge I reach 1.75-1.8kpa.
 
+**The signal is based on PWM from 490hz to 1000hz, some boost gauge does not incorporate signal smoothing which will lead to shaky needle when idling at 0bars. This seems common to very cheap gauges.**
+
 # Components
 
 - After market boost gauge (this is the one I used : https://www.aliexpress.com/item/LED-Colorful-Universal-tachometer-2-5-60mm-Defi-BF-Oil-Pressure-Gauge-Auto-Gauge-Meter-Car/32706095650.html?spm=a2g0s.9042311.0.0.TWtV3w , Other models have not been tested)
