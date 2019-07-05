@@ -7,7 +7,7 @@
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
-- [Sharing UDP data with other applications](https://github.com/zegreatclan/SimHub/wiki/Sharing-UDP-data-with-other-applications)
+- [Sharing UDP data with other applications (codemasters, forza ..)](https://github.com/zegreatclan/SimHub/wiki/Sharing-UDP-data-with-other-applications)
 
 # Arduino support
 
