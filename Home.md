@@ -56,12 +56,13 @@
 
 # Tactile Feedback and Wind Simulation 
 - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
+    - [General configuration](https://github.com/zegreatclan/SimHub/wiki/ShakeIt-V3-Motors---Output-Configuration)
     - [Arduino support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#wiring)
     - [Arduino PWM Fans](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#pwm-fans)
     - [Fanatec pedals support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#fanatec-pedals-vibration-motor-support)
     - [Forcefeel support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#forcefeel-pad-support)
 - [ShakeIt for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
-- [ShakeIt for bass shakers](https://github.com/zegreatclan/SimHub/wiki/Shake-It-for-bass-shakers)
+- [ShakeIt for bass shakers](https://github.com/zegreatclan/SimHub/wiki/ShakeIt-V3-Bass-Shakers---Audio-Output-Configuration)
 
 # Nextion support
 
