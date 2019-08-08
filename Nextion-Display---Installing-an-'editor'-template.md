@@ -14,7 +14,7 @@ For the demo we will use one template of the BuToNz package (available in C:\Pro
 
 ## Upload the design 
 
-**[If you use an arduino nano instead of a TTL please refer to the specific upload instructions](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#uploading-nextion-template-through-arduino-micro)**
+**[If you use an arduino micro instead of a TTL please refer to the specific upload instructions](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#uploading-nextion-template-through-arduino-micro)**
 
 ![](https://i.imgur.com/oyHj3K3.png)
 
