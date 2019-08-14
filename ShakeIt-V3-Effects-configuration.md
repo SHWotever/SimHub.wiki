@@ -1,6 +1,6 @@
 # Introduction
 
-No matter if you are using vibration motors or basshakers, always remember that less is more. SimHub offers you an extensive list of effects, but a single "output" (a shaker, a motor) will a have a limited bandwidth. As a general rule of thumb, avoid to fit more than 3 effects on a single shaker/motor (not counting gear change effect being really punctual)
+No matter if you are using vibration motors or basshakers, always remember that less is more. SimHub offers you an extensive list of effects, but a single "output" (a shaker, a motor) will a have a limited bandwidth. As a general rule of thumb, avoid fitting more than 3 effects on a single shaker/motor (not counting gear change effect being really punctual)
 
 
 
