@@ -8,7 +8,7 @@ No matter if you are using vibration motors or basshakers, always remember that 
 
 ## Custom channel allocation
 
-When using multiple times the same effect you may want to redirect some of them to a specific set of shakers/motors/fans/sound card. You can separate an effect by giving it a specific output name,  when doing this it will create a new dedicated entry in the output settings :
+When using multiple times the same effect you may want to redirect some of them to a specific set of shakers/motors/fans/sound card. You can separate an effect by giving it a specific output name, doing so it will create a new dedicated entry in the output settings :
 
 ![](https://i.imgur.com/Sx5vQho.png)
 
