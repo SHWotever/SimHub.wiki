@@ -22,12 +22,15 @@ When you have determined your working frequency range you can set it into the ef
 
 ![](https://i.imgur.com/3CTQhvs.png) 
 
-1. Determines the data used to compute the frequency, "input" will use the data before going through the response curve, "output", will use the data after going through the response curve. (For instance unsing "input"  will allow on rpm effect to totally separate gain from frequency)
+1. Determines the data used to compute the frequency, 
+     
+      - "output" mode uses the data after going through the response curve. 
+      - "input" mode uses the telemetry data before going through the response curve. (For instance using "input" allows on rpm effect to totally separate gain from frequency)
 
-2. Base effect frequency, this is the starting frequency (when effect is at it's lowest level), if high frequency is not enabled, the effect will only modulate the gain and always use the frequency
+2. Base effect frequency, this is the starting frequency (when effect is at it's lowest level), if high frequency is not enabled, the effect only modulates the gain and always use the base frequency.
 
-3. When enabled, this will set the frequency reached when the effect is outputting at a 100% level (shakeIt will interpolate intermediate frequencies based on `base frequency` and `high frequency`
+3. When enabled, this sets the frequency reached when the effect is outputting at a 100% level (ShakeIt then interpolates intermediate frequencies based on `base frequency` and `high frequency`).
 
-4. Gain modulation will allow to "hold" strongest effects for a longer time, this will be useful for big impacts such as Dirt Rally jump landing where telemetry reflects a very short big impact.
+4. Gain modulation allows to "hold" strongest effects for a longer time, this is useful for big impacts such as Dirt Rally jump landing where telemetry reflects a very short big impact).
 
-5. White noise will randomize the frequency between the determined range (1. and 2.), this will be useful for RPM effects where you may want a more quiet and variable effect
+5. White noise randomizes the frequency within the determined range (1. and 2.), this is useful for RPM effects where you may want a more quiet and variable effect
