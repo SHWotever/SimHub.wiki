@@ -8,7 +8,7 @@ No matter if you are using vibration motors or bass shakers, always remember tha
 
 When using ShakeIt, you will find up to 5 kinds of gain sliders across all the settings. This may feel overkill but it's not: each one serves a specific purpose. 
 
-When starting with ShakeIt, the main settings will use are the `General gain` and the `Effect gain`, make sure to keep other settings at 100% when beginning (see below all gain settings purposes). 
+When starting with ShakeIt, the main settings you will use are the `General gain` and the `Effect gain`, make sure to keep other settings at 100% when beginning (see below all gain settings purposes). 
 
 ## All the gain controls
 
