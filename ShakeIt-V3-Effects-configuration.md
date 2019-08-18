@@ -40,7 +40,6 @@ It allows you to control a single channel (a shaker/a motor) compared to other c
 This is where each effect can be balanced specifically on each channel, this is a setting you should leave on 100% unless you need to fine-tune a specific effect spreading on each channel. (NB: this setting is not available on "preconfigured" mono/left-right ... bass shakers mode)
 
 > _When should I use this control? : If I want to make a specific effect stronger (or weaker) on one specific channel._
-![](https://i.imgur.com/8h7O0vr.png)
 
 ![](https://i.imgur.com/fRA3KEK.png)
 
