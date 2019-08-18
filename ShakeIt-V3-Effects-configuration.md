@@ -6,27 +6,29 @@ No matter if you are using vibration motors or bass shakers, always remember tha
 
 > Why so many volume sliders ???
 
-When using ShakeIt you will find up to 5 kinds of gain sliders across all the settings. This may feel overkill but each kind serves a specific purpose. When starting with shake-it the most useful settings will mostly use the `General gain`, the `Effect gain`, make sure to keep other settings at 100% when beginning (see below all gain settings purposes). 
+When using ShakeIt, you will find up to 5 kinds of gain sliders across all the settings. This may feel overkill but it's not: each one serves a specific purpose. 
+
+When starting with ShakeIt, the main settings will use are the `General gain` and the `Effect gain`, make sure to keep other settings at 100% when beginning (see below all gain settings purposes). 
 
 ## All the gain controls
 
 ### General gain
 
 This is the most basic, it controls the overall gain, for all devices at once (all sound cards, all motors ...)
-> _When should I use this control? : When I simply want to make all the effects/motors stronger or quieter._
+> _When should I use this control? : When I simply want to make everything at once stronger or quieter._
 
 ![](https://i.imgur.com/J62WVaA.png)
 
 ### Effect gain 
 
 For each effect, you control all the effects channels at once
-> _When should I use this control? : When I want to balance effects compared to others (example: make gear shift more strong then road vibration)._
+> _When should I use this control? : When I want to balance effects compared to others (example: make gear shift stronger than road vibration)._
 
 ![](https://i.imgur.com/ce6n1DD.png)
 
 ### Channel gain
 
-It allows you to control a single channel (a shaker/ A motors) compared to other channels.
+It allows you to control a single channel (a shaker/a motor) compared to other channels.
 
 > _When should I use this control? : When I want to balance channels compared to others (example: make rear shakers stronger than front because the mounting makes them feel weaker)._
 
@@ -35,7 +37,7 @@ It allows you to control a single channel (a shaker/ A motors) compared to other
 
 ### Effect per channel gain
 
-This is where each effect can be balanced specifically on each channel, this is a setting you should leave on 100% unless you need to fine-tune a specific effect spreading on each channel. (NB: this setting is not available on "preconfigured mono/left-right ... bass shakers mode)
+This is where each effect can be balanced specifically on each channel, this is a setting you should leave on 100% unless you need to fine-tune a specific effect spreading on each channel. (NB: this setting is not available on "preconfigured" mono/left-right ... bass shakers mode)
 
 > _When should I use this control? : If I want to make a specific effect stronger (or weaker) on one specific channel._
 ![](https://i.imgur.com/8h7O0vr.png)
@@ -68,7 +70,7 @@ A new configuration line will then appear in the mappings:![](https://i.imgur.co
 
 ShakeIt converts effect output (level) to frequencies (sound), the optimal frequencies **must be determined** based on your hardware (bass shakers), do not hesitate to read the specifications to get the first idea of optimal frequencies for your shakers.
 
-When you have determined your frequency range you can set it into the effects settings (default settings are matching cheap bass-shakers with a limited working range)
+When you have determined your frequency range, you can set it into the effects settings (default settings are matching cheap bass-shakers with a limited working range)
 
 ![](https://i.imgur.com/3CTQhvs.png) 
 
