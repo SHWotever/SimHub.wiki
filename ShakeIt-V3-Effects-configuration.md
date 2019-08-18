@@ -1,9 +1,59 @@
 # Introduction
 
-No matter if you are using vibration motors or basshakers, always remember that less is more. SimHub offers you an extensive list of effects, but a single "output" (a shaker, a motor) will a have a limited bandwidth. As a general rule of thumb, avoid fitting more than 3 effects on a single shaker/motor (not counting gear change effect being really punctual)
+No matter if you are using vibration motors or bass shakers, always remember that less is more. SimHub offers you an extensive list of effects, but a single "output" (a shaker, a motor) will a have a limited bandwidth. As a general rule of thumb, avoid fitting more than 3 effects on a single shaker/motor (not counting gear change effect being really punctual)
+
+# Gain control
+
+> Why so many volume sliders ???
+
+When using shakeit you will find up to 5 kinds of gain sliders across all the settings. This may feel overkill but each kind serves a specific purpose. When starting with shake-it the most useful settings will mostly use the `General gain`, the `Effect gain`, make sure to keep other settings at 100% when beginning (see below all gain settings purposes). 
+
+## All the gain controls
+
+### General gain
+
+This is the most basic, it controls the overall gain, for all devices at once (all sound cards, all motors ...)
+> _When should I use this control? : When I simply want to make all the effects/motors stronger or quieter._
+
+![](https://i.imgur.com/J62WVaA.png)
+
+### Effect gain 
+
+For each effect, you control all the effects channels at once
+> _When should I use this control? : When I want to balance effects compared to others (example: make gear shift more strong then road vibration)._
+
+![](https://i.imgur.com/ce6n1DD.png)
+
+### Channel gain
+
+It allows you to control a single channel (a shaker/ A motors) compared to other channels.
+
+> _When should I use this control? : When I want to balance channels compared to others (example: make rear shakers stronger than front because the mounting makes them feel weaker)._
+
+![](https://i.imgur.com/UVSA8yn.png)
+![](https://i.imgur.com/g15bQhM.png)
+
+### Effect per channel gain
+
+This is where each effect can be balanced specifically on each channel, this is clearly a setting you should leave on 100% unless you really need to fine-tune a specific effect spreading on each channel. (NB: this setting is not available on "preconfigured mono/left-right ... bass shakers mode)
+
+> _When should I use this control? : If I want to make a specific effect stronger (or weaker) on one specific channel._
+![](https://i.imgur.com/8h7O0vr.png)
+
+![](https://i.imgur.com/fRA3KEK.png)
 
 
+## How does all those gain settings are combined?
 
+All the gains are "cumulatives" :
+
+`effect gain` * `channel gain` * `effect per channel gain` * `channel gain` * `general gain`
+
+For instance :
+
+- `effect gain = 100%` * `channel gain = 100%` * `effect per channel gain = 100%` * `channel gain = 100%` * `general gain = 100%` gives a 100% gain for the effect at the output.
+
+- `effect gain = 80%` * `channel gain = 100%` * `effect per channel gain = 100%` * `channel gain = 100%` * `general gain = 50%` gives a 40% gain for the effect at the output.
 # Effects configuration 
 
 ## Custom channel allocation
