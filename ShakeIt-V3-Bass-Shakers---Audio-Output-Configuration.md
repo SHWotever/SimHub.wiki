@@ -1,6 +1,6 @@
 # Introduction
 
-ShakeIt allows you to use any audio outputs required, up to 8 channels each, these outputs (sound cards) must be **dedicated** to bass shakers to avoid any conflicts between regular sound (game sounds) and generated frequencies (dedicated to shakers).
+ShakeIt allows you to use **any audio outputs** required, **up to 8 channels each**, these outputs (sound cards) must be **dedicated** to bass shakers to avoid any conflicts between regular sound (game sounds) and generated frequencies (dedicated to shakers).
 
 # Wiring 
 
