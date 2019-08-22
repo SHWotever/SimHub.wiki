@@ -1,8 +1,21 @@
-ShakeIt allows you to use any audio outputs required, up to 8 channels each, these outputs (sound cards) must be **dedicated** to bass shakers to avoid any conflics between regular sound and generated frequencies.
+# Introduction
+
+ShakeIt allows you to use any audio outputs required, up to 8 channels each, these outputs (sound cards) must be **dedicated** to bass shakers to avoid any conflicts between regular sound (game sounds) and generated frequencies (dedicated to shakers).
+
+# Wiring 
+
+Basic principle schematics :
+
+![](https://i.imgur.com/nrg0VPK.png)
+
+Make sure to refer to the component's  datasheets (shakers and amplifiers) to make sure all parts fit:
+- Enough amplifier power
+- Matching amplifier and shakers power
+- Matching amplifier and shakers impedance (ohms), matching impedance can be achieved by putting shakers in series or parallel if required)
 
 # Enabling outputs and configuring your sound card(s)
 
-In the Shake It plugin go on "sound output" and enable the sound cards used for your transducters :
+In the Shake It plugin go on "sound output" and enable the sound cards used for your transducers :
 
 ![](https://i.imgur.com/cPV7gfV.png)
 
