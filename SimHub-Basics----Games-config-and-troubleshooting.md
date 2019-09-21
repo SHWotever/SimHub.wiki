@@ -3,13 +3,13 @@
 When a game requires configuration you will find instructions directly accessible from SimHub : 
 > Note : This message only appears to show instructions for the current game, It does not indicate if the game has been correctly configured or not
 
-![](https://i.imgur.com/wy7wzSC.png)
+![](https://i.imgur.com/dXTVoQM.png)
 
 # Automatic game configuration
 
 If the game has been detected as installed and SimHub has the ability to configure the game for you, you will see the following message allowing to install the plugin or configure the game : 
 
-![](https://i.imgur.com/rUTl2hc.png)
+![](https://i.imgur.com/ZeNnzKB.png)
 
 # Check if Simhub is connecting
 
@@ -38,7 +38,7 @@ If somehow the game connection does not works here a review list :
 
 - For UDP games like codemasters, to ensure another app is not conflicting, try to change the UDP port in simhub settings
      - With the game closed, change the udp port  (set it to 29000 for instance)
-     ![](https://i.imgur.com/kGSSTgW.png)
+     ![](https://i.imgur.com/1qpyNQg.png)
      - Go into the game list, let simhub configure the game when offered or configure the game manually
      ![](https://i.imgur.com/05TMrpe.png)
      - Start the game 
@@ -50,6 +50,7 @@ If somehow the game connection does not works here a review list :
 - Some mods may mess up AC shared memory, please try first official AC tracks and cars
 - Some Alternate launchers such as Content Manager, run AC as administrator, please run SimHub as administrator in this case.
 - Opponents are missing on map and in the leaderboard : Make sure you have **installed and enabled** the CrewChief plugin inside AC options : see [General instructions](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#configure-games) or  [videos instructions](https://www.youtube.com/watch?v=bQB6rMPZOro&feature=youtu.be).
+- **Content manager is only supported when using "Official" or "AppId" start modes**, any other modes will make Content Manager modify games files and prevent proper detection from SimHub
 
 ### IRACING
 
