@@ -1,9 +1,9 @@
 # Configure games
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
-> Note : This message only appears to show instructions for the current game, It does not indicate if the game has been correctly configured or not
 
 ![](https://i.imgur.com/dXTVoQM.png)
+![](https://i.imgur.com/48PXZX2.png)
 
 # Automatic game configuration
 
