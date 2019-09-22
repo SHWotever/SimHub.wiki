@@ -31,10 +31,17 @@ Examples :
 Triggers a simhub action by it's name :
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggeraction ActionName
-
 ```
 Example :
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggeraction ShakeITBSV3Plugin.MainFeedbackLevelIncrement
 ```
+
+## Trigger Input
+Creates a new input in SimHub and triggers it (can be used to map actions) :
+```
+"C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggerinput MyInput
+```
+Warning : To be able to map a CLI input, SimHub must be focused, to trigger the input you can use any "Shortcut manager" (mouse utility, Stream deck and similar tools ..)
+![](https://i.imgur.com/aaTAD9F.png)
 
