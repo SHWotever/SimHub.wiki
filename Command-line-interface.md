@@ -1,5 +1,5 @@
 When SimHub **is already running** it's possible to control Simhub from command line
-
+(Feature available from Simhub 6.8.7)
 # Actions
 
 ## Minimize main window
