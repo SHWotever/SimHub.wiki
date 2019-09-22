@@ -37,10 +37,10 @@ If somehow the game connection does not works here a review list :
     ![](https://i.imgur.com/J3jwWGb.png)
 
 - For UDP games like codemasters, to ensure another app is not conflicting, try to change the UDP port in simhub settings
-     - With the game closed, change the udp port  (set it to 29000 for instance)
-     ![](https://i.imgur.com/1qpyNQg.png)
-     - Go into the game list, let simhub configure the game when offered or configure the game manually
-     ![](https://i.imgur.com/05TMrpe.png)
+     - With the game closed, change the udp port  (set it to 29000 for instance), then make simhub configure the game when offered or configure the game manually :
+
+![](https://i.imgur.com/qsPwsKU.png)
+     
      - Start the game 
 
 ## Game specific troubleshooting
