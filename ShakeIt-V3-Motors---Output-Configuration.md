@@ -17,7 +17,7 @@ Simply enable or disable each effect on the wanted channel :
  
 ![](https://i.imgur.com/97pdav1.png)
 
-NB : For clarity only affects added to the current profile are available for configuration
+NB : For clarity only effects added to the current profile are available for configuration
 
 ### Fine effects balance
 
