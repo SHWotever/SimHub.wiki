@@ -40,10 +40,4 @@ See [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
 ![](https://i.imgur.com/Uf77aPw.png)
 
 # Configure Shake It 
-See [ShakeIt](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It) for general instructions.
-
-## Enable speed effect 
-![](https://i.imgur.com/avvxKI3.png)
-
-## Configure the channel to output to the motor 
-![](https://i.imgur.com/gAKvADJ.png)
+See [ShakeIt-V3-Motors---Output-Configuration](https://github.com/SHWotever/SimHub/wiki/ShakeIt-V3-Motors---Output-Configuration)
