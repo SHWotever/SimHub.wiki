@@ -43,7 +43,6 @@ This is where each effect can be balanced specifically on each channel, this is 
 
 ![](https://i.imgur.com/fRA3KEK.png)
 
-
 ## How does all those gain settings are combined?
 
 All the gains are "multiplicative" :
@@ -85,3 +84,32 @@ When you have determined your frequency range, you can set it into the effects s
 4. Gain modulation allows to "hold" strongest effects for a longer time, this is useful for big impacts such as Dirt Rally jump landing where telemetry reflects a very short big impact).
 
 5. White noise randomizes the frequency within the determined range (1. and 2.), this is useful for RPM effects where you may want a more quiet and variable effect
+
+
+## Effects configuration
+
+### Response filters
+
+The response filter allows to modify the output by manipulating the incoming signal.
+> NB : Depending of the effects only the relevant settings will be shown.
+
+- Gamma factor : Changes the behaviour of the effect for the small values :
+    - A low value (< 1) will make smaller effects more quiet
+    
+    ![](https://i.imgur.com/NliVhpU.png)
+    
+    - A high value (> 1) will make smaller effects more sensitive
+    
+    ![](https://i.imgur.com/howhXyU.png)
+    
+- Threshold : Allows to mute the smallest effects up to the threshold value
+
+    ![](https://i.imgur.com/yPGWMPL.png)
+    
+- Minimum force : Allows to "boost" the output when the signal is not 0
+
+    ![](https://i.imgur.com/s9BWF9d.png)
+    
+- Input gain : Allows to "amplify" or "reduce" the input signal force
+
+    ![](https://i.imgur.com/R7y122A.png)
