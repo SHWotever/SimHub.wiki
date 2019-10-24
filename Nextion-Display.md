@@ -6,7 +6,7 @@ Mainly targetting DIY lovers, it's an affordable alternative to USBD480 for simp
 
 # WARNING !
 
-**5" and more nextion sizes are not advised due to average performance**
+**5" and more nextion sizes are not advised due to bad performance**
 
 **4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
 
