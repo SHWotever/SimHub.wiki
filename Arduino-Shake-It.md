@@ -74,10 +74,10 @@ Lot of PWM fans will have a minimum speed but won't totally stop, alternatively 
 
 Calibration : Some fans will reach their maximum speed fastly, or not start at low output, you can calibrate the "bounds" at sketch upload by defining "min" and "max" values
 
-## DK Motor shield (Or clone), Board not recommended
+## DK Motor shield (Or clone), deprecated support
 
 
-The DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
+**This board support is deprecated** : the DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
 
 
 Using the shield stacked on arduino UNO 
