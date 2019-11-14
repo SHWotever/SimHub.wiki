@@ -2,7 +2,7 @@
 
 - Arduino UNO
 - Arduino NANO v3 (ATmega328)
-- Arduino MEGA
+- Arduino MEGA (ATmega2560)
 - Arduino Pro MICRO **5V/16Mhz** (Some features such as Tachometer are not supported due to library incompatibility)
 
 # Powering considerations
