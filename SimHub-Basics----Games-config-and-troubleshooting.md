@@ -2,14 +2,14 @@
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
 
-![](https://i.imgur.com/dXTVoQM.png)
+![](https://i.imgur.com/f19LdvO.png)
 ![](https://i.imgur.com/48PXZX2.png)
 
 # Automatic game configuration
 
 If the game has been detected as installed and SimHub has the ability to configure the game for you, you will see the following message allowing to install the plugin or configure the game : 
 
-![](https://i.imgur.com/ZeNnzKB.png)
+![](https://i.imgur.com/B1ZEjym.png)
 
 # Check if Simhub is connecting
 
@@ -39,7 +39,7 @@ If somehow the game connection does not works here a review list :
 - For UDP games like codemasters, to ensure another app is not conflicting, try to change the UDP port in simhub settings
      - With the game closed, change the udp port  (set it to 29000 for instance), then make simhub configure the game when offered or configure the game manually :
 
-![](https://i.imgur.com/qsPwsKU.png)
+![](https://i.imgur.com/FG8dZa7.png)
      
      - Start the game 
 
@@ -67,9 +67,9 @@ irsdkLog360Hz=0                         	; Log some telemetry at 360 Hz rather t
 
 ### Codemasters Games
 
-- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. If required you can change SimHub Codemasters UDP port in the simhub settings :
+- Some other dash/telemetry tools modifies the games config files to suit their own needs. In this case you need to configure a dedicated UDP channel for SimHub in addition of these tools. If required you can change SimHub Codemasters UDP port in the game settings :
 
-![](https://i.imgur.com/z6YciV8.png)
+![](https://i.imgur.com/FG8dZa7.png)
 
 #### Sample configurations
 
