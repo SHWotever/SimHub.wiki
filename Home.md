@@ -4,6 +4,8 @@
 - [Troubleshoot Dashstudio Web access](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access)
 - [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 - [Command line interface](https://github.com/SHWotever/SimHub/wiki/Command-line-interface)
+- [System Informations](https://github.com/SHWotever/SimHub/wiki/System-informations)
+
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
