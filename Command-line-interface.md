@@ -42,6 +42,21 @@ Creates a new input in SimHub and triggers it (can be used to map actions) :
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggerinput MyInput
 ```
+
+## Trigger Input Press
+Creates a new input in SimHub and triggers it (can be used to map actions) : 
+**Warning ! You must call triggerinputrelease after using trigger triggerinputpress**
+```
+"C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggerinputpress MyInput
+```
+
+## Trigger Input Release
+Creates a new input in SimHub and triggers it (can be used to map actions) :
+```
+"C:\Program Files (x86)\SimHub\SimHubWPF.exe" -triggerinputrelease MyInput
+```
+
 Warning : To be able to map a CLI input, SimHub must be focused, to trigger the input you can use any "Shortcut manager" (mouse utility, Stream deck and similar tools ..)
+
 ![](https://i.imgur.com/aaTAD9F.png)
 
