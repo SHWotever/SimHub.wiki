@@ -43,8 +43,8 @@ During the setup you can configure the sketch in "testing" mode (see Arduino set
 
 WS2812B Leds works like a "chain", if one led is not working it may not send data to the next one and all the next leds would be dead.
 
-## Some advanced leds usage examples : 
-https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
+## Led editor guide 
+[Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 
 ## Known strands which have a different encoding
 
