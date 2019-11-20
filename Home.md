@@ -27,6 +27,7 @@
 ## Components wiring and configuration
 - Displays
     - [TM1638 8 Digits 7 segment display with optionnal leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1638-Display-Wiring)
+        - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
     - [TM1637 4 Digits 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino-Tm1637-Display-Wiring)
     - [MAX7219/MAX7221 8 Digits 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
 - RGB LEDS
