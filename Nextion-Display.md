@@ -117,10 +117,9 @@ In order to enable leds you have to configure the sketch in the Aduino IDE :
 
 
 #### Enabling leds into simhub :
-![](https://i.imgur.com/jNLcUbH.png)
+![](https://i.imgur.com/7kKxexT.png)
 
-The leds can be configured in Arduino/Leds
-![](https://i.imgur.com/BPJClOW.png)
+[Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 
 ### Uploading Nextion template through arduino Micro
 
