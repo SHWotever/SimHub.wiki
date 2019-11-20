@@ -28,8 +28,8 @@ LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be 
 
 See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
 
-## Some advanced leds usage examples : 
-https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples
+## Led editor guide 
+[Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 
 
 
