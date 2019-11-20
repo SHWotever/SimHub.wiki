@@ -5,7 +5,7 @@
 - [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 - [Command line interface](https://github.com/SHWotever/SimHub/wiki/Command-line-interface)
 - [System Informations](https://github.com/SHWotever/SimHub/wiki/System-informations)
-
+- [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
@@ -31,7 +31,7 @@
     - [MAX7219/MAX7221 8 Digits 7 segment display](https://github.com/zegreatclan/SimHub/wiki/Arduino--MAX7219-MAX7221-7-segment-display)
 - RGB LEDS
     - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
-        - [Some RGB leds configurations examples](https://github.com/zegreatclan/SimHub/wiki/Arduino---some--RGB-leds-configurations-examples)
+        - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
    - [PL9823 smart leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-PL9823-RGBLEDS--Wiring-Setup)
 - LED Matrix
     - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
