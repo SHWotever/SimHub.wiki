@@ -30,6 +30,9 @@ LEDS have a direction ! **Do not mix up DI/DIN with DO/DOUT !**  DO/DOUT can be 
 
 ![](https://i.imgur.com/KQrDlPx.png)
 
+### Please ensure that the solder connections are secure. Glitches in the LEDs (including randomly lit lights and out-of-order LEDs being lit or unlit) are usually caused by a bad connection between the Arduino to the LEDs, or from cascading LED strips together.
+### Please ensure that the GND is connected to all modules, with the same side pad (as there's two on a board) being connected.
+
 ## Arduino Setup 
 
 See : https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup
