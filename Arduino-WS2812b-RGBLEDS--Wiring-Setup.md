@@ -53,4 +53,18 @@ WS2812B Leds works like a "chain", if one led is not working it may not send dat
 
 ![](https://i.imgur.com/01nVO9l.png)
 
+## Troubleshooting
+
+If the LEDs are blinking crazily around in weird patterns even if you programmed them differently try this:
+
+- change USB cable
+- re-solder all contact points
+- add at least a 470 Ohm resistor right before the Data In on the first LED board (recommendation from [Adafruit Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide?view=all))
+
+If nothing helps, it might be because the LED board is a cheap alternative to the Adafruit Neopixel. Even if it says Neopixel on the back does not mean it can handle the very fast changes of the LEDs. The demos coming with the Arduino IDE could be perfectly fine. It is because of this:
+
+> Simhub refresh the LEDs really fast and only partially (it only sends changes) so a display error will be "sticky" while all the demos refreshes LEDs at every frame making display errors almost invisible.
+
+So if nothing else it might be the LED board. Try changing it to a brand board, maybe from an official store, and you should be set. One indicator that you got a cheap copy is that the resistor within the LED is much smaller.
+
 
