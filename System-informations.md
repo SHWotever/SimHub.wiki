@@ -8,7 +8,7 @@ In settings go to "System Infos", enable the wanted providers (1) then choose fo
 
 ![](https://i.imgur.com/78qTni2.png)
 
-NB : Currently only afterburner and HWinfo can provide game frame rate.
+NB : Currently only afterburner and HWinfo can provide game frame rate. For both utilities, you must have RTSS running to t get the information.
 
 # Using System data in displays
 
