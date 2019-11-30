@@ -55,7 +55,7 @@ WS2812B Leds works like a "chain", if one led is not working it may not send dat
 
 ## Troubleshooting
 
-If the LEDs are blinking crazily around in weird patterns even if you programmed them differently try this:
+If the LEDs are blinking crazily around in weird patterns (for example: leds shifting to left and right, blinking in different color, offsets seem to change) even if you programmed them differently try this:
 
 - change USB cable
 - re-solder all contact points
