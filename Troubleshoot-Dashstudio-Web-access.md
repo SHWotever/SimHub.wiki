@@ -78,6 +78,10 @@ Try to reboot your router as some models can be quite erratic (I've encountered 
 
 VPN softwares can isolate your local computer and prevent SimHub access
 
+### What if all the above solutions did not help? 
+
+If the very first step is working (Opening http://127.0.0.1:8888 on your computer browser) but the following solutions did not helps, it probably means you have a network misconfiguration. In this case please review your network setup, each case can be really specific (wifi access point configured as a gateway instead of simple access point ...) and you may need to refer to your network hardware manual.
+
 # I can't change/scroll through pages
 
 Make sure to do it when game is running as simhub has roles affected to pages (when in game or out of game/idle) 
