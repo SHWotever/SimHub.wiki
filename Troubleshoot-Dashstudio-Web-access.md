@@ -31,7 +31,7 @@ Open a browser and open http://127.0.0.1:8888, the dash list will show as it wou
 
 If the previous test fails, make sure the framework 4.7.2 has been installed : https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-10
 
-**Warning** the Framework 4.7.2 is not supported on the following deprecated windows 10 versions, you will need to update windows before :
+**Warning** the Framework 4.7.2 **is not supported on the following deprecated windows 10 versions**, you will need to update windows before :
 * Windows 10 1507
 * Windows 10 1511
 
