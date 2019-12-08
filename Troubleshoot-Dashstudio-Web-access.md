@@ -16,7 +16,7 @@ Follow the instructions available in dash studio :
 
 # I can't access the dash
 
-All the following troubleshooting steps assumes you are using "8888" as Simhub web port (It can be configured in Simhub settings)
+**All the following troubleshooting steps assumes you are using "8888" as Simhub web port (It can be configured in Simhub settings)**
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
