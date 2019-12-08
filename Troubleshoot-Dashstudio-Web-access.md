@@ -16,16 +16,17 @@ Follow the instructions available in dash studio :
 
 # I can't access the dash
 
-### Check is simhub server is running :
-
-Open a browser and open http://127.0.0.1:8888, the dash list will show as it would on your mobile device.
-
-![](https://i.imgur.com/yRyBoZn.png)
-
-If it does not shows, the TCP port (8888) may be used by another app you can try to change the Simhub port in settings :
+All the following troubleshooting steps assumes you are using "8888" as Simhub web port (It can be configured in Simhub settings)
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
+## Check is simhub server is running 
+
+Open a browser and open http://127.0.0.1:8888, the dash list will show as it would on your mobile device. If it does opens it means the server is running correctly.
+
+![](https://i.imgur.com/yRyBoZn.png)
+
+## If the server is not running
 ### Check if framework 4.7.2 has been correctly installed
 
 If the previous test fails, make sure the framework 4.7.2 has been installed : https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-10
@@ -33,6 +34,14 @@ If the previous test fails, make sure the framework 4.7.2 has been installed : h
 **Warning** the Framework 4.7.2 is not supported on the following deprecated windows 10 versions, you will need to update windows before :
 * Windows 10 1507
 * Windows 10 1511
+
+### Make sure no other apps is conflicting
+
+You can test it by selecting another port in simhub settings like 10010, **restart simhub** and try to open http://127.0.0.1:10010 in your browser
+
+![](https://i.imgur.com/Psoi8hn.png).
+
+## If the server is running
 
 ### Open your firewall
 
