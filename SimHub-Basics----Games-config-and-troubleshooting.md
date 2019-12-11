@@ -24,7 +24,7 @@ The following games are working on consoles :
 - F1 games supporting udp telemetry
 
 To enable telemetry on consoles : 
-- Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP**
+- Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP** ([How to find your computer local IP](https://m.wikihow.com/Find-the-IP-Address-of-Your-PC#Finding-Your-Local-IP-Address-in-the-Control-Panel))
 - Make sure to open your firewall.
 
 All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#troubleshooting) given in this article applies.
