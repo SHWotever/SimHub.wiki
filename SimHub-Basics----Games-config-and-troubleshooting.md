@@ -27,7 +27,7 @@ To enable telemetry on consoles :
 - Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP**
 - Make sure to open your firewall.
 
-All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#games-troubleshooting) given in this article applies.
+All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#troubleshooting) given in this article applies.
 
 # Troubleshooting
 
