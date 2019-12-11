@@ -1,23 +1,43 @@
+
 # Configure games
+
+## Manual game configuration
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
 
 ![](https://i.imgur.com/f19LdvO.png)
 ![](https://i.imgur.com/48PXZX2.png)
 
-# Automatic game configuration
+## Automatic game configuration
 
 If the game has been detected as installed and SimHub has the ability to configure the game for you, you will see the following message allowing to install the plugin or configure the game : 
 
 ![](https://i.imgur.com/B1ZEjym.png)
 
-# Check if Simhub is connecting
+## About consoles configuration
+
+> Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee.
+
+The following games are working on consoles : 
+- Forza Motorsport 7
+- Forza Horizon 4 
+- F1 games supporting udp telemetry
+
+To enable telemetry on consoles : 
+- Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP**
+- Make sure to open your firewall.
+
+All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#games-troubleshooting) given in this article applies.
+
+# Troubleshooting
+
+## Check if Simhub is connecting
 
 After entering in a race, Switch to SimHub and you will see in the title "Game connected" (Most of the games Simhub will show as disconnected while you are in the menus)
 
 ![](https://i.imgur.com/uwwcPMF.png)
 
-# Games troubleshooting
+## Troubleshooting steps
 
 If somehow the game connection does not works here a review list :
 
