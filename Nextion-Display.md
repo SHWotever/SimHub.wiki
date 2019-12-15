@@ -131,13 +131,13 @@ Upload to nextion will not work using the Itead nextion editor but Simhub offers
 
 ![](https://i.imgur.com/wyhLz9Z.png)
 
-- Open build folder :
+- Output TFT file :
 
-![](https://i.imgur.com/IgpevCI.png)
+![](https://i.imgur.com/0z24bkI.png)
 
-- double click on your template file :
+- The output folder will open,double click on the file :
 
-![](https://i.imgur.com/b1Wg9MB.png)
+![](https://i.imgur.com/WcUbnhR.png)
 
 - Choose your arduino  serial port and click on upload, you're ready ! 
 
