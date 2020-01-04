@@ -34,7 +34,7 @@ Coming with the template you will find two additional files (`.hmistruct` and `.
 
 ![](https://i.imgur.com/ZHRL2IX.png)
 
-Copy these files into `C:\Program Files (x86)\SimHub\NextionTemplate` 
+Copy these files into `C:\Program Files (x86)\SimHub\NextionTemplate` (these can be stored in a subfolder for a better organization as long as the two files are kept along)
 
 ![](https://i.imgur.com/26R1Ju8.png)
 
