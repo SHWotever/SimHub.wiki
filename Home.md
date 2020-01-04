@@ -78,6 +78,8 @@
 - [How to install a template](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
 - [Template creation using mapping editor](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Template-creation-using-mapping-editor)
 - [Migrating legacy templates to editor templates](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
+- [Solving missing mapping file error](https://github.com/SHWotever/SimHub/wiki/Nextion-Missing-mapping-file)
+
 # Dash Studio
 
 - [Introduction](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio)
