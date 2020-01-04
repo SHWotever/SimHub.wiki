@@ -6,13 +6,9 @@ Legacy mappings can be migrated in a few steps to the new mapping editor
 
 ![](https://i.imgur.com/6FRS32S.png)
 
-- Switch to editor mode in simhub nextion settings 
-
-![](https://i.imgur.com/JipL7y3.gif)
-
 - Open the editor
 
-![](https://i.imgur.com/MZGhZ9n.png)
+![](https://i.imgur.com/L8AiiZK.png)
 
 - Import the legacy ini file
 
