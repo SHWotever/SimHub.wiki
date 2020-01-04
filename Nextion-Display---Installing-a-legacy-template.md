@@ -1,3 +1,5 @@
+**Legacy templates are now deprecated, please refer to the following article to migrate to the new editor : [Migrating legacy templates to editor templates](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)**
+
 # Upload the design
 
 **Before uploading make sure SimHub is closed !**
