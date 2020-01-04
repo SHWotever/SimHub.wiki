@@ -14,4 +14,8 @@ Legacy mappings can be migrated in a few steps to the new mapping editor
 
 ![](https://i.imgur.com/Cz3xC99.png)
 
+- Save the mapping 
+
+![](https://i.imgur.com/d03L5WL.png)
+
 - The mapping is now converted to the new format, you can save in the editor menu
