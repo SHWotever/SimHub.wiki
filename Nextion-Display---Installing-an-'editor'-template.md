@@ -38,15 +38,15 @@ Copy these files into `C:\Program Files (x86)\SimHub\NextionTemplate` (these can
 
 ![](https://i.imgur.com/26R1Ju8.png)
 
-### Configure SimHub 
+### Nextion settings
 
 Restart simhub if it was running to take the new files into account
-Then in nextion settings :
-![](https://i.imgur.com/fWZNm3f.pngg)
-- **1 - Choose the right Com port (if not done yet)**
-- 2 - Choose the template file (previously copied)
-- 3 - Check use editor
-- 4 - Click Apply
-- 5 - Dont forget to check "enabled"
 
+Then in nextion settings :
+- 1 - Choose the template file (previously copied)
+- 2 - Choose the right Com port (if not done yet)
+- 3 - Enable the display
+- 4 - Click Apply
+
+![](https://i.imgur.com/Zse9rxU.png)
 You're set-up !
