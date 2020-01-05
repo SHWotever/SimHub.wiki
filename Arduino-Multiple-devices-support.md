@@ -12,7 +12,7 @@ All the other features will be replicated on all the arduinos (Tach, boost, Gear
 
 # How to configure multiple arduinos 
 
-- **At the sketch UPLOAD make sure to use unique names for each aduino !**
+- **At the sketch UPLOAD make sure to use unique names for each aduino for easier recognition !**
 
      ![](https://i.imgur.com/fyVGvd1.png)
 
