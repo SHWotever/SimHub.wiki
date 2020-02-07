@@ -28,6 +28,14 @@ SimHub is using the following addresses :
 - Shield 2 : 0x61, Rightmost jumper closed
 - Shield 3 : 0x62
 
+### About Motor Shield V2 humming noise
+
+This boards controls the output voltage using an on board PWM generator, it will generate a small high pitched noise. You can reduce this noise by changing at your responsibility the board default PWM frequency at upload. A value of 200-300hz can fit most fans.
+**When changing this value no matter if you are using fans or motors, always check that the board is not overheating.**
+![](https://i.imgur.com/Jh3cS3l.png)
+
+For fans specifically, you can choose PWM fans which will be perfectly quiet using this method: https://github.com/SHWotever/SimHub/wiki/Arduino-Shake-It#pwm-fans
+
 ### About parasites 
 
 #### Diagnostic
@@ -56,6 +64,15 @@ Monster moto shield can be used for higher power requirements like boat blowers.
 Just plug the shield to the arduino : 
 
 ![](https://i.imgur.com/1yt29DU.png)
+
+### About Monster Moto Shield humming noise
+
+This boards controls the output voltage using the arduino PWM , it will generate a small high pitched noise. You can reduce this noise by changing the board default PWM frequency at upload. This can be done at your responsibility by tuning the `pwmMode` parameter in the sketch (edit `C:\Program Files (x86)\SimHub\_Addons\Arduino\DisplayClientV2\SHMotoMonster.h` file: 
+![](https://i.imgur.com/0WBomPj.png)
+**When changing this value no matter if you are using fans or motors, always check that the board is not overheating.**
+
+For fans specifically, you can choose PWM fans which will be perfectly quiet using this method: https://github.com/SHWotever/SimHub/wiki/Arduino-Shake-It#pwm-fans
+
 
 ## PWM Fans
 
