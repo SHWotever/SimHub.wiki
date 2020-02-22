@@ -26,6 +26,10 @@ Open a browser and open http://127.0.0.1:8888, the dash list will show as it wou
 
 ![](https://i.imgur.com/yRyBoZn.png)
 
+If the page properly opens on your computer it means that the server is running : 
+* If the server **is running** you can go directly to the "[If the server is running](https://github.com/SHWotever/SimHub/wiki/Troubleshoot-Dashstudio-Web-access#if-the-server-is-running)" section
+* If the server **is not running** you can go directly to the "[If the server is not running](https://github.com/SHWotever/SimHub/wiki/Troubleshoot-Dashstudio-Web-access#if-the-server-is-not-running)" section
+
 ## If the server is not running
 ### Check if framework 4.7.2 has been correctly installed
 
