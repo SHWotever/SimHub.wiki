@@ -14,9 +14,9 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows,
 - Try to enable the HTML rending mode of simhub (accessible by clicking on "more" on each overlay)
 ![](https://i.imgur.com/h9rB1K7.png)
 
-# PCARS 2
+# PCARS 2 / AMS 2
 
-Project cars 2 does not offer borderless option in the menu, you can enable it using startup options inside steam :
+Project cars 2 / AMS 2 does not offer borderless option in the menu, you can enable it using startup options inside steam :
 
 ```
 -windowed -borderless
