@@ -14,6 +14,15 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows,
 - Try to enable the HTML rending mode of simhub (accessible by clicking on "more" on each overlay)
 ![](https://i.imgur.com/h9rB1K7.png)
 
+# Overlays size limit
+
+To avoid oversized overlays causing performances issues, a size (surface) limit exists.
+- Width * Height must be below or equals to 800 * 600 (480 000‬ pixels)
+For instance : 
+- 800 * 600 overlay will be allowed 
+- 800 * 800 overlay will be blocked
+- 300 * 1200 overlay will be allowed (400 * 1200 is below 800 * 600)
+
 # PCARS 2 / AMS 2
 
 Project cars 2 / AMS 2 does not offer borderless option in the menu, you can enable it using startup options inside steam :
