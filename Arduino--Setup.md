@@ -5,6 +5,8 @@
 - Arduino MEGA (ATmega2560)
 - Arduino Pro MICRO **5V/16Mhz** (Some features such as Tachometer are not supported due to library incompatibility)
 
+**Gamepad features (buttons, encoders, buttons matrix will only work with arduino pro micro. When using other boards, only SimHub will see the inputs.**
+
 # Powering considerations
 
 Lots of setups should work stock with the arduino usb powering, but you may need to add an additionnal 5V power supply if you go above the 500mA power consumption limit
