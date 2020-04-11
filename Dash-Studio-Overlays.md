@@ -18,7 +18,7 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows,
 
 To avoid oversized overlays causing performances issues, a size (surface) limit exists.
 
-Width * Height must be below or equals to 800 * 600 (480 000‬ pixels)
+Width * Height must be below or equals to 800 * 600 (480 000‬ pixels).
 For instance : 
 - 800 * 600 overlay will be allowed 
 - 800 * 800 overlay will be blocked
