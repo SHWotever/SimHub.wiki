@@ -20,6 +20,10 @@ Follow the instructions available in dash studio :
 
 ![](https://i.imgur.com/Zk2p3YB.png)
 
+## Make sure your device (phone/tablet) is connected to your wifi network.
+
+The computer and the device must be connected to the same local network. 
+
 ## Check is simhub server is running 
 
 Open a browser and open http://127.0.0.1:8888, the dash list will show as it would on your mobile device. If it does opens it means the server is running correctly.
