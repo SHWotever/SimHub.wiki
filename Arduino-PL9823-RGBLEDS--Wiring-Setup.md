@@ -7,7 +7,9 @@ Simhub offers one PL9823 output on the arduino. PL9823 Leds can be cascaded to w
 
 ## Limitations
 
-As the current state of the sketch, led types (PL9823, WS2812B, ...) can't be mixed on a single arduino
+- As the current state of the sketch, led types (PL9823, WS2812B, ...) can't be mixed on a single arduino
+- One arduino can have up to 150leds enabled, and Simhub can drive up to 512leds overall when driving multiple arduinos. Warning, the latency will raise with the number of leds, for a large setup an Arduino pro micro is a good option as it reduces the serial port latency.
+
 
 ## Wiring
 
