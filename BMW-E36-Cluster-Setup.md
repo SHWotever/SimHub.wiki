@@ -4,6 +4,8 @@
 - **There are thousands of models of clusters and gauges available, requiring different voltages/signals so they may or may not work correctly, please take it into consideration before buying parts.**
 - **Engine temperature is not supported on all games or all cars (AC/ACC does not supports it for instance, and some mods from RF2 neither). In this case, the gauge will default to the middle position.**
 
+- **The following wiring has been exclusively tested with 318i 97 iirec dashboard (non compact dash with consumption gauge)**
+
 # Principles 
 
 Simhub will generate PWM frequencies (0 to 5v signal) for these gauges. BMW E36 cluster uses this kind of signal. Other clusters/gauges may vary.
