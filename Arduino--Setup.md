@@ -1,9 +1,11 @@
 # Recommended Arduinos
 
-- Arduino UNO
-- Arduino NANO v3 (ATmega328)
-- Arduino MEGA (ATmega2560)
-- Arduino Pro MICRO **5V/16Mhz** (Some features such as Tachometer are not supported due to library incompatibility)
+- Arduino UNO or clone
+- Arduino NANO v3 (ATmega328) or clone
+- Arduino MEGA (ATmega2560) or clone
+- Arduino Pro MICRO **5V/16Mhz** or clone (Some features such as Tachometer are not supported due to library incompatibility)
+
+Keep away from WAVGAT brand. The boards coming from WAVGAT are fake arduinos (fake/wrong chips) and is not supported.
 
 **Gamepad features (buttons, encoders, buttons matrix will only work with arduino pro micro. When using other boards, only SimHub will see the inputs.**
 
