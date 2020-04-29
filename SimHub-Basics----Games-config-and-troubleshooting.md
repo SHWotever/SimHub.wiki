@@ -49,7 +49,7 @@ If somehow the game connection does not works here a review list :
 
 - Is your game legal ? If not, it's probably why SimHub won't work. Steam store is a good way to solve this ...
 
-- Try to reboot your computer
+- Try to reboot your computer and router (for consoles)
 
 - Your antivirus/firewall is not your friend in this situation, try to disable it and restart both Simhub and the game to check if it is causing troubles. (Some antiviruses blocks codemasters telemetry for instance)
 
