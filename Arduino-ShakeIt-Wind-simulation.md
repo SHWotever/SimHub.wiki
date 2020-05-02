@@ -1,3 +1,7 @@
+ **This article is just an example using a Motor shield board,**
+ **Other options are available here : https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It**
+
+
 # Parts required
 - Arduino uno
 - Adafruit Motor shield v2
