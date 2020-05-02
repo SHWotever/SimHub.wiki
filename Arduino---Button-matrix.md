@@ -10,7 +10,7 @@ Take care some cheap buttons easily burns do not heat them too much when solderi
 # Configuration
 ![](https://i.imgur.com/2RIcYFx.png)
 
-**Avoid A6 and A7 as they don't have digital capability.**
+**Avoid A6, A7 as they don't have digital capability. And D13 due to arduino on board led**
 
 # Usage
 
