@@ -2,6 +2,8 @@
 
 SimHub only handle one matrix, just enable the matrix in the sketch, 
 
+The matrix will show the current engaged gear.
+
 If you use multiple devices with one matrix per arduino, the display will be replicated
 
 Upload and follow the pin out suggested (GND, goes to arduino gnd, and 5v to 5V)
