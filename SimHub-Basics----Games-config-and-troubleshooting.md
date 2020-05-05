@@ -16,18 +16,20 @@ If the game has been detected as installed and SimHub has the ability to configu
 
 ## About consoles configuration
 
-> Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee.
-
-The following games are working on consoles : 
-- Forza Motorsport 7
-- Forza Horizon 4 
-- F1 games supporting udp telemetry
+**Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee.**
 
 To enable telemetry on consoles : 
 - Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP** ([How to find your computer local IP](https://m.wikihow.com/Find-the-IP-Address-of-Your-PC#Finding-Your-Local-IP-Address-in-the-Control-Panel))
 - Make sure to open your firewall.
 
 All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#troubleshooting) given in this article applies.
+The following games are working on consoles : 
+- Forza Motorsport 7
+- Forza Horizon 4 
+- F1 games supporting udp telemetry
+- PCARS 2 using UDP telemetry mode. PCars2 UDP mode can be enabled by clicking on "Game config" and choosing "UDP" ![](https://i.imgur.com/6Zadoue.png)
+
+
 
 # Troubleshooting
 
