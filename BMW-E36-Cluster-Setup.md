@@ -1,10 +1,18 @@
+
+# UPDATE 2020-05-20
+
+After lot of questions about Fuel and Temperatures gauges I've acquired the famous "E36" cluster and reviewed the following wiring. 
+
+Unfortunately, my tests show that Fuel and Temp will work randomly even if every single signal is perfectly generated. 
+
+In the light of these developments, **please consider both fuel and temperature gauges as not working** on the E36 cluster with Simhub. However even without these two gauges, seeing the RPM and speedo dancing and bouncing is still oddly satisfying ;)
+
 # Important notes - Please read before
 
 - **NO SUPPORT WILL BE GIVEN for this feature as it relies on used hardware (used clusters) or unknown specs gauges (various gauges which can be found on aliexpress, ebay, amazon ...).**
 - **The following wiring has been exclusively tested with a 318i 1997 dashboard (non compact cluster with consumption gauge)**
 - **There are thousands of models of clusters and gauges available, requiring different voltages/signals so they may or may not work correctly, please take it into consideration before buying parts.**
 - **Engine temperature is not supported on all games or all cars (AC/ACC does not supports it for instance, and some mods from RF2 neither). In this case, the gauge will default to the middle position.**
-
 
 
 # Principles 
