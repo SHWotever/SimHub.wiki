@@ -19,3 +19,6 @@ If your encoder does not have resistors you can use the "Enable pullup resistor"
 # Configuration
 ![](https://i.imgur.com/fGdgS0p.png)
 
+# Gamepad/Controller mode (Arduino pro micro or ATMega32U based boards)
+![](https://i.imgur.com/I9DkW3z.png)
+
