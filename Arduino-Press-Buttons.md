@@ -8,8 +8,8 @@ Any momentary switch will do the trick.
 
 # Wiring 
 
+**On nano avoid A6, A7 as they don't have digital capability. And D13 due to arduino on board led**
 ![](https://i.imgur.com/p0PKo0l.png)
-Avoid A6, A7 as they don't have digital capability. And D13 due to arduino on board led
 ## Configuration
 
 Set how many buttons are wired and pins used then upload the sketch
