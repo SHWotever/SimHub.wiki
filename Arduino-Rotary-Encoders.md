@@ -1,6 +1,10 @@
+![](https://i.imgur.com/V5yFoqD.png)
+
 # Read before 
 
 **Only arduino pro micro have Gamepad native support, if you want to get it recognized as a controller within the game, make sure to use arduino pro micro. Otherwise only SimHub will see inputs**
+
+
 
 # Wiring
 
@@ -8,20 +12,10 @@
 
 **Other boards pin support may vary.**
 
-![](https://i.imgur.com/wi2zWI8.png)
-
-**Matrix wiring is intended for momentary switches, you cant use toggle switches (non momentary)**
-Take care some cheap buttons easily burns do not heat them too much when soldering.
+If your encoder does not have resistors you can use the "Enable pullup resistor" option, this will enable the internal arduino resistors
 
 
 
 # Configuration
-![](https://i.imgur.com/2RIcYFx.png)
+![](https://i.imgur.com/fGdgS0p.png)
 
-
-
-
-
-# Usage
-
-Buttons can be used in simhub for any arduino board, or be seen as Gamepad for arduino micro (when enabling the option)
