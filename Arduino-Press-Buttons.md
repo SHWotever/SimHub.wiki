@@ -1,3 +1,7 @@
+# Read before 
+
+**Only arduino pro micro have Gamepad native support, if you want to get it recognized as a controller within the game, make sure to use arduino pro micro. Otherwise only SimHub will see inputs**
+
 # Supported buttons
 
 Any momentary switch will do the trick.
