@@ -15,6 +15,8 @@ Any momentary switch will do the trick.
 Set how many buttons are wired and pins used then upload the sketch
 
 ![](https://i.imgur.com/DmUlqRY.png)
+# Gamepad/Controller mode (Arduino pro micro or ATMega32U based boards)
+![](https://i.imgur.com/I9DkW3z.png)
 
 ## Usage 
 
