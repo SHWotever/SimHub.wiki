@@ -4,7 +4,7 @@
 
 **Only arduino pro micro have Gamepad native support, if you want to get it recognized as a controller within the game, make sure to use arduino pro micro. Otherwise only SimHub will see inputs**
 
-
+Only encoders with Half steps and Full steps timing are supported, make sure to read the datasheet before buying. For instance Leo bobdnard encoders are not supported.
 
 # Wiring
 
