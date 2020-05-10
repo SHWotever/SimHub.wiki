@@ -19,6 +19,8 @@ Take care some cheap buttons easily burns do not heat them too much when solderi
 ![](https://i.imgur.com/2RIcYFx.png)
 
 
+# Gamepad/Controller mode (Arduino pro micro or ATMega32U based boards)
+![](https://i.imgur.com/I9DkW3z.png)
 
 
 
