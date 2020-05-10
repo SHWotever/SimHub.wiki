@@ -43,6 +43,7 @@
 - Inputs
     - [Press buttons](https://github.com/zegreatclan/SimHub/wiki/Arduino-Press-Buttons)
     - [Button matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino---Button-matrix)
+    - [Rotary encoders](https://github.com/SHWotever/SimHub/wiki/Arduino-Rotary-Encoders)
 - Tactile Feedback and Wind Simulation 
     - [ShakeIt for vibration motors](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It)
     - [ShakeIt for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
