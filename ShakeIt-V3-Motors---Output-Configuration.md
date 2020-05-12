@@ -5,6 +5,27 @@ ShakeIt allows you to use many hardware
 - Forcefeel pad
 - Fanatec pedals motors (usb only)
 
+# Add and enable wanted effects 
+
+- Add effects using "add effect" 
+
+    ![](https://i.imgur.com/2jH1Duz.png)
+
+- Enable wanted effects 
+
+    ![](https://i.imgur.com/epa4uPo.png)
+# Configure volume
+
+Default gain settings are made to start with any hardware at a safe speed/power.But when using fans you will probably want to make them run at their maximum speed :
+- Set the global volume to 100%
+
+    ![](https://i.imgur.com/pPQYhH7.png)
+- Set the effect volume to 100%
+
+    ![](https://i.imgur.com/bPDWo70.png)
+
+You can read more about gain control here : https://github.com/SHWotever/SimHub/wiki/ShakeIt-V3-Effects-configuration#gain-control
+
 # Enabling outputs and configuring them
 
 In the Shake It plugin go on "Motors output" and enable the output used  :
