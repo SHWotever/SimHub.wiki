@@ -10,7 +10,7 @@
 
 ![](https://i.imgur.com/wi2zWI8.png)
 
-**Matrix wiring is intended for momentary switches, you cant use toggle switches (non momentary)**
+**Matrix wiring is intended for momentary switches, you cant use toggle switches (non momentary) and won't support multiple buttons pressed at a time**
 Take care some cheap buttons easily burns do not heat them too much when soldering.
 
 
