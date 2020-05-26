@@ -70,6 +70,19 @@
 
 - [DC Fan wiring example for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
 
+# Custom serial devices support
+Allows you to communicate with unsupported serial devices or build your own simple text-based protocol serial device.
+- [Enabling the plugin](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#enabling-the-plugin)
+- [Configuration](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#configuration)
+    - [Serial port settings](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#serial-port-settings)
+    - [Protocol definition](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#protocol-definition)
+    - [Import/export freeze settings](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#importexport-freeze-settings)
+    - [Setting panel](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#setting-panel)
+
+
+
+
+
 # Nextion support
 
 ![](https://i.snag.gy/cTomif.jpg)
