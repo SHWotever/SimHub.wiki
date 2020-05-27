@@ -7,7 +7,7 @@ Follow the instructions available in dash studio :
 # Warning 
 
 ## IOS
-- Iphone 4/4S or similar generation ipods are not fast enough to work properly
+- Iphone 4/4S or similar generation ipods are not fast enough to work properly, **IOS 10 or more is highly recommended**
 - IOS devices does not offer landscape orientation lock from the browser, it's possible to do it using jailbreak mods, at your responsability.
 
 ## ANDROID
