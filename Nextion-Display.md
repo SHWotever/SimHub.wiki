@@ -24,6 +24,8 @@ Nextion can be connected using two methods at choice :
 - USB TTL : The screen will work standalone
 - Arduino Pro Micro : The arduino will emulate a TTL and allow RGB LEDs or buttons to be added
 
+NB : Why exclusively arduino pro micro ? Because it has the only arduino chip (ATMEGA32U4) capable of detecting dynamic baudrate changes making it fully compatible with TTL emulation.
+
 ## Wiring nextion display using an usb TTL
 
 
