@@ -6,6 +6,7 @@
 - [Command line interface](https://github.com/SHWotever/SimHub/wiki/Command-line-interface)
 - [System Informations](https://github.com/SHWotever/SimHub/wiki/System-informations)
 - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
+- [How to copy all your SimHub settings to another computer.](https://github.com/SHWotever/SimHub/wiki/Copy-SimHub-configuration-to-another-computer)
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
