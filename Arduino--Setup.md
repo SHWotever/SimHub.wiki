@@ -17,11 +17,10 @@ Lots of setups should work stock with the arduino usb powering, but you may need
 
 # Soldering 
 
-Most issues (arduino disconnects, display errors ...) are caused by bad quality solders. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
+Most issues (arduino disconnects, display errors ...) are caused by bad quality solders or weak connections. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
 
 https://learn.adafruit.com/adafruit-guide-excellent-soldering/making-a-good-solder-joint
 ![](https://i.imgur.com/vR3jq7J.png)
-
 
 # Sketch configuration
 Open arduino setup tool, when it asks for Arduino IDE download, Press OK. A window will open to download the required arduino componenents
