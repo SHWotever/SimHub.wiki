@@ -96,9 +96,12 @@ Calibration : Some fans will reach their maximum speed fastly, or not start at l
 
 **This board support is deprecated** : the DK Motor shield has limited power, if you can you should take the Adafruit Motor Shield V2
 
+This board is only compatible with Arduino UNO and mega (Leonardo, micro or pro micro won't work)
 
 Using the shield stacked on arduino UNO 
-![](https://i.imgur.com/mI3nq6n.png)
+![](https://i.imgur.com/mI3nq6n.png).
+
+
 
 > You can eventually push the power source up to 12v for more power, at your own responsibility
 
