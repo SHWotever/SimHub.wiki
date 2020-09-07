@@ -147,8 +147,10 @@ In addition Windows store games like Forza requires to have local network commun
 
 ### RFactor 2
 
-- If you have some problems with opponents data displaying instead of your own data (Dash displaying speed from opponent for instance), make sure that you are running the latest plugin version coming from SimHub.
-- Make sure you have removed old telemetry plugin (in doubt remove all and reinstall the latest plugin from simhub)
+- If the automatic setup can't enable the plugin : 
+     - When this occurs it often means that the game configuration file is corrupted, can you try to delete it (make a copy first just in case) : xxx\steamapps\common\rFactor 2\UserData\player\CustomPluginVariables.JSON 
+     - Restart the game so it generates a proper fresh one.
+     - Enable the plugin (in game or using simhub automatic setup, it's the same).
 
 ### DiRT 3 
 
