@@ -148,9 +148,9 @@ In addition Windows store games like Forza requires to have local network commun
 ### RFactor 2
 
 - If the automatic setup can't enable the plugin : 
-     - When this occurs it often means that the game configuration file is corrupted, can you try to delete it (make a copy first just in case) : xxx\steamapps\common\rFactor 2\UserData\player\CustomPluginVariables.JSON 
+     - When this occurs it often means that the game configuration file is corrupted or missing, can you try to delete it (make a copy first just in case) : xxx\steamapps\common\rFactor 2\UserData\player\CustomPluginVariables.JSON 
      - Restart the game so it generates a proper fresh one.
-     - Enable the plugin (in game or using simhub automatic setup, it's the same).
+     - if the file is not regenerated or missing you can use this default file and copy it in the  xxx\steamapps\common\rFactor 2\UserData\player\ folder: https://simhubdash.com/wiki/CustomPluginVariables.zip
 
 ### DiRT 3 
 
