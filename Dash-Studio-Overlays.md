@@ -24,7 +24,7 @@ For instance :
 - 800 * 800 overlay will be blocked
 - 300 * 1200 overlay will be allowed (400 * 1200 is below 800 * 600)
 
-When going over the limit a warning will be displayed and  it will be only possible to create an new layout from the overlay, adding from an existing overlay layout will be disabled :
+When going over the limit a warning will be displayed and  it will be only possible to create an new layout from the overlay, adding to an existing overlay layout will be disabled :
 
 ![](https://i.imgur.com/x3DQKRX.png)
 
