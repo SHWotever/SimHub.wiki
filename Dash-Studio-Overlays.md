@@ -24,6 +24,10 @@ For instance :
 - 800 * 800 overlay will be blocked
 - 300 * 1200 overlay will be allowed (400 * 1200 is below 800 * 600)
 
+When going over the limit a warning will be displayed and  it will be only possible to create an new layout from the overlay, adding from an existing overlay layout will be disabled :
+
+![](https://i.imgur.com/x3DQKRX.png)
+
 # PCARS 2 / AMS 2
 
 Project cars 2 / AMS 2 does not offer borderless option in the menu, you can enable it using startup options inside steam :
