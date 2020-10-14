@@ -64,6 +64,8 @@ When using multiple times the same effect you may want to redirect some of them 
 
 A new configuration line will then appear in the mappings:![](https://i.imgur.com/EP5fBGO.png)
 
+NB : Effects having a specific output name defined won't output to sound card using channels mode presets (mono, corners ...) they can only be enabled on custom channel map mode
+
 ## Basshakers output specific: effects frequency configuration 
 
 ShakeIt converts effect output (level) to frequencies (sound), the optimal frequencies **must be determined** based on your hardware (bass shakers), do not hesitate to read the specifications to get the first idea of optimal frequencies for your shakers.
