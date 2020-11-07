@@ -36,8 +36,11 @@
     - [WS2812B RGB Leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-WS2812b-RGBLEDS--Wiring-Setup)
         - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
    - [PL9823 smart leds](https://github.com/zegreatclan/SimHub/wiki/Arduino-PL9823-RGBLEDS--Wiring-Setup)
-- LED Matrix
+- 8x8 Single color LED Matrix
     - [MAX7219/MAX7221 7 segment matrix](https://github.com/zegreatclan/SimHub/wiki/Arduino-MAX7219-Matrix-Wiring)
+- RGB 8x8 Matrix :
+    - [DM163/Iflag/sunfounder 8x8 RGB matrix shield](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#sunfounder-dm163-shield-wiring-aka-iflag)
+    - [WS2812B 8x8 RGB Matrix](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#ws2812b-matrix)
 - Text LCD or graphic LCD
     - [20x4 or 16x2 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-or-16x2-I2C-LCD)
     - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
