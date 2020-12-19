@@ -1,0 +1,38 @@
+# Introduction
+
+SimHub supports two kind of USB only displays, VOCORE and USBD480-WQ40 (and most variations available on the market, except the outdated Z1 sim wheel display)
+
+Where to buy ? 
+- Vocore Screen : https://vocore.io/ (You only need the "Vocore Screen" as shown on the listing)
+- USBD480 : http://www.lcdinfo.com/products/usbd480-wq43.html
+
+
+# Configuration
+- Download and install the appropriate driver from this page : https://www.simhubdash.com/devices-driver-installation/
+
+- Restart simhub
+
+- Enable the appropriate kind of display in dashstudio : 
+
+![](https://i.imgur.com/WPrcBac.png)
+
+- Select a dashboard to be displayed
+
+![](https://i.imgur.com/M29tQEU.png)
+
+Tip : you can also choose the dashboard from the dashboard list run menu : 
+
+![](https://i.imgur.com/c1hJj84.png)
+
+# Advanced options
+
+![](https://i.imgur.com/v7FOqQ1.png)
+
+1. USBD480 only : Allows to specify a specific screen to be connected based on it's serial number
+2. USBD480 only : Allows to reduce refresh rate in case of USB bandwidth issues.
+3. Allows to put the display upside down
+4. Allows to enable or disable the touchscreen behaviors (warning some USBD480 are not touch)
+    - Warning USBD480 is a resistive touch, which makes it less sensible and the advanced touch mode may not be concincing on this model.
+5. Allows to specify a behaviour when the game is not running
+    - Power off : the screen will be cleared and put at the minimum brightness
+    - Idle dashboard : the screen will automatically switch to a specific dashboard when the game is not running.
