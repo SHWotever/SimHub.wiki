@@ -107,7 +107,10 @@ Allows you to communicate with unsupported serial devices or build your own simp
 - [DashStudio Bindings](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Bindings)
 - [Keyboard Shortcuts](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio-Designer-Shortcuts)
 - [Dash Studio Overlays](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio-Overlays)
-
+- [Dashstudio USB Displays](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
+    - [Vocore Screen](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
+    - [USBD480](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
+ 
 # Additional plugins
 
 - [Joystick Plugin : read wheel,gamepads,wheels inputs](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Joystick-plugin)
