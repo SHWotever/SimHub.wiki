@@ -122,6 +122,8 @@ Allows you to communicate with unsupported serial devices or build your own simp
 
 # Special thanks !
 
+Thanks to BuToNz for the huge quantity of improvement ideas and supporting me for so many years !
+
 Thanks to @The Iron Wolf for it's amazing job on RF2 plugin : https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin
 
 Thanks to nlhans and funbit for ETS2/ATS plugin : https://github.com/Funbit/ets2-telemetry-server / https://github.com/nlhans/ets2-sdk-plugin
