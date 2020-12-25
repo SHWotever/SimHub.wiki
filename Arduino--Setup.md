@@ -7,7 +7,7 @@
 
 Keep away from WAVGAT brand. The boards coming from WAVGAT are fake arduinos (fake/wrong chips) and is not supported.
 
-**Gamepad features (buttons, encoders, buttons matrix will only work with arduino pro micro. When using other boards, only SimHub will see the inputs.**
+**Gamepad features (buttons, encoders, buttons matrix will only work with arduino pro micro or leonardo. When using other boards, only SimHub will see the inputs.**
 
 # Powering considerations
 
