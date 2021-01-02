@@ -29,8 +29,14 @@ For this wiring, you need to identify the GND and 12v pins of the fan, don't tru
 ![](https://i.imgur.com/tcoXVPm.png)
 
 ## Plugging to the Shield  
+
+- You can plug more fans by using the other outputs (M2/M3/M4).
+- **Always check board outputs polarity with a voltmeter, these shields are not +/- labelled, so you may need to swap +12v and gnd based on the measurement.**
+
 ![](https://i.imgur.com/cHlobAl.png)
-You can plug more fans by using the other outputs (M2/M3/M4).
+
+
+
 ## Arduino
 
 Stack the shield to the arduino, and plug the 12v power source to the DC barrel jack of the arduino 
