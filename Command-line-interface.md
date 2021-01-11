@@ -16,7 +16,7 @@ When SimHub **is already running** it's possible to control Simhub from command 
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -exit
 ```
-## Swith current game
+## Switch current game
 Changes the active game :
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -switchgame GameCode
