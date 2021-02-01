@@ -1,3 +1,5 @@
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 # Introduction
 
 Since 6.5.0 Simhub offers an editor to edit nextion mappings.
