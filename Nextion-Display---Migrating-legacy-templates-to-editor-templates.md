@@ -1,3 +1,5 @@
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 # Introduction
 
 Legacy mappings can be migrated in a few steps to the new mapping editor 
