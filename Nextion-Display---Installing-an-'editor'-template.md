@@ -1,3 +1,5 @@
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 # Upload the design
 
 **Before uploading make sure SimHub is closed !**
