@@ -1,3 +1,5 @@
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 # How to solve Nextion Missing mapping file error
 
 ![](https://i.imgur.com/If34lBm.png)
