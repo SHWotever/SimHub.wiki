@@ -1,3 +1,5 @@
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 # Intruction
 
 Simhub allows to use nextion screens are simple graphics dash, they have a light system footprint, and can be integrated easily as it uses only a single USB connection (see wiring possibilities below).
