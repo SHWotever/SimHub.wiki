@@ -91,6 +91,8 @@ Allows you to communicate with unsupported serial devices or build your own simp
 
 ![](https://i.snag.gy/cTomif.jpg)
 
+ **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 - [Introduction and warnings](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#intruction)
 - [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#nextion-wiring)
     - [Nextion wiring using USB TTL](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-display-using-an-usb-ttl)
