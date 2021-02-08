@@ -11,6 +11,7 @@ Where to buy ?
 - Make sure to use a data compatible cable, lot of them, usually randomly taken from the "scrap drawer", lacks of data line and won't work ;)
 - Vocore may not work with some 3.1 usb ports, try to switch to an usb2.0/3.0 port.
 - If you have display issues, check the cable quality, and make sure to route the cable away from EMI sources (motion, DD ...), A ferrite core can help in case of parasites "unfriendly" environment.
+- Restart Simhub after fist display plug or after changing the usb port being used.
 
 # Configuration
 - Download and install the appropriate driver from this page : https://www.simhubdash.com/devices-driver-installation/
