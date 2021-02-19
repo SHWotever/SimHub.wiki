@@ -38,7 +38,7 @@ For this wiring, you need to identify the GND and 12v pins of the fan, don't tru
 - You can plug more fans by using the other outputs (M2/M3/M4).
 - **Always check board outputs polarity with a voltmeter, these shields are not +/- labelled, so you may need to swap +12v and gnd based on the measurement.**
 
-![](https://i.imgur.com/cHlobAl.png)
+![](https://i.imgur.com/JAtEsec.png)
 
 
 
