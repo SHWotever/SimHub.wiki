@@ -11,7 +11,7 @@ Follow the instructions available in dash studio :
 - IOS devices does not offer landscape orientation lock from the browser, it's possible to do it using jailbreak mods, at your responsability.
 
 ## ANDROID
-- Android devices will vary a lot depending how well they are optimized, but due to the huge variety of available devices it's not possible to give a list.
+- Android devices will vary a lot depending how well they are optimized, but due to the huge variety of available devices it's not possible to give a list. **Android 6 or more recommended.**
 
 
 # I can't access the dash
