@@ -28,7 +28,7 @@ Wire the matrix to your arduino :
 
 ### About serpentine layout :
 
-Some matrix may use a serpentine led pattern whiwhi leads to messed up display, in this case simply enable the related option, suring sketch setup
+Some matrix may use a serpentine led pattern which leads to messed up display, in this case simply enable the related option, during sketch setup
 
 ![](https://i.imgur.com/ixnW7bh.png)
 
