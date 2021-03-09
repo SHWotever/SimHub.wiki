@@ -32,6 +32,20 @@ https://www.aida64.com/downloads
 
 ![](https://i.imgur.com/O8c3Gur.png)
 
+
+## HWINFO
+
+**Starting from HWINFO 7.0 Shared memory is only available in the paid "pro version" (Free will be disabled after 12hours : https://www.hwinfo.com/forum/threads/important-changes-to-hwinfo64-coming-soon.7092/)**
+
+### Configuration
+- Go in settings
+
+![](https://i.imgur.com/EkgYdfZ.png)
+
+. Go in General and enable Shared memory support : 
+
+![](https://i.imgur.com/bBgZsyD.png)
+
 ## Afterburner
 
 The `Afterburner provider` allows you to read various system data from afterburner, including GPU infos (temperatures) or framerate.
