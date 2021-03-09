@@ -48,7 +48,7 @@ Tip : you can also choose the dashboard from the dashboard list run menu :
 In order to test the screen outside of simhub you can download this archive : https://www.simhubdash.com/Drivers/v2touch-win64-simhub.zip ,it's the same as the manufacturer demo package, but it contains the required dependencies to make it work out of box.
 
 - Uncompress the file
-- Go inside the examples folder and start `testscreen.bat`
+- Go inside the `examples` folder and start `testscreen.bat`
 - The screen should light up and display a basic bitmap.
 
 If the screen does not work with the manufacturer example, try to change the usb port, the usb cable, check that there is no parasites around (DD...).
