@@ -51,7 +51,13 @@ In order to test the screen outside of simhub you can download this archive : ht
 - Go inside the `examples` folder and start `testscreen.bat`
 - The screen should light up and display a basic bitmap.
 
-If the screen does not work with the manufacturer example, try to change the usb port, the usb cable, check that there is no parasites around (DD...).
+If the screen does not work with the manufacturer example
+- Make sure drivers are installed (see configuration above)
+- Try to change the usb port
+- Try to change the usb cable
+- Check that there is no parasites around (DD...).
+- Avoid USB hubs if any are used to plug the screen
+
 If it still does not work you can contact Vocore support at support@vocore.io
 
 (Alternatively you can use the official manufacturer driver package including the same testing examples.)
