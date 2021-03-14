@@ -43,7 +43,11 @@ Tip : you can also choose the dashboard from the dashboard list run menu :
     - Power off : the screen will be cleared and put at the minimum brightness
     - Idle dashboard : the screen will automatically switch to a specific dashboard when the game is not running.
 
-# Vocore testing
+## Vocore Specific
+
+Sometimes the screen display can get misaligned, this can be due to emi,or voltage drop or anything causing parasites between the main vocore-board and the screen. When this happens simply unplug and plug back the screen. Unfortunately the manufacturer does not offer a software reset to workaround this situation.
+
+### Vocore testing
 
 In order to test the screen outside of simhub you can download this archive : https://www.simhubdash.com/Drivers/v2touch-win64-simhub.zip ,it's the same as the manufacturer demo package, but it contains the required dependencies to make it work out of box.
 
