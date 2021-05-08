@@ -71,7 +71,7 @@
     - [Fanatec pedals support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#fanatec-pedals-vibration-motor-support)
     - [Forcefeel support](https://github.com/zegreatclan/SimHub/wiki/Arduino-Shake-It#forcefeel-pad-support)
 - [ShakeIt for bass shakers](https://github.com/zegreatclan/SimHub/wiki/ShakeIt-V3-Bass-Shakers---Audio-Output-Configuration)
-
+- [ShakeIt V3 Effects configuration (Motors and bass shakers)](https://github.com/SHWotever/SimHub/wiki/ShakeIt-V3-Effects-configuration)
 - [DC Fan wiring example for wind simulation](https://github.com/zegreatclan/SimHub/wiki/Arduino-ShakeIt-Wind-simulation)
 
 # Custom serial devices support
