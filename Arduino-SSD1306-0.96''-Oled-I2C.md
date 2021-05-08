@@ -10,8 +10,8 @@ Only one OLED display is supported. On multiple usb mode, they will be replicate
 
 Oled frame buffer uses lot of arduino memory, it may not be possible to enable it on the smallest arduinos alongside any other features :
 
-- Nano/Micro : OK as only feature enabled on the arduino
-- Micro : Not enough memory
+- Nano/UNO: **not recommended**, it's OK as the only feature enabled on the arduino
+- Micro : **Not enough memory**
 - Mega : OK
 
 # Wiring
