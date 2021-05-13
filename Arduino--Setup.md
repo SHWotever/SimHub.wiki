@@ -17,7 +17,7 @@ Lots of setups should work stock with the arduino usb powering, but you may need
 
 # Board drivers
 
-Arduino comes with various serial chips and may not be recognised out of box by your windows installation. Make sure to refer to the product page where you bought your arduino to know what chip your arduino is using and so what drivers are to used.
+Arduino comes with various serial chips and may not be recognised out of box by your windows installation. Make sure to refer to the product page where you bought your arduino to know what chip comes with your board and what drivers must be installed.
 Here is a direct link of the most common drivers :
 - CH340G : http://www.wch.cn/downloads/CH341SER_EXE.html
 - FTDI : https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip
