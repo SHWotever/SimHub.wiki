@@ -15,6 +15,14 @@ Lots of setups should work stock with the arduino usb powering, but you may need
 - Connect the ground to the arduino ground and components
 - Connect the 5V of your power supply to all the components. **Don't connect the 5v to the arduino 5V.**
 
+# Board drivers
+
+Arduino comes with various serial chips and may not be recognised out of box by your windows installation. Make sure to refer to the product page where you bought your arduino to know what chip your arduino is using and so what drivers are to used.
+Here is a direct link of the most common drivers :
+- CH340G : http://www.wch.cn/downloads/CH341SER_EXE.html
+- FTDI : https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip
+
+
 # Soldering 
 
 Most issues (arduino disconnects, display errors ...) are caused by bad quality solders or weak connections. Adafruit has made an excellent guide to "perfect soldering", showing the most common soldering errors 
