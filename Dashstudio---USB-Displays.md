@@ -64,6 +64,8 @@ Tip : you can also choose the dashboard from the dashboard list run menu :
 
 Sometimes the screen display can get misaligned, this can be due to emi,or voltage drop or anything causing parasites between the main vocore-board and the screen. When this happens simply unplug and plug back the screen. Unfortunately the manufacturer does not offer a software reset to workaround this situation.
 
+Despite being the best bang for the bucks, the overall vocore screen reliability in intensive PC usage still has to be improved by the manufacturer.
+
 ### Vocore testing
 
 In order to test the screen outside of simhub you can download this archive : https://www.simhubdash.com/Drivers/v2touch-win64-simhub.zip ,it's the same as the manufacturer demo package, but it contains the required dependencies to make it work out of box.
