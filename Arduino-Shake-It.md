@@ -76,7 +76,7 @@ For fans specifically, you can choose PWM fans which will be perfectly quiet usi
 
 ## PWM Fans
 
-SimHub supports up to two PWM fans (4 pins connector)
+SimHub supports up to 3 PWM fans (4 pins connector)
 **Make sure to pick a fan capable of totally stopping** 
 Lot of PWM fans will have a minimum speed but won't totally stop, alternatively you can add a simple switch on the power line.
 
