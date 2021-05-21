@@ -31,8 +31,9 @@ Where to buy ?
 - Restart Simhub after first display plug or after changing the usb port being used.
 
 # Configuration
-- Download and install the appropriate driver from this page : https://www.simhubdash.com/devices-driver-installation/
 
+- Plug the screen with a good quality USB cable (make sure it has data lines)
+- Download and install the appropriate driver from this page (Corsair nexus does not require driver) : https://www.simhubdash.com/devices-driver-installation/
 - Restart simhub
 
 - Enable the appropriate kind of display in dashstudio : 
