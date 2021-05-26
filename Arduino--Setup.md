@@ -22,6 +22,7 @@ Here is a direct link of the most common drivers :
 - CH340G : http://www.wch.cn/downloads/CH341SER_EXE.html
 - FTDI : https://www.ftdichip.com/Drivers/CDM/CDM21236_Setup.zip
 
+NB : There is often a COM1 already available, COM1 is often the motherboard serial port even if you don't have any physical port, if you can't see it disapearing when unplugging the board it will confirm it's not the arduino port.
 
 # Soldering 
 
