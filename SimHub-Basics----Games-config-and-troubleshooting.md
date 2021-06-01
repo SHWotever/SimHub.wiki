@@ -18,6 +18,8 @@ If the game has been detected as installed and SimHub has the ability to configu
 
 **Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee.**
 
+**Those instructions are describing how to connect consoles games to the Simhub PC software, You can't use any of the Simhub features without a computer running it.**
+
 To enable telemetry on consoles : 
 - Follow manual instructions (see [Configure games](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting/_edit#configure-games)), and **replace 127.0.0.1 in instructions with your computer local IP** ([How to find your computer local IP](https://m.wikihow.com/Find-the-IP-Address-of-Your-PC#Finding-Your-Local-IP-Address-in-the-Control-Panel))
 - Make sure to open your firewall.
