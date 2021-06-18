@@ -4,6 +4,17 @@ https://www.youtube.com/watch?v=0UWmvRivmQg
 
 **For legacy ShakeIt users  (standalone version) you have to upload the simhub sketch (see [Arduino Setup](#arduino-setup))**
 
+# TIPS for any kind of boards.
+
+- Always make sure to configure the exact board model.
+- Don't try to use unsupported boards variants, each board is specific, if it's not listed in the setup tool it won't work.
+- **Always use a voltmeter to check output polarity voltage**, none of those boards are labelled "+/-" as they can all go in reverse direction. 
+     - If you use fans : polarity is often critical, make sure that + is connected to the correct output using a voltmeter
+     - If you have issues with the board like overheating unplug the motor/fan, and check that you the board works by measuring output voltage.
+- When using fans with DC shields, make sure they are 2/3 pins fans, most of the 4 pins fans won't support DC control (in this case use PWM fan control without shield)
+- Make sure that the motor/fan you are trying to use matches the board power specifications, if you use a too strong motor/fan most of the boards will simply do a thermal shutdown and it won't work.
+- Fans inertia when accelerating or slowing down is a fan characteristic, it's not related to the board or software.
+
 # Wiring 
 
 ##  Adafruit Motor Shield V2 (Or clone)
@@ -28,10 +39,14 @@ SimHub is using the following addresses :
 - Shield 2 : 0x61, Rightmost jumper closed
 - Shield 3 : 0x62
 
+### Power limit
+If you are close to the power limit, and only use two outputs you can spread the two motors/fans on M1 and M3 instead of M1 and M2, this allows the spread the load on both board chips.
+
 ### About Motor Shield V2 humming noise
 
 This boards controls the output voltage using an on board PWM generator, it will generate a small high pitched noise. You can reduce this noise by changing at your responsibility the board default PWM frequency at upload. A value of 200-300hz can fit most fans.
 **When changing this value no matter if you are using fans or motors, always check that the board is not overheating.**
+
 ![](https://i.imgur.com/Jh3cS3l.png)
 
 For fans specifically, you can choose PWM fans which will be perfectly quiet using this method: https://github.com/SHWotever/SimHub/wiki/Arduino-Shake-It#pwm-fans
