@@ -40,6 +40,14 @@ Available settings may vary but you need to choose according to the number of ch
 - 5.1: 6 channels
 - 7.1: 8 channels
 
+# Automatic sound interface reset
+
+A short time after the game is connected or disconnected SimHub will reset all the connected audio interface, this is intended to workardound VR headsets changing audio settings on the fly and breaking secondary audio outputs. You can change these settings (delay and behaviour) from the advanced output options dialog (Starting from Simhub 7.4.3) :  
+
+![](https://i.imgur.com/GOFBSXK.png)
+
+![](https://i.imgur.com/NYD8n3y.png)
+
 # Selecting the "channel mode"
 
 For each sound card you must choose which audio mode you will use:
