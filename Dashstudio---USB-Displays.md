@@ -69,7 +69,7 @@ Sometimes the screen display can get misaligned, this can be due to emi,or volta
 
 Despite being the best bang for the bucks, the overall vocore screen reliability in intensive PC usage still has to be improved by the manufacturer.
 
-If screen gets misaligned straight after plugging it a firmware update has been released by vocore : http://vonger.cn/misc/screen/v2touch-win64.zip (see readme available in firmware folder). NB : if you can't download the file cpy and past the url in a new browser tab, chrome and some other browsers now block http downloads in most conditions)
+If screen gets misaligned straight after plugging it a firmware update has been released by vocore : http://vonger.cn/misc/screen/v2touch-win64.zip (see readme available in firmware folder). NB : if you can't download the file copy and paste the url in a new browser tab, chrome and some other browsers now block http downloads in most conditions)
 
 ### Vocore testing
 
