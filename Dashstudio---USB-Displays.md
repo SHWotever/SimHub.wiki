@@ -15,6 +15,7 @@ Where to buy ?
 ![](https://i.imgur.com/gGQQyJr.png)
 
 **WARNING : The following link has been tested successfully, AX206 is a hacked photoframe, meaning the firmware could vary and not work properly**
+**There have been a couple of reports of non working screens, I dod not recommand buying it until potential firmware variations has been been clarified.**
 - AX206 : https://aliexpress.com/item/1005002358370951.html?spm=a2g0s.9042311.0.0.51586c37osr4ZA
 
 ![](https://i.imgur.com/JHIGwFQ.jpg)
@@ -67,6 +68,8 @@ Tip : you can also choose the dashboard from the dashboard list run menu :
 Sometimes the screen display can get misaligned, this can be due to emi,or voltage drop or anything causing parasites between the main vocore-board and the screen. When this happens simply unplug and plug back the screen. Unfortunately the manufacturer does not offer a software reset to workaround this situation.
 
 Despite being the best bang for the bucks, the overall vocore screen reliability in intensive PC usage still has to be improved by the manufacturer.
+
+If screen gets misaligned straight after plugging it a firmware update has been released by vocore : http://vonger.cn/misc/screen/v2touch-win64.zip (see readme available in firmware folder). NB : if you can't download the file cpy and past the url in a new browser tab, chrome and some other browsers now block http downloads in most conditions)
 
 ### Vocore testing
 
