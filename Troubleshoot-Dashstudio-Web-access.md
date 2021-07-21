@@ -65,11 +65,12 @@ Take care of stock browsers coming on some android devices, they are most of the
 
 ### Check your network configuration
 
-Make sure to be on the same LAL network than your computer : 
+Make sure to be on the same LAN network than your computer : 
 * Avoid any guest WiFi. 
 * Also avoid WiFi repeaters which could prevent you to reach your computer.
 * Avoid different subnetworks between wifi and wired network. 
 Make sure your network connexion is marked as private in windows (not public)
+* Most public network (school network, public WiFi access. ..) won't work as they isolate each device for your own security.
 
 ### Make sure your IP conforms to public/private range rules
 
