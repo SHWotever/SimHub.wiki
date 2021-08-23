@@ -163,6 +163,8 @@ Thanks to RoccoC a fix is available here :
 Fix page : https://github.com/RoccoC/DiRTTelemetryErrorFix
 download link : https://github.com/RoccoC/DiRTTelemetryErrorFix/raw/master/bin/DiRTTelemetryErrorFix_Release.zip
 
+Alternatively you can use this permanent fix : https://www.simhubdash.com/downloads/Dirt3TelemetryFixPatcher.zip, this will patch the game and avoid running any additionnal exe along the game.
+
 ### ETS2 / ATS
 
 - Make sure you have a SDK warning at ATS/ETS2 startup, **DON'T DISMISS IT, press ok, otherwise the plugin won't work**
