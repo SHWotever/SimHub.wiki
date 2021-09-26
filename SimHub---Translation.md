@@ -40,6 +40,7 @@ It's now possible to create custom translations for a vast majority of the Simhu
 
 # Some translation advises
 
+- The language author information can be defined using the `SettingsLangageAuthor` text in the translation
 - Do not use google translate blindly, the result would be really average
 - Respect punctuation of the original text (do not omit ending ":", "," etc ....)
 - Respect Case of the original text, if the text was in upper case, keep it in upper case.
