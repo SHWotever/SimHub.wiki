@@ -1,6 +1,13 @@
 # Translation introduction
 
-While it's not possible for a single developper to create and maintain many translations for simhub, it's now possible to translation a vast majority of the Simhub interface. 
+Because it's not possible for a single developper to create and maintain many translations for simhub (Currently only English and French are maintained), 
+It's now possible to create custom translations for a vast majority of the Simhub interface. 
+
+# How to install a translation file
+
+- Download a resx translation file and copy it into  **C:\Program Files (x86)\SimHub\languages**
+- Restart simhub
+- Go in settings and choose your language
 
 # How to create a translation
 - Close SimHub
@@ -31,5 +38,13 @@ While it's not possible for a single developper to create and maintain many tran
 
 - Restart Simhub to see your changes.
 
-- Sharing a translation
+# Some translation advises
+
+- Do not use google translate blindly, the result would be really average
+- Respect punctuation of the original text (do not omit ending ":", "," etc ....)
+- Respect Case of the original text, if the text was in upper case, keep it in upper case.
+
+# Sharing a translation
+
+You can share your translation file on the forum so anyone can access it : https://www.simhubdash.com/community-2/translations/
 
