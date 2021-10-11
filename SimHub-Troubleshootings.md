@@ -15,7 +15,8 @@ It comes in many audio software suites :
 
 - Sonic app (ASUS)
 - Asus Rog Phoebus Sonic studio v1.1.14
-....
+- ....
+
 There might be other softwares using the same technology and breaking wpf, the hardest part is to locate it and uninstall it
 
 # Simhub.exe disappears or antivirus detects SimHub
