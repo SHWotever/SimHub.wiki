@@ -5,6 +5,19 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 * Make sure to have the .net Framework 4.6.2 installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
 * Make sure the your system is up to date (Windows 7 must have at least the SP1 update installed)
 
+# Random rendering issues in SimHub
+
+![](https://user-images.githubusercontent.com/1828532/136813349-d881fb87-f070-4926-a135-84002135e36f.png)
+
+This is a known issue caused to any wpf apps created by mahimicosd.dll (a third party overlay component): dotnet/wpf#707
+
+It comes in many audio software suites :
+
+Sonic app (ASUS)
+Asus Rog Phoebus Sonic studio v1.1.14
+....
+There might be other softwares using the same technology and breaking wpf, the hardest part is to locate it and uninstall it
+
 # Simhub.exe disappears or antivirus detects SimHub
 
 Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory), some antiviruses can detect simhub as a virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
