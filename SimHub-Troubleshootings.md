@@ -9,7 +9,7 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 
 ![](https://user-images.githubusercontent.com/1828532/136813349-d881fb87-f070-4926-a135-84002135e36f.png)
 
-This is a known issue caused to any wpf apps created by mahimicosd.dll (a third party overlay component): dotnet/wpf#707
+This is a known wpf issue caused by apps using mahimicosd.dll (a third party overlay component): https://github.com/dotnet/wpf/issues/707
 
 It comes in many audio software suites :
 
