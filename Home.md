@@ -7,6 +7,7 @@
 - [System Informations](https://github.com/SHWotever/SimHub/wiki/System-informations)
 - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 - [How to copy all your SimHub settings to another computer.](https://github.com/SHWotever/SimHub/wiki/Copy-SimHub-configuration-to-another-computer)
+- [SimHub Translation](https://github.com/SHWotever/SimHub/wiki/SimHub---Translation)
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
