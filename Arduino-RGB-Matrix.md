@@ -1,6 +1,8 @@
 # Introduction
 
-Simhub allows you to use 8x8 RGB Matrix to show gears, flags, spotter or create your own custom animations :
+Simhub allows you to use 8x8 RGB Matrix to show gears, flags, spotter or create your own custom animations.
+
+NB : Currently Simhub supports one RGB matrix per arduino for performance and power reasons. For the previous reasons, it's not planned to support many matrixes from a single arduino.
 
 ## Sunfounder (DM163) shield wiring (Aka iFlag)
 
@@ -33,4 +35,35 @@ Some matrix may use a serpentine led pattern which leads to messed up display, i
 ![](https://i.imgur.com/ixnW7bh.png)
 
 ![](https://i.imgur.com/TWC7AEw.png)
+
+
+# How to manage separate matrixes content
+
+**This feature will be available starting from simhub 7.4.9**
+
+## Introduction
+
+simhub allows you to generate UP to 4 separate matrix content. Those content can be then associated to each Arduino to achieve the wanted setup : duplicated content, independent content etc ...
+
+## How to
+
+### Creating multiple matrix content
+
+- Create some content targeting a second matrix (or more), in this example we will send the current gear to the second matrix :
+
+![](https://i.imgur.com/MwHer1I.png)
+
+### Associating the content to the arduinos.
+
+- Assign the wanted content to each arduino, we will simply assign "content 1" to the first arduino, and "content 2" to the second arduino. Once done, click on apply to take changes into account.
+
+![](https://i.imgur.com/hWPujIx.png)
+
+- If required, configure the wanted matrix rotation. Once done, click on apply to take changes into account. 
+
+![](https://i.imgur.com/YwUZzOV.png)
+
+Here we are you can have two separate contents ! You can drive up to 4 separate contents in the matrix editor and "address" them to any arduino to make the combination you want duplicated content, separate content...
+
+
 
