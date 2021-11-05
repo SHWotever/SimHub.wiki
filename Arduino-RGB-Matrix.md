@@ -36,6 +36,9 @@ Some matrix may use a serpentine led pattern which leads to messed up display, i
 
 ![](https://i.imgur.com/TWC7AEw.png)
 
+# How to manage rotation 
+
+![](https://i.imgur.com/DfjOv7o.png)
 
 # How to manage separate matrixes content
 
@@ -57,11 +60,11 @@ simhub allows you to generate UP to 4 separate matrix content. Those content can
 
 - Assign the wanted content to each arduino, we will simply assign "content 1" to the first arduino, and "content 2" to the second arduino. Once done, click on apply to take changes into account.
 
-![](https://i.imgur.com/hWPujIx.png)
+![](https://i.imgur.com/6gjdnr4.png)
 
 - If required, configure the wanted matrix rotation. Once done, click on apply to take changes into account. 
 
-![](https://i.imgur.com/YwUZzOV.png)
+![](https://i.imgur.com/apDzJyD.png)
 
 Here we are you can have two separate contents ! You can drive up to 4 separate contents in the matrix editor and "address" them to any arduino to make the combination you want duplicated content, separate content...
 
