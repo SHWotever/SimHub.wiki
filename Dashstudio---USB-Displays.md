@@ -1,9 +1,10 @@
 # Introduction
 
 SimHub supports various USB only displays, 
-- VOCORE (4" and 5")
+- VOCORE (4", 4.3" and 5")
 - USBD480-WQ40 (and most variations available on the market, except the outdated Z1 sim wheel display)
 - AX206 based lcd (only 3.5 model has been tested yet, but other models should work)
+- Turing Smart Screen
 
 Where to buy ? 
 - Vocore Screen : https://vocore.io/ (You only need the "Vocore Screen" as shown on the listing)
@@ -23,6 +24,10 @@ Where to buy ?
 - Corsair nexus LCD : https://www.corsair.com/fr/fr/Cat%C3%A9gories/Produits/Accessoires-%7C-Pi%C3%A8ces/CORSAIR-iCUE-NEXUS/p/CH-9910010-EU
 
 ![](https://i.imgur.com/7DyDMoT.png)
+
+- Turing Smart Screen (Aliexpress)
+
+![](https://i.imgur.com/W9tfnzN.png)
 
 
 # Wiring 
