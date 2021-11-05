@@ -26,7 +26,9 @@ Where to buy ?
 ![](https://i.imgur.com/7DyDMoT.png)
 
 - Turing Smart Screen (Aliexpress)
-**WARNING** The turing smart screen is a Serial port based screen, which makes it a "slow screen" option, it works better with slow refresh rate content, or small refreh area, a whole screen refresh takes about 3s, but SimHub only sends changed regions, allowing to make it a viable option with the appropriate content.
+
+**WARNING** The turing smart screen is a Serial port based screen, which makes it a "low refresh rate" option, it works better with slow refresh rate content, or small refreh area, a whole screen refresh takes about 3s, but SimHub only sends changed regions, allowing to make it a viable option with the appropriate content.
+
 ![](https://i.imgur.com/W9tfnzN.png)
 
 
