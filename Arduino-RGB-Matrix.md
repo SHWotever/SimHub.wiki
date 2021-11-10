@@ -14,6 +14,19 @@ NB : Currently Simhub supports one RGB matrix per arduino for performance and po
 
 ![](https://i.imgur.com/M0Cubud.png)
 
+## SUNFOUNDER SH1.0-4P I2C 
+
+https://www.sunfounder.com/products/rgb-matrix-panel-for-arduino
+
+- Using an **arduino UNO** (Exclusively arduino Uno), plug the shield to the arduino :
+
+![](https://i.imgur.com/uluRE61.png)
+
+- In sketch setup enable SUNFOUNDER SH1.0-4P I2C RGB matrix
+
+![](https://i.imgur.com/7BIK5jw.png)
+
+
 ## WS2812B Matrix 
 
 Wire the matrix to your arduino :
