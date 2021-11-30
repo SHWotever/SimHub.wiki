@@ -43,6 +43,8 @@
 - RGB 8x8 Matrix :
     - [DM163/Iflag/sunfounder 8x8 RGB matrix shield](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#sunfounder-dm163-shield-wiring-aka-iflag)
     - [WS2812B 8x8 RGB Matrix](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#ws2812b-matrix)
+    - [How to configure RGB matrix rotation](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#how-to-manage-rotation)
+    - [How to configure separate RGB matrix content](https://github.com/SHWotever/SimHub/wiki/Arduino-RGB-Matrix#how-to-manage-separate-matrixes-content)
 - Text LCD or graphic LCD
     - [20x4 or 16x2 LCD wiring and configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino-20x4-or-16x2-I2C-LCD)
     - [Arduino SSD1306 0.96" Oled I2C](https://github.com/zegreatclan/SimHub/wiki/Arduino-SSD1306-0.96''-Oled-I2C)
