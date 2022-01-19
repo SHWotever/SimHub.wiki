@@ -8,6 +8,8 @@ Mainly targetting DIY lovers, it's an affordable alternative to USBD480 for simp
 
 # WARNING !
 
+# **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 **5" and more nextion sizes are not supported due to bad performances**
 
 **4.3 or 2.8 nextion have bundled templates other sizes will work but will require custom template design.**
@@ -32,7 +34,8 @@ NB : Why exclusively arduino pro micro ? Because it has the only arduino chip (A
 
 
 Parts needed :
-- Nextion display (4.3 or 2.8), 
+- Nextion display (4.3 or 2.8), sold before December 2021 (newer models are not compatible, see https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
 - Wires 
 - Usb TTL
 
