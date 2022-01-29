@@ -116,7 +116,7 @@ Allows you to communicate with unsupported serial devices or build your own simp
 - [NCalc](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction)
 
 
-# Nextion support (End of support)
+# Nextion (End of support)
 
 ![](https://i.snag.gy/cTomif.jpg)
 
