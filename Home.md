@@ -109,6 +109,7 @@ Allows you to communicate with unsupported serial devices or build your own simp
 - [Keyboard Emulator Plugin : emulate keyboard](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Keyboard-Emulator-Plugin)
 - [Audio control plugin : get audio data and play sounds](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Audio-Control-Plugin)
 - [Shell plugin : start external app/script as an action](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Shell-Plugin)
+- [Ambient lights (Adalight)](https://github.com/SHWotever/SimHub/wiki/Ambient-lights)
 
 # Formulas Engines 
 
