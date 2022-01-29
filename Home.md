@@ -91,20 +91,6 @@ Allows you to communicate with unsupported serial devices or build your own simp
 
 
 
-# Nextion support
-
-![](https://i.snag.gy/cTomif.jpg)
-
- **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
-
-- [Introduction and warnings](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#intruction)
-- [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#nextion-wiring)
-    - [Nextion wiring using USB TTL](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-display-using-an-usb-ttl)
-    - [Nextion wiring using an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
-- [How to install a template](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
-- [Template creation using mapping editor](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Template-creation-using-mapping-editor)
-- [Migrating legacy templates to editor templates](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
-- [Solving missing mapping file error](https://github.com/SHWotever/SimHub/wiki/Nextion-Missing-mapping-file)
 
 # Dash Studio
 
@@ -128,6 +114,22 @@ Allows you to communicate with unsupported serial devices or build your own simp
 
 - [Javascript Formula Engine](https://github.com/zegreatclan/SimHub/wiki/Javascript-Formula-Engine)
 - [NCalc](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction)
+
+
+# Nextion support (End of support)
+
+![](https://i.snag.gy/cTomif.jpg)
+
+ **[Please read : Nextion - End-of-support](https://github.com/SHWotever/SimHub/wiki/Nextion---End-of-support)**
+
+- [Introduction and warnings](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#intruction)
+- [Nextion wiring and upload](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#nextion-wiring)
+    - [Nextion wiring using USB TTL](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-display-using-an-usb-ttl)
+    - [Nextion wiring using an Arduino Micro with optionnal leds and gamepad support](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display#wiring-nextion-through-an-arduino-micro)
+- [How to install a template](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Installing-an-'editor'-template)
+- [Template creation using mapping editor](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Template-creation-using-mapping-editor)
+- [Migrating legacy templates to editor templates](https://github.com/zegreatclan/SimHub/wiki/Nextion-Display---Migrating-legacy-templates-to-editor-templates)
+- [Solving missing mapping file error](https://github.com/SHWotever/SimHub/wiki/Nextion-Missing-mapping-file)
 
 # Special thanks !
 
