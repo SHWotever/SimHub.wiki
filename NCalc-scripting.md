@@ -12,7 +12,7 @@ Exemple of variable déclaration
 name='currentgear'
 value=[DataCorePlugin.GameData.NewData.Gear]
 ```
-Each value after the `=` is an NCalc expression (https://ncalc.codeplex.com/)
+Each value after the `=` is an NCalc expression (https://github.com/SHWotever/ncalc)
 
 Script is executed just before displaying screens and so can access to all the values available
 
