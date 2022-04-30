@@ -37,12 +37,12 @@ value=[context.contextvariable]
 #### NCalc operators
 
 See NCalc reference
-https://ncalc.codeplex.com/wikipage?title=operators&referringTitle=Home
+https://github.com/ncalc/ncalc/wiki/Operators
 
 #### Embedded NCalc functions
 
 See NCalc reference
-https://ncalc.codeplex.com/wikipage?title=functions&referringTitle=Home
+https://github.com/ncalc/ncalc/wiki/Functions
 
 #### Additional NCalc functions
 
