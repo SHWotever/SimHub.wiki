@@ -120,7 +120,7 @@ returns a value from 0 to 100, the steps parameter allows to create steps
 exemple : 
 ```ini
 ...
-value=blink('rpm',150,[SerialDashPlugin.ComputedRPMPercent]>[SerialDashPlugin.BlinkTriggerRatio])
+value=progress(0,100,[CarSettings_CurrentDisplayedRPMPercent],10)
 ```
 
 ##### `replace(value, search text, replace text)`
