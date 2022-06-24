@@ -4,7 +4,7 @@ SimHub supports various USB only displays,
 - VOCORE (4", 4.3" and 5")
 - USBD480-WQ40 (and most variations available on the market, except the outdated Z1 sim wheel display)
 - AX206 based lcd (only 3.5 model has been tested yet, but other models should work)
-- Turing Smart Screen
+- Turing Smart Screen (3.5" version only)
 
 Where to buy ? 
 - Vocore Screen : https://vocore.io/ (You only need the "Vocore Screen" as shown on the listing)
@@ -25,7 +25,7 @@ Where to buy ?
 
 ![](https://i.imgur.com/7DyDMoT.png)
 
-- Turing Smart Screen (Aliexpress)
+- Turing Smart Screen (3.5" version only) (Aliexpress)
 
 **WARNING** The turing smart screen is a Serial port based screen, which makes it a "low refresh rate" option, it works better with slow refresh rate content, or small refreh area, a whole screen refresh takes about 3s, but SimHub only sends changed regions, allowing to make it a viable option with the appropriate content.
 
