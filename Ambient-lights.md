@@ -15,7 +15,9 @@ More informations about building an adalight device :
 
 Most bluetooth flow lights powered by the Happy Lighting app should work. NB there are many models and variations coming from china and it's not possible to give a detailed list of the compatible models. Overall please stick to flood lights. 
 
-Example of tested device : https://www.amazon.fr/gp/product/B08VDBCJXC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+Example of tested device : 
+https://www.amazon.fr/gp/product/B08VDBCJXC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
 ![image](https://user-images.githubusercontent.com/2207331/185184497-3b36b210-0c5f-4289-b65e-0bd2768f2fdc.png)
 
 ### How to
