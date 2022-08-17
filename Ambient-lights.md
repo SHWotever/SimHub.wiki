@@ -24,6 +24,7 @@ https://www.amazon.fr/gp/product/B08VDBCJXC/ref=ppx_yo_dt_b_search_asin_title?ie
 
 - Make sure  the your computer is compatible with BLE devices (or buy a separate bluetooth dongle).
 - Plug the flood lights
+**- Make sure your phone/another computer is not connected to the lights.**
 - Enable the "ambiant lights" plugin  :
 
 ![image](https://user-images.githubusercontent.com/2207331/185185341-f3d10835-2e86-433a-9f36-3fa6671b390e.png)
