@@ -4,6 +4,7 @@
 - Arduino NANO v3 (ATmega328) or clone
 - Arduino MEGA (ATmega2560) or clone
 - Arduino Pro MICRO **5V/16Mhz** or clone (Some features such as Tachometer are not supported due to library incompatibility)
+- Leonardo or clone (Some features such as Tachometer are not supported due to library incompatibility)
 
 Keep away from atmega168p sometimes bundled on misleading "arduino nano" boards, this chip is not supported.
 
