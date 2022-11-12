@@ -16,7 +16,7 @@ The message is built around NCalc, you can specify a message formula, the arduin
 
 **The custom protocol is only available in multiple usb mode. It's a measure to ensure the message is sent to the correct arduino. (Multiple usb can be used even on a single arduino)**
 
-![](https://i.imgur.com/cfv3KZH.png)
+![](https://i.imgur.com/2YTA0Px.png)
 
 ## Arduino side
 
