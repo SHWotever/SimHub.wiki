@@ -47,7 +47,8 @@ Where to buy ?
 
 - Enable the appropriate kind of display in dashstudio : 
 
-![](https://i.imgur.com/WPrcBac.png)
+![](https://i.imgur.com/E7xaK5J.png)
+![image](https://user-images.githubusercontent.com/2207331/207929527-cc70feb9-7175-4142-92c9-06bb0ffcb18c.png)
 
 - Select a dashboard to be displayed
 
