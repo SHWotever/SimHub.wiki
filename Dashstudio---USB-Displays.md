@@ -78,6 +78,8 @@ Despite being the best bang for the bucks, the overall vocore screen reliability
 
 If screen gets misaligned straight after plugging it a firmware update has been released by vocore : http://vonger.cn/misc/screen/v2touch-win64.zip (see readme available in firmware folder). NB : if you can't download the file copy and paste the url in a new browser tab, chrome and some other browsers now block http downloads in most conditions)
 
+A few vocore model does not supports properly dynamic brightness change (it will turn dark), if it occurs to you make sure to restart the screen by disabling/enabling the device in SimHub.
+
 ### Vocore testing
 
 In order to test the screen outside of simhub you can download this archive : https://www.simhubdash.com/Drivers/v2touch-win64-simhub.zip ,it's the same as the manufacturer demo package, but it contains the required dependencies to make it work out of box.
