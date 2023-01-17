@@ -102,6 +102,7 @@ Allows you to communicate with unsupported serial devices or build your own simp
 - [Dashstudio USB Displays](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
     - [Vocore Screen](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
     - [USBD480](https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays)
+- [Dashstudio remote rendering](https://github.com/SHWotever/SimHub/wiki/Dashstudio-remote-rendering)
  
 # Additional plugins
 
