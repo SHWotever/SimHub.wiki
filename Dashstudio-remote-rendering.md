@@ -15,7 +15,7 @@ Note : this feature is available since 8.2.0
 
 # Accessing remote rendering mode
 In order to access remote rendering : 
-- access the web dashboard list as you would usually do. (ie : `http://192.168.1.10:8888`) 
+- Access the web dashboard list as you would usually do. (ie : `http://192.168.1.10:8888`) 
 - Add the remote rendering parameter to the url : `http://192.168.1.10:8888?RemoteRender=true`
 - Open a dashboard from the list.
 
