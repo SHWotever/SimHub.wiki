@@ -2,11 +2,14 @@
 
 ## Introduction
 
-This firmware (arduino pro micro sketch) is intended for small productions of leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino  leonardo)
+This firmware (arduino pro micro sketch) is intended for small productions of leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). 
 
 This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port.
 
-For Professional productions or other chips do not hesitate to contact me on https://www.simhubdash.com/simhub-contact/ to discuss about using your own protocol and integration prerequisites (Ideally HID based).
+For professional productions or other chips do not hesitate to contact me on https://www.simhubdash.com/simhub-contact/ to discuss about using your own protocol and integration prerequisites (Ideally HID based).
+
+The sketch is a skeleton giving all the minimal code to make the leds work, other features like controller etc, can be added on your side.
+In order to port this protocol to another platform you can refer the the protocol description given at the end of this document.
 
 ## Sketch features overview
 
@@ -145,6 +148,106 @@ Once the serial port is selected PID and VID of the target device get recalled s
 - Read leds count : gives back how many leds in total are configured on the board.
 - Show XXXX/Clear all leds : Allows to quickly test the leds.
 
+### Firmware update 
 
+Once your firmware is ready it can be exported using the Arduino IDE 
+
+![image](https://user-images.githubusercontent.com/2207331/213198716-766c5069-53e8-4d53-9fee-54304d061483.png)
+
+Two files ProMicroStandardLedDriver.ino.leonardo.hex and ProMicroStandardLedDriver.ino.with_bootloader.leonardo.hex will be generated in the sketch folder.
+
+![image](https://user-images.githubusercontent.com/2207331/213193111-889134e4-5895-41dc-9d85-420163eef2f9.png)
+
+Take the ProMicroStandardLedDriver.ino.leonardo.hex **(Caution : Never use the  with_bootloader version)**
+
+You can now upload it using the testing utility:
+
+![image](https://user-images.githubusercontent.com/2207331/213193201-e57036e1-2aa9-4ba8-8924-67afa97ef596.png)
+
+![image](https://user-images.githubusercontent.com/2207331/213193214-dcd9d443-8c14-495b-9d97-edfe465e94fb.png)
+
+## Adding the device inside simhub
+
+- In the device section click on add device, then on the bottom left click on create a standard device
+
+![image](https://user-images.githubusercontent.com/2207331/213193697-03702bd2-b685-4ac7-9eda-8c459eb29c78.png)
+
+![image](https://user-images.githubusercontent.com/2207331/213193840-3e60f11f-ec71-4398-bf30-19f9057777fd.png)
+
+- Choose the combination you want to use :
+
+![image](https://user-images.githubusercontent.com/2207331/213193974-ddd0ce25-b773-4684-b98b-497c21987464.png)
+
+- Configure the PID/VID choosen while building the firmware so Simhub can find automatically the serial port and click apply :
+
+![image](https://user-images.githubusercontent.com/2207331/213194317-6a8b8a59-a01b-4529-b88a-5ca3680ffeb0.png)
+
+- The device should now connect (if you had the arduino support enabled, you might need a simhub restart)
+
+## Sharing your device definition
+
+- Lock the USB settings so they can't be changed anymore :
+
+![image](https://user-images.githubusercontent.com/2207331/213197100-d7073041-b19e-473a-9567-4dead0be62d1.png)
+
+- Set a picture for your device (ideally with a transparent background)  :Right click on the picture and click on replace picture
+- Define your device name : click on rename device
+- Export your device (click on export device settings)
+
+You can now use this file along your device. It contains all the settings (leds profiles ....)
+
+
+## Annexes
+
+### Troubleshooting: Custom board is not visible in Arduino IDE
+
+If the board does not show please verify that you got the board correctly added. You might also need to clear arduino cached files.
+
+-	Go into Arduino IDE preferences and get the settings directory (here  : C:\Users\Nicolas\AppData\Local\Arduino15) 
+ 
+![image](https://user-images.githubusercontent.com/2207331/213194737-5fef0680-fb88-4738-966e-cfd9349f7318.png)
+
+-	Make a backup of the folder
+-	Remove all subfolders.
+-	Restart the IDE
+
+
+### Protocol reference
+
+Serial communication: `115200bps`, `DTR = ON`, `RTS = ON`
+Replies are terminated by `(0x0d)(0x0a)` (`\r\n`)
+
+#### Unlock upload
+
+- Send `(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)unlock`
+- Reply: `Upload unlocked\r\n`
+
+Note: supporting this instruction is not mandatory to get SimHub working.
+
+![image](https://user-images.githubusercontent.com/2207331/213195090-bb314d8d-ad9c-4fad-b3b5-51fcc467d876.png)
+
+#### Protocol version
+
+- Send `(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)proto`
+- Example reply: `SIMHUB_1.0\r\n`
+
+Note: SIMHUB_1.0 is the current protocol version.
+
+![image](https://user-images.githubusercontent.com/2207331/213195217-5ee03a45-eff1-4d30-b352-6351165a76ac.png)
+
+#### Get led count
+
+- Send `(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)ledsc`
+- Exemple reply: `32\r\n`
+
+![image](https://user-images.githubusercontent.com/2207331/213195315-9077f369-e93f-427f-b860-95c8bc65d613.png)
+
+#### Send led data
+- Send `(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)sleds(RL1)(GL1)(BL1)(RL2)(GL2)(BL2) .... (0xFF)(0xFE)(0xFD)`
+- Reply: N/A
+
+Note: message is terminated by a 3 bytes constant (`(0xFF)(0xFE)(0xFD)`) so a basic message integrity check can be done
+
+![image](https://user-images.githubusercontent.com/2207331/213195455-2bd2730f-10d9-49b6-ba35-4611029c9de3.png)
 
 
