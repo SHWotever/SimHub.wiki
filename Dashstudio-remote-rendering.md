@@ -4,7 +4,7 @@ For low graphical power devices such as Pi or similar you can access a remote re
 
 In remote rendering mode, the trade is to render the picture on the computer and send it through network, while it releases some pressure on the device CPU, it requires a stable and fast network access and adds some extra CPU usage to the computer (the biggest part being to compress the pictures to be sent.).
 
-Note : this feature is available since 8.2.0
+Note : this feature is available since 8.2.1
 
 # Limitations
 - In remote rendering mode no touch actions is possible.
