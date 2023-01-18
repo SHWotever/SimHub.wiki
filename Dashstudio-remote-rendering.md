@@ -8,7 +8,7 @@ Note : this feature is available since 8.2.0
 
 # Limitations
 - In remote rendering mode no touch actions is possible.
-- To keep constrained the bandwidth the rendered resolution is fixed to 800x480@30FPS
+- To keep constrained the bandwidth the rendered resolution is fixed to 800x480
 - It's not possible to detect disconnects/reconnects of the computer, when losing the connection please relod the dashboard using the menu
 ![image](https://user-images.githubusercontent.com/2207331/212878160-d09f6b2c-9365-4013-8012-0b82b6f7497c.png)
 
@@ -20,5 +20,7 @@ In order to access remote rendering :
 - Open a dashboard from the list.
 
 # Quality settings
-- Picture is compressed as Jpeg, quality can be controlled using this setting in simhub :
-![image](https://user-images.githubusercontent.com/2207331/212878826-c7ffe82a-eec8-40a8-8432-3db02fe8efe3.png)
+- Picture is compressed as Jpeg, quality and framerate can be controlled using this setting in simhub :
+![image](https://user-images.githubusercontent.com/2207331/213118468-1e5c69b6-d3c3-4fcc-a89c-2f81307c3565.png)
+
+Note : Required bandwith is strictly  proportionnal to framerate, while bandwidth raise faster than quality.
