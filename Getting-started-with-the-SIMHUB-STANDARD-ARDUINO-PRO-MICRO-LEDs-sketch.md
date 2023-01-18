@@ -1,0 +1,150 @@
+# Getting started with the SIMHUB STANDARD ARDUINO PRO MICRO LEDs sketch 
+
+## Introduction
+
+This firmware (arduino pro micro sketch) is intended for small productions of leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino  leonardo)
+
+This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port.
+
+For Professional productions or other chips do not hesitate to contact me on https://www.simhubdash.com/simhub-contact/ to discuss about using your own protocol and integration prerequisites (Ideally HID based).
+
+## Sketch features overview
+
+The sketch can aggregate up to 4 RGB LEDS strips (WS2812B Neopixels and/or PL9823), each one having it’s data pin, each strip can have its direction reversed. 
+Ideally LEDS must be ordered in end user logic (telemetry LEDS then buttons …)
+
+Arduino best feature is the ability to flash it but it’s also its biggest weakness when it comes to commercial products. To reduce unwanted flashes, sketch offers a basic upload lock security.
+Upload will be locked after 15 seconds (can be customized) after the device is plugged. This can be unlocked by sending either the upload unlock command or unplugging/plugging the device.
+
+## Create your firmware
+
+### Environment installation
+- Install a legacy Arduino IDE 1.8.X (https://www.arduino.cc/en/software)
+
+![image](https://user-images.githubusercontent.com/2207331/213187070-c1a2f190-67e9-44b0-aabb-e41e9a3ef50d.png)
+
+### Adding a custom board to the Arduino IDE with your PID/VID
+
+- Choose/buy your USB PID/VID.
+- Go into the Arduino IDE installation folder and inside the hardware\arduino\avr folder (ie : C:\Program Files (x86)\Arduino\hardware\arduino\avr on a standard installation) 
+- Make a backup of the boards.txt file
+- Open the notepad as an administrator and edit the “boards.txt” file and add to the end the following section
+
+```ini
+##############################################################
+
+custom32u.name=Custom Atmega32U
+custom32u.vid.0=0x2341
+custom32u.pid.0=0x0036
+custom32u.vid.1=0x2341
+custom32u.pid.1=0x8036
+custom32u.vid.2=0x2A03
+custom32u.pid.2=0x0036
+custom32u.vid.3=0x2A03
+custom32u.pid.3=0x8036
+
+custom32u.upload.tool=avrdude
+custom32u.upload.protocol=avr109
+custom32u.upload.maximum_size=28672
+custom32u.upload.maximum_data_size=2560
+custom32u.upload.speed=57600
+custom32u.upload.disable_flushing=true
+custom32u.upload.use_1200bps_touch=true
+custom32u.upload.wait_for_upload_port=true
+
+custom32u.bootloader.tool=avrdude
+custom32u.bootloader.low_fuses=0xff
+custom32u.bootloader.high_fuses=0xd8
+custom32u.bootloader.extended_fuses=0xcb
+custom32u.bootloader.file=caterina/Caterina-Leonardo.hex
+custom32u.bootloader.unlock_bits=0x3F
+custom32u.bootloader.lock_bits=0x2F
+
+custom32u.build.mcu=atmega32u4
+custom32u.build.f_cpu=16000000L
+custom32u.build.vid=0x8881
+custom32u.build.pid=0x8882
+custom32u.build.usb_product="My device name"
+custom32u.build.board=AVR_LEONARDO
+custom32u.build.core=arduino
+custom32u.build.variant=leonardo
+custom32u.build.extra_flags={build.usb_flags}
+```
+
+- Edit the pasted code and modify the following lines to set your own values : 
+
+```ini
+custom32u.build.vid=0x8881
+custom32u.build.pid=0x8882
+custom32u.build.usb_product="My device name"
+```
+
+- Save the file
+
+### Configuring the sketch
+
+- Open the Arduino IDE and open the ProMicroStandardLedDriver.ino sketch and review all the settings to match your device (Led strip settings are repeated 4 times).
+
+```c
+//-------------------------
+// ------- General sketch informations
+//-------------------------
+// This sketch is delivered as simple SimHub compatible arduino pro micro leds driver. 
+// See joined documentation for details about using it.
+
+//-------------------------
+// ------- Upload protection settings
+//-------------------------
+// Set to 1 to enable upload protection, upload from arduino IDE will be disabled after the specified delay (UPLOAD_AVAILABLE_DELAY),
+// This can be unlocked using one of the following ways :
+// - by unplugging/plugging back the arduino, upload will be enabled for the defined time.
+// - by sending the magic string on the serial port : (0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)unloc
+#define ENABLE_UPLOAD_PROTECTION 1
+// Delay (in ms) after the arduino startup (plug/unplug/reset) where the upload will be available, after this delay upload will be locked.
+#define UPLOAD_AVAILABLE_DELAY 15000
+
+//-------------------------
+// ------- LED STRIP X Settings
+//-------------------------
+// How many leds on this strip? Set to 0 to disable.
+#define STRIP1_RGBLEDCOUNT 39
+// Data pin
+#define STRIP1_DATAPIN 6
+// 0 left to right, 1 right to left
+#define STRIP1_RIGHTTOLEFT 0
+// Strip type (NEOPIXEL = WS2812B compatible, PL9823 = PL9823)
+#define STRIP1_TYPE NEOPIXEL
+
+``` 
+TIP : Don’t enable upload protection (ENABLE_UPLOAD_PROTECTION) in the first stages so you can work conformably with Arduino IDE.
+
+### Uploading  the sketch 
+
+- Choose the previously created “Custom Atmega32U” in the boards menu (NB : See annexes if the custom  board is not visible)
+
+![image](https://user-images.githubusercontent.com/2207331/213188072-3c3e77aa-0f93-42a6-918c-ebeeefdc565a.png)
+
+- Select the serial port and upload
+
+Notes : 
+-	If upload protection was enabled to upload once again the sketch, unplug/plug back the board to allow upload (see Upload protection settings in sketch), or you can use the provided utility.
+-	After the first upload, device serial port name will change (as it is linked to the PID/VID)
+
+## Testing and maintenance utility
+
+Sketch comes with a testing and update utility, it allows to quickly test the device. 
+
+![image](https://user-images.githubusercontent.com/2207331/213188540-49a85aad-5585-4b4f-b4f9-865a3af6af06.png)
+
+Once the serial port is selected PID and VID of the target device get recalled so you can check it’s correctly taken into account.
+
+### Device maintenance commands
+
+- Unlock upload : Will disable the upload protection until the next board reboot. 
+- Get protocol version : reads the protocol version, should be SIMHUB_1.0
+- Read leds count : gives back how many leds in total are configured on the board.
+- Show XXXX/Clear all leds : Allows to quickly test the leds.
+
+
+
+
