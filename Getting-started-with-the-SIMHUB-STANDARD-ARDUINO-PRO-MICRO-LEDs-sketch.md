@@ -86,7 +86,7 @@ custom32u.build.usb_product="My device name"
 
 ### Configuring the sketch
 
-- Open the Arduino IDE and open the ProMicroStandardLedDriver.ino sketch and review all the settings to match your device (Led strip settings are repeated 4 times).
+- Open the Arduino IDE and open the `ProMicroSimhubStandardLedDriver.ino` sketch and review all the settings to match your device (Led strip settings are repeated 4 times).
 
 ```c
 //-------------------------
@@ -137,7 +137,7 @@ Notes :
 
 Sketch comes with a testing and update utility, it allows to quickly test the device. 
 
-![image](https://user-images.githubusercontent.com/2207331/213188540-49a85aad-5585-4b4f-b4f9-865a3af6af06.png)
+![image](https://user-images.githubusercontent.com/2207331/213383937-bb69f6f2-01c4-48b0-9149-b5a08185e481.png)
 
 Once the serial port is selected PID and VID of the target device get recalled so you can check it’s correctly taken into account.
 
@@ -154,17 +154,17 @@ Once your firmware is ready it can be exported using the Arduino IDE
 
 ![image](https://user-images.githubusercontent.com/2207331/213198716-766c5069-53e8-4d53-9fee-54304d061483.png)
 
-Two files ProMicroStandardLedDriver.ino.leonardo.hex and ProMicroStandardLedDriver.ino.with_bootloader.leonardo.hex will be generated in the sketch folder.
+Two files ProMicroSimhubStandardLedDriver.ino.leonardo.hex and ProMicroSimhubStandardLedDriver.ino.with_bootloader.leonardo.hex will be generated in the sketch folder.
 
-![image](https://user-images.githubusercontent.com/2207331/213193111-889134e4-5895-41dc-9d85-420163eef2f9.png)
+![image](https://user-images.githubusercontent.com/2207331/213384139-7734e051-e879-4468-b77b-1e000cc098fd.png)
 
 Take the ProMicroStandardLedDriver.ino.leonardo.hex **(Caution : Never use the  with_bootloader version)**
 
 You can now upload it using the testing utility:
 
-![image](https://user-images.githubusercontent.com/2207331/213193201-e57036e1-2aa9-4ba8-8924-67afa97ef596.png)
+![image](https://user-images.githubusercontent.com/2207331/213384215-0d20fb02-f954-4ae2-93e1-cadb64f8a832.png)
 
-![image](https://user-images.githubusercontent.com/2207331/213193214-dcd9d443-8c14-495b-9d97-edfe465e94fb.png)
+![image](https://user-images.githubusercontent.com/2207331/213384314-84de2243-1d61-4421-a5fa-4e596a52c786.png)
 
 ## Adding the device inside simhub
 
