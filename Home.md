@@ -87,11 +87,6 @@ Allows you to communicate with unsupported serial devices or build your own simp
     - [Import/export freeze settings](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#importexport-freeze-settings)
     - [Setting panel](https://github.com/SHWotever/SimHub/wiki/Custom-serial-devices#setting-panel)
 
-
-
-
-
-
 # Dash Studio
 
 - [Introduction](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio)
@@ -117,6 +112,9 @@ Allows you to communicate with unsupported serial devices or build your own simp
 - [Javascript Formula Engine](https://github.com/zegreatclan/SimHub/wiki/Javascript-Formula-Engine)
 - [NCalc](https://github.com/zegreatclan/SimHub/wiki/NCalc-scripting---Introduction)
 
+# Third party devices leds support 
+
+[Standard led driver sketch](https://github.com/SHWotever/SimHub/wiki/Getting-started-with-the-SIMHUB-STANDARD-ARDUINO-PRO-MICRO-LEDs-sketch)
 
 # Nextion (End of support)
 
