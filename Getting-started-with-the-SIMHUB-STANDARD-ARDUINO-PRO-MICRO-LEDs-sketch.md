@@ -11,6 +11,8 @@ For professional productions or other chips do not hesitate to contact me on htt
 The sketch is a skeleton giving all the minimal code to make the leds work, other features like controller etc, can be added on your side.
 In order to port this protocol to another platform you can refer the the protocol description given at the end of this document.
 
+Overall using this sketch is not the only way to do and is not intended to constrain manufacturers, if you are building your commercial device and have already done your firmware, want a deeper integration etc ... Please contact me at https://www.simhubdash.com/simhub-contact/ so we can evaluate the possibilities.
+
 ## Download
 
 The required sketch and utility can be downloaded here : https://www.simhubdash.com/official/ProMicroSimhubStandardLedDriver.zip
