@@ -242,7 +242,7 @@ Note: SIMHUB_1.0 is the current protocol version.
 #### Get led count
 
 - Send `(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)(0xFF)ledsc`
-- Exemple reply: `32\r\n`
+- Example reply: `32\r\n`
 
 ![image](https://user-images.githubusercontent.com/2207331/213195315-9077f369-e93f-427f-b860-95c8bc65d613.png)
 
