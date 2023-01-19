@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This firmware (arduino pro micro sketch) is intended for small productions of commercial leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). 
+This firmware (arduino pro micro sketch) is intended for small productions of commercial leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). It is intended to simplify end user device usage (at the price of a little more configuration while building the firmware.)
 
 This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port.
 
@@ -184,7 +184,7 @@ You can now upload it using the testing utility:
 
 - Configure the PID/VID choosen while building the firmware so Simhub can find automatically the serial port and click apply :
 
-![image](https://user-images.githubusercontent.com/2207331/213194317-6a8b8a59-a01b-4529-b88a-5ca3680ffeb0.png)
+![image](https://user-images.githubusercontent.com/2207331/213391323-ba129e81-38ad-495d-b47a-62e9ce783aeb.png)
 
 - The device should now connect (if you had the arduino support enabled, you might need a simhub restart)
 
