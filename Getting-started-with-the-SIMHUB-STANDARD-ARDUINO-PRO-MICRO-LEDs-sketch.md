@@ -6,8 +6,6 @@ This firmware (arduino pro micro sketch) is intended for small productions of co
 
 This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port.
 
-For professional productions or other chips do not hesitate to contact me on https://www.simhubdash.com/simhub-contact/ to discuss about using your own protocol and integration prerequisites (Ideally HID based).
-
 The sketch is a skeleton giving all the minimal code to make the leds work, other features like controller etc, can be added on your side.
 In order to port this protocol to another platform you can refer the the protocol description given at the end of this document.
 
