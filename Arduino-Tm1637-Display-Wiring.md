@@ -17,3 +17,5 @@ Simhub supports up to 6 TM1637 4 digits 7segments module.
 * CLK goes to arduino D3
 
 To add additionnal modules simply select free pins in the arduino setup tool
+
+Note : On some models clk pin can be shared accross multiple modules, if you configure it as is, the setup tool will indicate that there is a pin conflict but will allow you to upload anyway.
