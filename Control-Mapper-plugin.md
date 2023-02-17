@@ -35,7 +35,7 @@ PROS :
 - The free software only solution. 
 
 CONS : 
-- Might conflict with existing apps (IRfff, joystick gremlin)
+- Might conflict with existing apps (IRffb, Joystick Gremlin ...)
 - Multiple VJoy controllers are not always gracefully handled by games
 
 HOW TO :
