@@ -13,9 +13,10 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
     * A simple web interface accessible from your phone allows to do all your in game bindings avoiding tinkering with HIDHide and similar softwares to avoid double inputs.
     * SimHub internal actions bindings will use "roles" in priority allowing to bind actions independently of the actual device.
 
-# Future evolutions 
-* Currently only buttons are supported, in a future update it's planned to get up to 6 axis mostly targeting wheels clutch paddles.
+# Future evolutions and limitations
+* Currently only buttons and POV's are supported, in a future update it's planned to get up to 6 axis mostly targeting wheels clutch paddles.
 * To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
+* XInput devices (XBOX one controller etc ...) won't work properly : it's a limitation of windows not sending inputs to background applications.
 
 # Get Started
 
@@ -33,10 +34,13 @@ You can choose either VJoy or an Arduino bridge (ATMEGA32U4 based : Arduino Leon
 
 PROS : 
 - The free software only solution. 
+- A long term solution which does not have anything to prove today.
 
 CONS : 
 - Might conflict with existing apps (IRffb, Joystick Gremlin ...)
 - Multiple VJoy controllers are not always gracefully handled by games
+- VJoy broke a couple of times in the past after some windows updates. 
+- Some software interferes with the installer and prevents it to work correctly and install the virtual controllers.
 
 HOW TO :
 
@@ -58,10 +62,14 @@ PROS :
 
 * A specifically tailored solution avoiding conflicts with VJOY
 * It's a standard HID device not requiring any specific drivers and not risking to be broken after a window update.
+* It uses a dedicated PID/VID which won't conflict with your existing arduino based devices.
 
 CONS : 
 
-* It's an hardware solution requiring a to throw a few bucks into an Arduino ;)
+* It's an hardware solution requiring a to throw a few bucks into an Arduino.
+* it never comes with a case. You need to build a little case to protect it (bare electronic + metal of your rig => blue smoke ;) ) : 3D print, electric scotch, anything will be good as long as it is electrically protected.
+
+I highly suggest to dig aliexpress for an USB-C updated version, Micro USB version is well known for usb port getting teared out.
 
 HOW TO : 
 
@@ -88,7 +96,7 @@ There you are you are ready for remapping !
 
 ## Configure your inputs
 
-* Click on "assign roles" and review all the actions you want to be available, games will bind your controller based on button numbers, don't "move" a button after having it assigned in game :
+* Click on "assign roles" and review all the actions you want to be available, games will bind your controller based on button numbers, don't "move" a role (change the button number) after having it assigned in game :
 
 ![image](https://user-images.githubusercontent.com/2207331/219715777-3eb03b24-400b-431d-8b71-a8652a96106c.png)
 
@@ -122,5 +130,5 @@ It will open a simple page with a button per role, simply click on it to trigger
 
 It's now time to have fun !
 
-NB : If the page don't show you can refer to the web access troubleshooting guide available here : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-Dashstudio-Web-access
+NB : If the page don't show on your phone you can refer to the web access troubleshooting guide available here : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-Dashstudio-Web-access
 
