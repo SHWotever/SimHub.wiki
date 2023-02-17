@@ -175,3 +175,16 @@ Alternatively you can use this permanent fix : https://www.simhubdash.com/downlo
 - Install C++ redistrubuable for VS2012 x64 : https://download.microsoft.com/download/D/3/B/D3B72629-7D95-49ED-A4EC-7FF105754124/VSU4/vcredist_x64.exe
 - Some other telemetry apps use a fork of the original telemetry plugin, sadly they are not compatible with the one used with Simhub, please remove them to make SimHub work.
 - Avoid using beta versions as they are not all compatible with the plugin.
+
+### GT7 / GT Sport
+
+- Make sure to open your firewall for incoming and outgoing communications :
+    - GT7 : UDP ports 33739 and 33740
+    - GT Sport : UDP ports 33339 and 33340
+
+If communication is not established after entering the race try setting your console IP in the simhub game settings (console IP can be read from your console's network settings) :
+
+![image](https://user-images.githubusercontent.com/2207331/219709115-2e941924-0258-4e34-a8f9-b09d4757e1f4.png)
+![image](https://user-images.githubusercontent.com/2207331/219709329-5030cb59-2cd8-4da1-94a7-67bfbed1f509.png)
+
+
