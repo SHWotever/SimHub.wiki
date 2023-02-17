@@ -8,8 +8,8 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
 * Some key features  
     * "role name" based mapping, because most wheels have many buttons nowadays who can remember what does "button 1" or "button 42" ? It allows to quickly add a new wheel based on names instead of numbers.
     * Multiple virtual controller options available to fit as best as possible your existing setup : 
-    * Vjoy : as it is THE known software only solution for such cases, but it went so popular that it's maybe already busy for another software, and adding multiple Vjoy controllers is not always handled fluently by all games.
-    * Arduino Pro micro / leonardo bridge: just plug one of those arduino boards and after a two clicks flash process, benefit of a driver less and conflict less virtual controller. 
+        * Vjoy : as it is THE known software only solution for such cases, but it went so popular that it's maybe already busy for another software, and adding multiple Vjoy controllers is not always handled fluently by all games.
+        * Arduino Pro micro / leonardo bridge: just plug one of those arduino boards and after a two clicks flash process, benefit of a driver less and conflict less virtual controller. 
     * A simple web interface accessible from your phone allows to do all your in game bindings avoiding tinkering with HIDHide and similar softwares to avoid double inputs.
     * SimHub internal actions bindings will use "roles" in priority allowing to bind actions independently of the actual device.
 
