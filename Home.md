@@ -101,6 +101,7 @@ Allows you to communicate with unsupported serial devices or build your own simp
  
 # Additional plugins
 
+- [Control Mapper plugin : aggregate multiple controllers](https://github.com/SHWotever/SimHub/wiki/Control-Mapper-plugin)
 - [Joystick Plugin : read wheel,gamepads,wheels inputs](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Joystick-plugin)
 - [Keyboard Emulator Plugin : emulate keyboard](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Keyboard-Emulator-Plugin)
 - [Audio control plugin : get audio data and play sounds](https://github.com/zegreatclan/SimHub/wiki/Additional-Plugin--Audio-Control-Plugin)
