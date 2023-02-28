@@ -5,6 +5,10 @@ Since finally an affordable nextion replacement has been finally found (see VOCO
 What will change for me? 
 - Nothing about current support, **the nextion compatibility will be kept exactly as it is today**.
 - **However no bug fixes, support, or additions will be done about the nextion in the future**.
+- Nextion plugin is now disabled by default but can be enabled in the Simhub Settings : 
+
+    ![image](https://user-images.githubusercontent.com/2207331/221917814-98ff5b27-e5da-416b-9c37-6195de291b81.png)
+
 
 Edit 09/12/2021 : It seems that some nextion screens are now bundled with firmwares not allowing anymore to use older nextion editor versions. Unfortunately those screens can't be used with simhub directly.
  
