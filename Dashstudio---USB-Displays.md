@@ -71,6 +71,10 @@ Tip : you can also choose the dashboard from the dashboard list run menu :
     - Power off : the screen will be cleared and put at the minimum brightness
     - Idle dashboard : the screen will automatically switch to a specific dashboard when the game is not running.
 
+## AX206 Specific
+
+Multiple screen support relies on the device serial number, on the models I had in hands this seems generated from the manufacturing date, it's eventually possible that those Ids are not unique preventing reliable multiple screen usage.
+
 ## Vocore Specific
 
 Sometimes the screen display can get misaligned, this can be due to emi,or voltage drop or anything causing parasites between the main vocore-board and the screen. When this happens simply unplug and plug back the screen. Unfortunately the manufacturer does not offer a software reset to workaround this situation.
