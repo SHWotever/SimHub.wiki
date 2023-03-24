@@ -17,6 +17,7 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
 * Currently only buttons and POV's are supported, in a future update it's planned to get up to 6 axis mostly targeting wheels clutch paddles.
 * To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
 * XInput devices (XBOX one controller etc ...) won't work properly : it's a limitation of windows not sending inputs to background applications.
+* Currently unique wheels when plugged through a base (fanatec, thrustmaster ...) are not detected as separate devices, except for Simucube which is handled since SimHub 8.3.0.
 
 # Get Started
 
@@ -113,6 +114,17 @@ There you are you are ready for remapping !
 * You can now review all the actions and associate a button from the controller, when you are done, click on OK :
 
 ![image](https://user-images.githubusercontent.com/2207331/219716444-eaee9edd-b297-4ffa-bf69-58d7014af694.png)
+
+## About "FN" feature
+
+You can map a FN button on each controller, this button will be used to be able to double any input by pressing this button :
+- Map the "FN" button, this button won't be usable directly
+- On a role press the "FN" button you choose and another to map a secondary action :
+
+![image](https://user-images.githubusercontent.com/2207331/227582467-4fbaa104-93f4-4ea9-b0ee-5137a4e1b0f7.png)
+
+
+
 
 ## Map your inputs in game
 
