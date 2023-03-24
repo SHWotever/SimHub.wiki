@@ -46,6 +46,20 @@ https://www.amazon.fr/gp/product/B08VDBCJXC/ref=ppx_yo_dt_b_search_asin_title?ie
 
 ![image](https://user-images.githubusercontent.com/2207331/185187221-54e5e805-8cdd-4061-9743-f3fec66047d3.png)
 
+## Govee Lights
+
+Since simhub 8.3.0 "Razer chroma" compatible govee lights are supported.
+
+- Your device must be "Razer chroma" compatible : see list here https://www.govee.com/desktop/devices
+- Make sure to enable Lan control from the mobile app for each device you want to control. Devices must be connected to your home wifi.
+
+Restrictions/known govee issues/FAQ :
+- Only 10 indepent segments maximum are available, no matter how many individual leds can be controlled from the app (it's a firmware issue)
+- Sometimes the govee lights might no connect/respond : restart your network adaptater or your computer to reset the network stack.
+- Some older govee lights referenced as compatible might be older hardware revisions and won't offer lan control option.
+- Official Govee desktop FAQ : https://www.govee.com/desktop/FAQ
+
+
 ### About expanding support to other brands/models 
 Since support possibilities for an unknown model are completely random (protected communications or integrated smoothing/transitions effects removing any interrest for the ambiant light purpose) I don't plan to add other brands. Those lights being aloready working and extremely affordable.
 
