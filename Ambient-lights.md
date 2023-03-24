@@ -61,7 +61,7 @@ Restrictions/known govee issues/FAQ :
 
 
 ### About expanding support to other brands/models 
-Since support possibilities for an unknown model are completely random (protected communications or integrated smoothing/transitions effects removing any interrest for the ambiant light purpose) I don't plan to add other brands. Those lights being aloready working and extremely affordable.
+Since support possibilities for an unknown model are completely random (protected communications or integrated smoothing/transitions effects removing any interest for the ambiant light purpose) I don't plan to add other brands. Those lights being already working and extremely affordable.
 
 Here we are !
 
