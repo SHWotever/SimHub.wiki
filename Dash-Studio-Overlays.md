@@ -13,6 +13,7 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows,
 - Reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 - Try to enable the HTML rending mode of simhub (accessible by clicking on "more" on each overlay)
 ![](https://i.imgur.com/h9rB1K7.png)
+- GSync or free sync can block simhub rendering when configured to sync both desktop and fullscreen apps (configure it back to default for fullscreen apps only)
 
 # Overlays size limit
 
