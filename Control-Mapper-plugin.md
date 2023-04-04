@@ -144,3 +144,19 @@ It's now time to have fun !
 
 NB : If the page don't show on your phone you can refer to the web access troubleshooting guide available here : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-Dashstudio-Web-access
 
+## Stream deck integration
+
+Starting from SimHub 8.3.4 a new stream deck plugin is available allowing to trigger the virtual inputs.
+
+- Start simhub
+- Start stream deck
+- Click on install plugin 
+
+![image](https://user-images.githubusercontent.com/2207331/229837688-d04cdb6b-b7ff-4550-ab0b-ebcebde4fbf7.png)
+
+- In the stream deck application you can now add the "Trigger control mapper role" action and select the role you want to trigger :
+
+![image](https://user-images.githubusercontent.com/2207331/229838064-3e988aa0-182a-4ade-a0e2-7090d6915d5d.png)
+
+![image](https://user-images.githubusercontent.com/2207331/229838217-154d16c7-eb8b-4794-b0c6-48656f11e936.png)
+
