@@ -150,7 +150,7 @@ Starting from SimHub 8.3.4 a new stream deck plugin is available allowing to tri
 
 - Start simhub
 - Start stream deck
-- Click on install plugin 
+- In the control mapper screen, click on install plugin 
 
 ![image](https://user-images.githubusercontent.com/2207331/229837688-d04cdb6b-b7ff-4550-ab0b-ebcebde4fbf7.png)
 
