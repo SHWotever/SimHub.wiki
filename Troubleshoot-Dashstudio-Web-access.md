@@ -71,6 +71,7 @@ Make sure to be on the same LAN network than your computer :
 * Avoid different subnetworks between wifi and wired network. 
 Make sure your network connexion is marked as private in windows (not public)
 * Most public network (school network, public WiFi access. ..) won't work as they isolate each device for your own security.
+* Virtual machines (Parrallel/VMWare ...) are usually configured by default to isolate the machine from the network. Please refer to the virtual machine software manual to know how to make it accessible from your network.
 
 ### Make sure your IP conforms to public/private range rules
 
