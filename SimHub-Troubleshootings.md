@@ -3,7 +3,7 @@ If Somehow SimHub won't work anymore or does not start here is a list of instruc
 # SimHub never started or the Arduino setup tool crashes
 
 * Make sure to have the .net Framework 4.6.2 installed : https://www.microsoft.com/fr-fr/download/details.aspx?id=53344
-* Make sure the your system is up to date (Windows 7 must have at least the SP1 update installed)
+* Make sure the your system is up to date (Windows 10/windows 11), depracated OS versions (Windows 7, Windows 8/8.1 ...) are not supported.
 
 # Random rendering issues in SimHub
 
