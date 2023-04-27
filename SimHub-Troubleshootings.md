@@ -60,6 +60,5 @@ You will only lose a few user settings such as "license activation" or "start mi
 - Reinstall SimHub
 - Try to start Simhub
 
-## Discord Help
-
+## No luck ?
 Oh oh ... You tried everything above with no success ? You can open an issue on github https://github.com/zegreatclan/SimHub/issues (for an efficient help, please join log files available in c:\Program Files (x86)\SimHub\logs)
