@@ -6,7 +6,7 @@
 - Arduino Pro MICRO **5V/16Mhz** or clone (Some features such as Tachometer are not supported due to library incompatibility)
 - Leonardo or clone (Some features such as Tachometer are not supported due to library incompatibility)
 
-**Take care of fake Ch340G chips**. A recent windows driver update are breaking them. In such case make sure to install older driver to recover them.
+**Take care of fake Ch340G chips**. A recent windows driver update are breaking some of them. In such case make sure to install older driver to recover them.
 How to recognize a fake Ch340G ? The chip won't be labelled.
 
 Keep away from atmega168p sometimes bundled on misleading "arduino nano" boards, this chip is not supported.
