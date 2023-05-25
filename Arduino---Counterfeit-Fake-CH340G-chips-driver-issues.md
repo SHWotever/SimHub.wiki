@@ -13,7 +13,7 @@ You are concerned if  :
 - Your Arduino can't be programmed anymore with the simhub sketch setup tool and is using the CH340G chip.
  
 You are not concerned if : 
-- The serial port using this chip is intended for a different use than SimHub. In such case it's highly recommended to exclude it from scanning using the scan options : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts . (Note : To clear the information message simply restart SimHub
+- The serial port using this chip is intended for a different use than SimHub. In such case it's highly recommended to exclude it from scanning using the scan options : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts . (Note : To clear the information message simply restart SimHub)
 
 # How to recognize a fake CH340G chip ?
 
