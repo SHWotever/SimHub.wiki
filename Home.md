@@ -22,6 +22,8 @@
 - [Arduino Setup](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup)
     - [Recommended Arduinos](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#recommended-arduinos)
     - [Board drivers](https://github.com/SHWotever/SimHub/wiki/Arduino--Setup#board-drivers)
+    - [Counterfeit/Fake CH340G chips driver issues](https://github.com/SHWotever/SimHub/wiki/Arduino---Counterfeit-Fake-CH340G-chips-driver-issues)
+https://github.com/SHWotever/SimHub/wiki/Arduino---Counterfeit-Fake-CH340G-chips-driver-issues
     - [Powering considerations](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#powering-considerations)
     - [Soldering](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#soldering)
     - [Sketch configuration](https://github.com/zegreatclan/SimHub/wiki/Arduino--Setup#sketch-configuration)
