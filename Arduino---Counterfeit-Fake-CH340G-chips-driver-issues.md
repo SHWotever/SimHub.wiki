@@ -44,7 +44,7 @@ You are not concerned if :
 
 Unfortunately since the incompatible driver is delivered through windows update it is harder to keep an older driver installed :
 - Recommended : Block windows drivers update so the newest driver won't get installed automatically :
-https://www.makeuseof.com/windows-stop-automatic-driver-updates (**note: while this is required to be able to install and keep the older ch340g driver this will affect any of your future devices**)
+https://www.makeuseof.com/windows-stop-automatic-driver-updates (**note: while this is required to be able to install and keep the older ch340g driver but this will affect any of your future devices**)
 
 - Reinstall an older driver here :  [01/30/2019, 3.5.2019.1 CH341SER driver](https://github.com/SHWotever/SimHub/files/11564977/CH341SER.zip)
 
@@ -56,5 +56,5 @@ The easiest way is to use genuine chips, it won't give you such issues.
 
 It was important for me to make a focus about not doing any shortcuts about Arduino clones. 
 
-Most clones are using perfectly genuine Chips. An Arduino clone is using the open source Arduino sources (board design ...) and is perfectly genuine. Unfortunately some manufacturers are using fake chips to save a few cents and offer "cheaper" clones than legit clones, but this should not discourage you from buying more affordable arduino clones than their Arduino sold counterparts. 
+Most clones are using perfectly genuine Chips. An Arduino clone is using the open source Arduino sources (board design ...) and is perfectly genuine. Unfortunately some manufacturers are using fake chips to save a few cents and offer "cheaper" clones than legit clones, but this should not discourage you from buying more affordable arduino clones than their Arduino sold counterparts. Obviously buying Original Arduinos directly from the Arduino company will ensure you all the chips are genuine.
 
