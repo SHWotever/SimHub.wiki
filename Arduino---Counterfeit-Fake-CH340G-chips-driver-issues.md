@@ -1,4 +1,4 @@
-**Important : These messages do not indicate that the CH340G chip is fake as it can't be detected automatically. The message is only intended to catch your attention about potential issues linked to fake CH340G chips.**
+**Important : These messages do not indicate that the CH340G chip is fake as it can't be detected automatically. These messages are only intended to catch your attention about potential issues linked to fake CH340G chips.**
 
 If your arduino is not recognized anymore by simhub or you can't use it you might be victim of a fake CH340G chip.
 
