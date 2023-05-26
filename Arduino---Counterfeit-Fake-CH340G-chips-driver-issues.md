@@ -58,5 +58,7 @@ The easiest way is to use genuine chips, it won't give you such issues.
 
 It was important for me to make a focus about not doing any shortcuts about Arduino clones. 
 
-Most clones are using perfectly genuine Chips. An Arduino clone is using the Open Source Arduino design (board design ...) and is perfectly genuine. Unfortunately some manufacturers are using fake chips to save a few cents and offer "cheaper" clones than legit clones, but this should not discourage you from buying more affordable arduino clones than their Arduino sold counterparts. Obviously buying Original Arduinos directly from the Arduino company will ensure you all the chips are genuine.
+Most clones are using perfectly genuine Chips. An Arduino clone is using the Open Source Arduino design (board design ...) and is perfectly genuine. Unfortunately some manufacturers are using fake chips to save a few cents and offer "cheaper" clones than legit clones. But this should not discourage you from buying more affordable arduino clones than their Arduino sold counterparts. 
+
+Obviously buying Original Arduinos directly from the Arduino store will ensure you all the chips are genuine, that guarantee comes at a price.
 
