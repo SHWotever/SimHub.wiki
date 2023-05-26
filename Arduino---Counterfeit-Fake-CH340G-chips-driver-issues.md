@@ -18,9 +18,9 @@ In the context of SimHub use, a warning will appear in two cases when a CH340G c
 
 # Am I concerned by this warning ? 
 
-You are concerned if  : 
+You might be concerned if  : 
 - Your Arduino was programmed previously with the simhub sketch and is using the CH340G chip and is suddenly not working.
-- Your Arduino can't be programmed anymore with the simhub sketch setup tool or the Arduino IDE and is using the CH340G chip.
+- Your Arduino can't be programmed anymore with the simhub sketch setup tool or the Arduino IDE and is using the CH340G chip or can't be recognised by Simhub despite having the correct sketch loaded.
  
 You are not concerned if : 
 - The serial port using this chip is intended for a different use than SimHub. In such case it's highly recommended to exclude it from scanning using the scan options : https://github.com/SHWotever/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts . (Note : To clear the information message simply restart SimHub)
