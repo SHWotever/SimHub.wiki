@@ -42,13 +42,22 @@ You are not concerned if :
 
 # How to workaround issues with fake chips :
 
-## Rollback to an older driver : 
+## Rollback to an older driver manually : 
 
 Unfortunately since the incompatible driver is delivered through windows update it is harder to keep an older driver installed :
 - Recommended : Block windows drivers update so the newest driver won't get installed automatically :
 https://www.makeuseof.com/windows-stop-automatic-driver-updates (**note: while this is required to be able to install and keep the older ch340g driver but this will affect any of your future devices**)
 
 - Reinstall an older driver here :  [01/30/2019, 3.5.2019.1 CH341SER driver](https://github.com/SHWotever/SimHub/files/11564977/CH341SER.zip)
+
+## Uninstall and block the specific driver update :
+
+You can find a fix I assembled here to automate driver rollback and specific driver update blocking. To make it short it :
+- Installs the 2019 driver
+- Locates and uninstalls the 2023 driver
+- Use windows update api to locate and block the drivers update specifically for the CH340 (Unfortunately the api does not give the driver version to be installed so any pending updates targeting CH340 will be blocked).
+
+You can download it here : https://github.com/SHWotever/FakeCH340DriverFixer/
 
 ## Buy an arduino(or arduino clone) using genuine chip.
 
