@@ -1,5 +1,5 @@
 # SimHub general
-- Downloads : [http://www.simhubdash.com/](http://www.simhubdash.com/) or https://github.com/SHWotever/SimHub/releases
+- Downloads : [https://www.simhubdash.com/download-2/](http://www.simhubdash.com/) or https://github.com/SHWotever/SimHub/releases
 - [SimHub general troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Troubleshootings)
 - [Troubleshoot Dashstudio Web access](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access)
 - [TroubleShoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
