@@ -27,7 +27,7 @@ To enable telemetry on consoles :
 All  [the troubleshooting tips](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#troubleshooting) given in this article applies.
 The following games are working on consoles : 
 - Forza Motorsport 7
-- Forza Horizon 4 
+- Forza Horizon 4 (except on XBOX X which is broken)
 - F1 games supporting udp telemetry
 - PCARS 2 using UDP telemetry mode. PCars2 UDP mode can be enabled by clicking on "Game config" and choosing "UDP" 
 
