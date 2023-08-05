@@ -64,6 +64,8 @@ If somehow the game connection does not works here a review list :
 
 - XBox Game Pass versions of the games might have telemetry locked preventing simhub to receive it.If you are using an xbox game pass version, the Forza solution using [Windows 8 AppContainer Loopback Utility](https://github.com/SHWotever/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#forza-horizon-5--forza-horizon-4--motorsport-7) can help.
 
+- For UDP games VPNs software can "catch" all the traffic and block telemetry data communication from the game to simhub, please make sure to disable/uninstall such VPN to check that they are not faulty.
+
 - For UDP games like codemasters, to ensure another app is not conflicting, try to change the UDP port in simhub settings
      - With the game closed, change the udp port  (set it to 29000 for instance), then make simhub configure the game when offered or configure the game manually :
 
