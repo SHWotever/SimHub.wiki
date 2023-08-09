@@ -172,7 +172,7 @@ download link : https://github.com/RoccoC/DiRTTelemetryErrorFix/raw/master/bin/D
 Alternatively you can use this permanent fix : https://www.simhubdash.com/downloads/Dirt3TelemetryFixPatcher.zip, this will patch the game and avoid running any additionnal exe along the game.
 
 ### ETS2 / ATS
-
+- The telemetry plugin **exclusively work on x64 version of the game**. In steam make sure to pick the x64 variant or make it the default in the steam game properties.
 - Make sure you have a SDK warning at ATS/ETS2 startup, **DON'T DISMISS IT, press ok, otherwise the plugin won't work**
 - Install C++ redistrubuable for VS2012 x64 : https://download.microsoft.com/download/D/3/B/D3B72629-7D95-49ED-A4EC-7FF105754124/VSU4/vcredist_x64.exe
 - Some other telemetry apps use a fork of the original telemetry plugin, sadly they are not compatible with the one used with Simhub, please remove them to make SimHub work.
