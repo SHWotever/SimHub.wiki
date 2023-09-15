@@ -13,7 +13,8 @@ Overall using this sketch is not the only way to do and is not intended to const
 
 ## Download
 
-The required sketch and utility can be downloaded here : https://www.simhubdash.com/official/ProMicroSimhubStandardLedDriver.zip
+The required sketch and utility can be downloaded here : https://www.simhubdash.com/official/ProMicroStandard/ProMicroSimhubStandardLedDriver_v1.1.zip
+- 15/09/2023 v1.1 Update : added unique id support (allowing multiple device instances of the same kind)
 
 ## Sketch features overview
 
