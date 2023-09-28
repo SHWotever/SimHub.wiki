@@ -15,9 +15,9 @@ Where to buy ?
 
 ![](https://i.imgur.com/gGQQyJr.png)
 
-**WARNING : The following link has been tested successfully, AX206 is a hacked photoframe, meaning the firmware could vary and not work properly**
+**WARNING :AX206 is a hacked photoframe, meaning the firmware could vary and not work properly**
 **There have been a couple of reports of non working screens, I do not recommend buying it until potential firmware variations has been been clarified.**
-- AX206 : https://aliexpress.com/item/1005002358370951.html?spm=a2g0s.9042311.0.0.51586c37osr4ZA
+
 
 ![](https://i.imgur.com/JHIGwFQ.jpg)
 
