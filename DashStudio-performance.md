@@ -2,15 +2,11 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 
 > _"My computer is a "beast", I don't see why I would have to care about performances"_ ... As counterintuitive as it may feel, the better is your computer, the best you can use the last few free ressource bits of your GPU for your game and prevent Simhub from running correctly. Following the advices listed below will allow to let it "breath".`
 
-
-
 - Overall if your game configuration doesn't leave GPU power to SimHub (by using FPS limiter, enabling vsync, appropriate game quality settings...) SimHub won't render properly, on a safe side make sure that your GPU load is not above 90-95% load when running the game but not SimHub (Task manager now gives that information, or any of your favourite system monitoring utility).
 
 - GSync or free sync can block simhub rendering when configured to sync both desktop and fullscreen apps (configure it back to default for fullscreen apps only), you can also configure exceptions for simhub in the driver control panel.
 
 - When using overlays, reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
-
-
 
 
 - Disable any "game focus" utility (windows game mode, Norton game optimizer), those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work.
