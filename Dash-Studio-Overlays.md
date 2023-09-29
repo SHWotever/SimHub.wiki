@@ -21,9 +21,9 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows 
 
 - GSync or free sync can block simhub rendering when configured to sync both desktop and fullscreen apps (configure it back to default for fullscreen apps only), you can also configure exceptions for simhub in the driver control panel.
 
-- Overall if your game configuration doesn't leave GPU power to SimHub (by using FPS limit, vsync, appropriate game quality settings...) SimHub won't render properly, on a safe side make sure that your GPU load is not above 90-95% load when running the game but not SimHub (Task manager now gives that information, or any of your favourite system monitoring utility).
+- Overall if your game configuration doesn't leave GPU power to SimHub (by using FPS limiter, vsync, appropriate game quality settings...) SimHub won't render properly, on a safe side make sure that your GPU load is not above 90-95% load when running the game but not SimHub (Task manager now gives that information, or any of your favourite system monitoring utility).
 
-- Disable any "game focus" utility (windows game mode, Norton game optimizer), those applications will eventually block any other applications to have the required CPU/GPU to do the required work.
+- Disable any "game focus" utility (windows game mode, Norton game optimizer), those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work.
 
 - If despite all those settings rendering is still slow make sure to disable third party plugins in SimHub settings to ensure one of them is not the culprit by disabling them.
 
