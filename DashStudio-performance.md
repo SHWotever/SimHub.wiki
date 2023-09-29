@@ -1,5 +1,3 @@
-# Performances
-
 SimHub overlays and dashboards are not using d3d graphic hack, it's a series of borderless windows shown over or aside the game. In these conditions the result can vary a lot depending of your hardware/game settings and the GPU/CPU load. 
 
 > _"My computer is a "beast", I don't see why I would have to care about performances"_ ... As counterintuitive as it may feel, the better is your computer, the best you can use the last few free ressource bits of your GPU for your game and prevent Simhub from running correctly. Following the advices listed below will allow to let it "breath".`
