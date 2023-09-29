@@ -16,6 +16,7 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows 
 
 - Try to enable the HTML rending mode of simhub (accessible by clicking on the gear on each overlay)
 
+
 ![image](https://github.com/SHWotever/SimHub/assets/2207331/759dc7b7-2b01-4463-bf1b-f31a6ee22e76)
 
 - GSync or free sync can block simhub rendering when configured to sync both desktop and fullscreen apps (configure it back to default for fullscreen apps only), you can also configure exceptions for simhub in the driver control panel.
@@ -27,6 +28,7 @@ SimHub overlays are not a d3d graphic hook, it's a series of borderless windows 
 - If despite all those settings rendering is still slow make sure to disable third party plugins in SimHub settings to ensure one of them is not the culprit by disabling them.
 
 - _"My computer is a "beast", I don't see why I would have to care about performances"_ ... As counterintuitive as it may feel, the better is your computer, the best you can use the last few free ressource bits of your GPU for your game and prevent Simhub from running correctly. Following the advices listed above will allow to let it "breath".
+
 
 # Overlays size limit
 
