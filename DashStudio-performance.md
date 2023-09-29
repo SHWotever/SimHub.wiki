@@ -10,17 +10,18 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 
 - When using overlays, reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 
-- Try to enable the HTML rending mode of simhub (accessible by clicking on the gear on each overlay/dash), this can be configured globally or per dashbaord/overlay
 
-![image](https://github.com/SHWotever/SimHub/assets/2207331/759dc7b7-2b01-4463-bf1b-f31a6ee22e76)
 
 
 - Disable any "game focus" utility (windows game mode, Norton game optimizer), those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work.
 
-- If despite all those settings rendering is still slow make sure to disable third party plugins in SimHub settings to ensure one of them is not the culprit.
+- Make sure to disable first third party plugins in SimHub settings to ensure one of them is not the culprit.
 
 - Some Dashboards/overlays are more heavy than others, the CPU/GPU requirements will increase with the complexity, try first the stock SimHub Dashboards/Overlays, they are made to be lightweight enough to cover most conditions.
 
+- Try to enable the HTML rending mode of simhub (accessible by clicking on the gear on each overlay/dash), this can be configured globally or per dashbaord/overlay
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/759dc7b7-2b01-4463-bf1b-f31a6ee22e76)
 
 
 
