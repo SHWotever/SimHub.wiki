@@ -92,6 +92,7 @@ Allows you to communicate with unsupported serial devices or build your own simp
 # Dash Studio
 
 - [Introduction](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio)
+- [Overlays and dashboards performance guide](https://github.com/SHWotever/SimHub/wiki/DashStudio-performance)
 - [Tutorial](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Creation-Tutorial)
 - [DashStudio Bindings](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio---Bindings)
 - [Keyboard Shortcuts](https://github.com/zegreatclan/SimHub/wiki/Dash-Studio-Designer-Shortcuts)
