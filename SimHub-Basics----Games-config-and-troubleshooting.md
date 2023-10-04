@@ -136,6 +136,8 @@ Example : `C:\Users\wotever\Documents\My Games\F1 2017\hardwaresettings\hardware
 
 **NB : Non legit versions of Forza games won't work.** 
 
+**Forza Horizon "steam edition" has broken telemetry, only the windows store version works**
+
 Forza uses UDP so all [general troubleshooting tips](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting#games-troubleshooting) applies.
 In addition Windows store games like Forza requires to have local network communication unlocked in windows configuration  in order to let Simhub receive telemetry. SimHub tries to unlock it, if it still does not work, you can check using a well-known utility for this purpose :
 
