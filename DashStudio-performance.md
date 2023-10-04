@@ -25,5 +25,8 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 
 ![image](https://github.com/SHWotever/SimHub/assets/2207331/759dc7b7-2b01-4463-bf1b-f31a6ee22e76)
 
+- Power plan : on notebook or sometimes desktop your power settings might reduce speed, make sure it's set to high performance :
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/12b390c3-c105-4dff-807f-00ed825058cc)
 
 
