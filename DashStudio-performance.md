@@ -29,5 +29,7 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 
 ![image](https://github.com/SHWotever/SimHub/assets/2207331/12b390c3-c105-4dff-807f-00ed825058cc)
 
+- On laptop make sure Simhub is running on the dedicated chipset by using your GPU control panel and assigning simhub to the dedicated GPU.
+
 - Antiviruses and firewalls : Windows defender is not known to cause issues, but some other vendors might interfere with both the game/simhub (avast, norton ...)
 
