@@ -6,25 +6,47 @@ SimHub supports various USB only displays,
 - AX206 based lcd (only 3.5 model has been tested yet, but other models should work)
 - Turing Smart Screen (3.5" version only)
 
-Where to buy ? 
+# AX206 WARNING
+
+AX206 is a hacked photoframe, **meaning the firmware could vary and not work properly**, Some variations have been found to miss the partial update command which makes them extremely slow (around 2FPS). Some not working at all.
+
+Impossible to give a proper buy link for a "complete firmware" at this date as sellers have proved to be swapping AX206 with "complete firmware" and AX206 with "incomplete firmware" without any clear warning or informations. 
+
+**Due to this gamble game sellers and manufacturers are inflicting us, should should only buy this screen in complete conscience of the risks ;)**
+
+On the known side about those incomplete variations, one of them is called "SmartCool", this variation does not support partial draws and will only do around 2FPS. Comparison of Smartcool (without partial refresh) and true AX206 firmware (with partial refresh) : https://www.youtube.com/watch?v=U19ELsCJD_M
+
+If your AX206 screen does not connects or keep connected, it could be due to one of those "incomplete" firmware variations
+- unplug it
+- disable partial draws option in simhub's screen options 
+- plug it back
+- If you are lucky ... it might work.
+
+# Where to buy ? 
+
+## VOCORE
 - Vocore Screen : https://vocore.io/ (You only need the "Vocore Screen" as shown on the listing)
 
 ![](https://i.imgur.com/0KPuruk.png)
 
+## USBD480
 - USBD480 : http://www.lcdinfo.com/products/usbd480-wq43.html
+
 
 ![](https://i.imgur.com/gGQQyJr.png)
 
-**WARNING :AX206 is a hacked photoframe, meaning the firmware could vary and not work properly**
-**There have been a couple of reports of non working screens, I do not recommend buying it until potential firmware variations has been been clarified.**
+## AX206
 
+No buy link see : https://github.com/SHWotever/SimHub/wiki/Dashstudio---USB-Displays/_edit#ax206-warning
 
 ![](https://i.imgur.com/JHIGwFQ.jpg)
 
+## Corsair nexus LCD
 - Corsair nexus LCD : https://www.corsair.com/fr/fr/Cat%C3%A9gories/Produits/Accessoires-%7C-Pi%C3%A8ces/CORSAIR-iCUE-NEXUS/p/CH-9910010-EU
 
 ![](https://i.imgur.com/7DyDMoT.png)
 
+## Turing Smart Screen
 - Turing Smart Screen (3.5" version only) (Aliexpress)
 
 **WARNING** The turing smart screen is a Serial port based screen, which makes it a "low refresh rate" option, it works better with slow refresh rate content, or small refreh area, a whole screen refresh takes about 3s, but SimHub only sends changed regions, allowing to make it a viable option with the appropriate content.
