@@ -12,7 +12,7 @@ AX206 is a hacked photoframe, **meaning the firmware could vary and not work pro
 
 Impossible to give a proper buy link for a "complete firmware" at this date as sellers have proved to be swapping AX206 with "complete firmware" and AX206 with "incomplete firmware" without any clear warning or informations. 
 
-**Due to this gamble game sellers and manufacturers are inflicting us, should should only buy this screen in complete conscience of the risks ;)**
+**Due to this gamble game sellers and manufacturers are inflicting us, you should only buy this screen in complete conscience of the risks ;)**
 
 On the known side about those incomplete variations, one of them is called "SmartCool", this variation does not support partial draws and will only do around 2FPS. Comparison of Smartcool (without partial refresh) and true AX206 firmware (with partial refresh) : https://www.youtube.com/watch?v=U19ELsCJD_M
 
