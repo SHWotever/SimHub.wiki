@@ -123,5 +123,3 @@ If the screen does not work with the manufacturer example
 - Avoid USB hubs if any are used to plug the screen
 
 If it still does not work you can contact Vocore support at support@vocore.io
-
-(Alternatively you can use the official manufacturer driver package including the same testing examples.)
