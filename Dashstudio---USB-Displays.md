@@ -112,11 +112,11 @@ A few vocore model does not supports properly dynamic brightness change (it will
 In order to test the screen outside of simhub you can download this archive : https://vocore.io/misc/v2scrctl-release.zip
 
 - Uncompress the file
-- Go inside the `examples` folder and start `testscreen.bat`
-- The screen should light up and display a basic bitmap.
+- Go inside the `v2scrctl` folder and start `v2scrctl.exe`
+- The screen should light up and display the vocore logo.
 
 If the screen does not work with the manufacturer example
-- Make sure drivers are installed
+- Make sure drivers are installed (it should be out of the box since SimHub V9)
 - Try to change the usb port (ideally remove any hub, try with an usb 2.0 port)
 - Try to change the usb cable
 - Check that there is no parasites around (DD...).
