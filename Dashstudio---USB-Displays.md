@@ -109,15 +109,15 @@ A few vocore model does not supports properly dynamic brightness change (it will
 
 ### Vocore testing
 
-In order to test the screen outside of simhub you can download this archive : https://www.simhubdash.com/Drivers/v2touch-win64-simhub.zip ,it's the same as the manufacturer demo package, but it contains the required dependencies to make it work out of box.
+In order to test the screen outside of simhub you can download this archive : https://vocore.io/misc/v2scrctl-release.zip
 
 - Uncompress the file
 - Go inside the `examples` folder and start `testscreen.bat`
 - The screen should light up and display a basic bitmap.
 
 If the screen does not work with the manufacturer example
-- Make sure drivers are installed (see configuration above)
-- Try to change the usb port
+- Make sure drivers are installed
+- Try to change the usb port (ideally remove any hub, try with an usb 2.0 port)
 - Try to change the usb cable
 - Check that there is no parasites around (DD...).
 - Avoid USB hubs if any are used to plug the screen
