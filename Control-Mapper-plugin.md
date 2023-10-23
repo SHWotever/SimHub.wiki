@@ -17,7 +17,7 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
 * Currently only buttons and POV's are supported, in a future update it's planned to get up to 6 axis mostly targeting wheels clutch paddles.
 * To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
 * XInput devices (XBOX one controller etc ...) won't work properly : it's a limitation of windows not sending inputs to background applications.
-* Currently unique wheels when plugged through a base (fanatec, thrustmaster ...) are not detected as separate devices, except for Simucube which is handled since SimHub 8.3.0.
+* Currently unique wheels when plugged through a base (thrustmaster ...) are not detected as separate devices, except for Simucube and Fanatec which are handled since SimHub 8.3.0.
 
 # Get Started
 
