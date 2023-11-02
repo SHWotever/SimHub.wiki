@@ -87,3 +87,15 @@ If you have troubles locating the correct output or getting a proper output :
 - Test each output plug using headphones and "test now" buttons inside SimHub, it's the easiest, and fastest way to ensure the sound is outputting
 - Make sure your amplifier is correctly plugged and working by playing some musing using your phone for instance.
 - Make sure your sound card does not require to configure channels on both windows and the driver control panel (refer to your sound card manual)
+
+### Troubleshoot sound card issues 
+- Drivers : bad/missing drivers installed, simhub uses waspi, an advanced api for reducing latency even if windows can send a test sound it does not necessarily means waspi is working, uninstalling properly the driver and reinstalling it helps in such case.
+- USB issues/power/bandwidth : in case of USB sound card, it can be affected by cable/bandwidth/usb issues (once again testing with windows is not determinant as it does not uses every channels at once)  :
+  - Try with another usb cable
+  - Try to change the usb port (ideally remove any usb hub), if it's already connected to the motherboard try to move it away of any high bandwidth devices (webcams, mics etc ...)
+- Defective USB card, it sometimes happens, even more on cheap USB integrated amplifiers. This time testing the sound card with windows would give some clues
+- Defective power transformer : in the case of an amp with integrated sound card, if the amp transformer is defective it can break usb communication as soon as the sound card gets initialized.
+- Other devices bad driver : sometimes some audio soundcard/device (virtual sound card ...) comes with bad drivers and will affect other devices which were working previously, try to disable your sound cards one by one (run mmsys cpl and then you can right click on each one to disable it)
+- Exclusive mode : One of the most common issue, if you use some virtual mixers (IE Voicemeeter) software they can take the sound card in exclusive mode and prevent any direct connection. Make sure your sound card is free from any of these usages. you can also through mmsys.cpl disable exclusive mode : in your device properties advanced statistics tab uncheck allow exclusive usage.
+- Audio enhancements : once gain in mmsys.cpl, in your devices properties make sure that any enhancements are disabled.
+- Inappropriate Default audio quality : once again through mmsys.cpl , in your device properties advanced statistics tab make sure the quality is set to 16bits 48000hz (DVD quality)
