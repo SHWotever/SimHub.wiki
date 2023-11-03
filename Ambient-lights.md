@@ -48,9 +48,9 @@ https://www.amazon.fr/gp/product/B08VDBCJXC/ref=ppx_yo_dt_b_search_asin_title?ie
 
 ## Govee Lights
 
-Since simhub 8.3.0 "Razer chroma" compatible govee lights are supported.
+Since simhub 8.3.0 "dreamview" compatible govee lights are supported.
 
-- Your device must be "Razer chroma" compatible : see list here https://www.govee.com/desktop/devices
+- Your device must be "dreamview" compatible : see list here https://www.govee.com/desktop/devices (only trust this list and verify the model you are buying is listed)
 - Make sure to enable Lan control from the mobile app for each device you want to control. Devices must be connected to your home wifi.
 
 Restrictions/known govee issues/FAQ :
