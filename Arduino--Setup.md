@@ -1,6 +1,6 @@
 # Recommended Arduinos
 
-- Arduino UNO or clone
+- Arduino UNO R3 or clone (Uno R4 is not supported)
 - Arduino NANO v3 (ATmega328) or clone
 - Arduino MEGA (ATmega2560) or clone
 - Arduino Pro MICRO **5V/16Mhz** or clone (Some features such as Tachometer are not supported due to library incompatibility)
