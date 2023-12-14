@@ -39,7 +39,7 @@ Allows you to define a "goodbye" message. This message will be sent straight bef
 NB : In case of serial port error (disconnect, connection loss) it won't be sent.
 
 ### Update messages
-Messages sent to communicate with the device. You can have multiple messages with multiple frequencies. As a general rule of thumb empty messages won't be sent.
+Messages sent to communicate with the device. You can have multiple messages with multiple frequencies. As a general rule of thumb empty messages won't be sent. Messages are encoded in ASCII
 
 ![](https://i.imgur.com/2ZVU33H.png)
 
