@@ -126,3 +126,43 @@ If the screen does not work with the manufacturer example
 - Avoid USB hubs if any are used to plug the screen
 
 If it still does not work you can contact Vocore support at support@vocore.io
+
+# Screen and leds combinations
+
+Since SimHub 9.1.1 "composite" devices (IE leds + screen) will only get screen connected until the correct LEDs are.
+
+This is intended in order to help with device hot swapping,  save resources,  and ensure the correct device profile is being used.
+
+As a side effect, In the case you are using a screen with the **wrong profile** or an **outdated LED firmware** the screen **won't connect anymore.**
+
+**How to detect it ?** 
+- **LEDs shows as disconnected in the device "led" panel** and screen won't connect anymore 
+- The leds are still working (they are appearing as **connected in "Arduino"**)
+- The device don't even have LEDs, but there is a "LEDS" tab inside the device in SimHub
+![image](https://github.com/SHWotever/SimHub/assets/2207331/55ec3067-bf0c-43e1-81fb-0ff338895ee8)
+
+**The most common cases:**
+
+- *GSI Formula Pro Elite (either USBD480 or VOCORE)*  
+    - Make sure to have your firmware up to date : https://gomezsimindustries.com/en-fr/pages/formula-pro-elite-setup-guide see SECTION 3.3 LED FIRMWARE UPDATE
+
+- *SimCore DS5*
+   - Make sure to have your firmware up to date : https://simcore.com.au/ds5-support-page/
+
+- Grid DDU 10/DDU5
+   - Make sure to have your firmware up to date using GRID race director
+
+- *Chimaera Racing CR-5 (in opposition to "CR-5 Pro")*
+   - This device includes "arduino" LEDs and is not supported officially : make sure to use a "Generic Vocore screen" which won't expect the LEDs to be connected (**see below**).
+
+- *Any other non officially listed devices*  :
+  - If the seller/manufacturer provided you a device profile, please use it, if it does not work please contact the seller so they can provide you the appropriate device profile.
+  - Any other cases : Please use a "standalone" "Generic Vocore screen" or "Generic USBD480 screen" (Statistically Vocore is the most common now) instead of a randomly picked device profile (**see below**).
+
+**How to add a "Generic VOCORE screen" or "Generic USBD480 screen"**
+
+- Click on **add device**, 
+- Type **Generic** in the search box
+- Pick either a "**Generic Vocore Screen (4",4.3",5",6.8")**" or the correct USBD480 variation ( with or without touch)
+- The screen will now connect with the new device profile
+![image](https://github.com/SHWotever/SimHub/assets/2207331/411509e6-ccb3-4e16-a3c8-44ad4edc22eb)
