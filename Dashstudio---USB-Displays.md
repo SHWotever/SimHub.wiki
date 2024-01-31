@@ -17,9 +17,12 @@ Impossible to give a proper buy link for a "complete firmware" at this date as s
 On the known side about those incomplete variations, one of them is called "SmartCool", this variation does not support partial draws and will only do around 2FPS. Comparison of Smartcool (without partial refresh) and true AX206 firmware (with partial refresh) : https://www.youtube.com/watch?v=U19ELsCJD_M
 
 If your AX206 screen does not connects or keep connected, it could be due to one of those "incomplete" firmware variations
-- unplug it
-- disable partial draws option in simhub's screen options 
-- plug it back
+- Unplug it
+- Disable partial draws option in simhub's screen options 
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/8e357dbf-92ae-4ef0-a13e-49eb406a08e4)
+
+- Plug it back
 - If you are lucky ... it might work.
 
 # Where to buy ? 
