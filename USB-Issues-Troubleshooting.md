@@ -1,0 +1,29 @@
+Sim Racing quickly ends with various situations where usb can fail during the activity. But with a good device and wiring management nothing can't be solved. 
+
+The various potential symptoms :
+- Screen quickly disconnecting and reconnecting
+- Screen quickly disconnecting and reconnecting and being offseted (Vocore specific)
+- Screen freezing and never reconnecting
+- USB Sound cards or devices disappearing when entering the game.
+
+Quick well known issues list :
+- With a Vocore screen, screen get shifted : it's an usb instability
+- With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
+- With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
+
+What to review :
+- Make sure to have good USB shielded cables. 
+- Make sure to have good usb hub or avoid it if possible (powered usb3 hubs are generally more reliable nowadays, but in case of issue make sure to put it out of the equation. 
+- Keep cautious with USB spiral cables, they are cute, but  ... they are usually really lengthy and prone to issues.
+- Keep away from EMI : motion, direct drive, amplifiers : route usb cables far away from those parasites generators.
+- Still in the EMI isolation range : adding some ferrite cores, or using cables with them preinstalled can solve some issues (For instance DDUs installed on top of a direct drive base.
+- Spread the load over multiple usb ports. This is particularly important for USB sound cards or USB screens, usb bandwidth is not infinite and overloading an usb root can lead to two major symptoms : 
+    - Slow down in the best case 
+    - Random devices disconnections (for instance a sound card, a mouse, or any random device can get disconnected)
+- If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
+
+
+
+
+
+
