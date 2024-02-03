@@ -21,6 +21,7 @@ What to review :
     - Slow down in the best case 
     - Random devices disconnections (for instance a sound card, a mouse, or any random device can get disconnected)
 - If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
+- Try to switch to an USB2 port
 
 
 
