@@ -30,7 +30,7 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 
 **Arduino specific :**
 
-Arduino being DIY by nature, faulty hardware (motor shields etc ...) or soldering can cause disconnects.
+Arduino being DIY by nature, faulty hardware (motor shields, power source, insufficient power etc ...) or soldering can cause disconnects.
 
 
 
