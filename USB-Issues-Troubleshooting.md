@@ -5,6 +5,7 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - Screen quickly disconnecting and reconnecting and being offseted (Vocore specific)
 - Screen freezing and never reconnecting
 - USB Sound cards or devices disappearing when entering the game.
+- Arduino randomly diconnecting
 
 **Quick well known issues list :**
 - With a Vocore screen, screen get shifted : it's an usb instability
@@ -24,7 +25,8 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
 - Try to switch to an USB2 port
 
-
+**Arduino specific :**
+Arduino being DIY by nature, faulty hardware (motor shields etc ...) or soldering can cause disconnects.
 
 
 
