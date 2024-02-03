@@ -10,6 +10,7 @@ Quick well known issues list :
 - With a Vocore screen, screen get shifted : it's an usb instability
 - With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
 - With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
+- Vocore MPRO version : early firmware versions were buggy, make sure to update it https://vonger.cn/?p=15462
 
 What to review :
 - Make sure to have good USB shielded cables. 
