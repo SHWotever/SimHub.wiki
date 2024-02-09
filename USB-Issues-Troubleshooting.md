@@ -5,7 +5,7 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - Screen quickly disconnecting and reconnecting
 - Screen quickly disconnecting and reconnecting and being offseted (Vocore specific)
 - Screen freezing and never reconnecting
-- USB Sound cards or devices disappearing when entering the game.
+- USB Sound cards or devices randomly disappearing when entering the game.
 - Arduino randomly diconnecting
 
 **Quick well known issues list :**
