@@ -9,6 +9,8 @@
 - [Led editor guide](https://github.com/SHWotever/SimHub/wiki/LED-Editor-guide)
 - [How to copy all your SimHub settings to another computer.](https://github.com/SHWotever/SimHub/wiki/Copy-SimHub-configuration-to-another-computer)
 - [SimHub Translation](https://github.com/SHWotever/SimHub/wiki/SimHub---Translation)
+- [Plugin and extensions SDKs](https://github.com/SHWotever/SimHub/wiki/Plugin-and-extensions-SDKs)
+
 # Supported games and data
 
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
