@@ -1,6 +1,7 @@
 # SimHub general
 - Downloads : [https://www.simhubdash.com/download-2/](http://www.simhubdash.com/) or https://github.com/SHWotever/SimHub/releases
 - [SimHub general troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Troubleshootings)
+- [Antivirus false positive ? What to do ?](https://github.com/SHWotever/SimHub/wiki/Antivirus-false-positives)
 - [Troubleshoot Dashstudio Web access](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-Dashstudio-Web-access)
 - [Troubleshoot Serial Ports conflicts with other hardware (button box, wheel ...)](https://github.com/zegreatclan/SimHub/wiki/Troubleshoot-other-hardware-Serial-ports-conflicts)
 - [Troubleshoot USB issues/conflicts](https://github.com/SHWotever/SimHub/wiki/USB-Issues-Troubleshooting)
