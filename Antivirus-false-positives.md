@@ -1,6 +1,8 @@
 # Note about antiviruses false positives
 
-The recent bad habit of windows defender and some other antiviruses to falsely claim any new release as "malicious"  makes really harder to distribute new versions : antivirus tends to falsely detect fresh SimHub version for a couple of hours then clears it. The issue tends to get amplified due the vast variety of telemetry reading methods included in SimHub (UDP, TCP, Shared memory, direct memory access, telemetry plugins injection...)
+The recent bad habit of windows defender and some other antiviruses to falsely claim any new release as "malicious"  makes really harder to distribute new versions : antivirus tends to falsely detect fresh SimHub version for a couple of hours then clears it. 
+
+The issue tends to get amplified due the vast variety of telemetry reading methods included in SimHub (UDP, TCP, Shared memory, direct memory access, telemetry plugins injection...)
 
 Unfortunately this will get worse and worse, it's called _Reputation based_, _AI detection_ , _small developers bullying_ (... strike the useless mention), and to make it simple it consists to mark most fresh exe as "malicious" with various intimidating detection names.
 
