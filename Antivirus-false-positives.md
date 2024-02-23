@@ -4,7 +4,7 @@ The recent bad habit of windows defender and some other antiviruses to falsely c
 
 Unfortunately this will get worse and worse, it's called _Reputation based_, _AI detection_ , _small developers bullying_ (... strike the useless mention), and to make it simple it consists to mark most fresh exe as "malicious" with various intimidating detection names.
 
-Each new version is submitted prior to release to [Virustotal](https://www.virustotal.com/) (both zip and separate installer exe) as well as Microsoft defender to get it cleared.
+Each new version is submitted prior to release to [Virustotal](https://www.virustotal.com/) (both zip and separate installer exe) as well as [Microsoft defender](https://www.microsoft.com/en-us/wdsi/filesubmission)defender to get it cleared.
 
 
 The symptoms can be from the most obvious to more subtil, sometimes it will simply block the installer, but in some other cases it will block/delete the installed executable making SimHub unusable. 
