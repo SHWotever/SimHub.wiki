@@ -23,6 +23,8 @@ You can find a rather complete false positive report procedures list per vendor 
 
 ## I don't want to bypass my antivirus alert. In the wait what can I do ?
 
+This is perfectly legitimate and I really deplore that those almost unavoidable false positives can put any doubts about the innocuity of SimHub. 
+
 As a first step make sure to submit the false positive to your Antivirus vendor so they can fix it (see previous paragraph). 
 
 In the wait you can access all the previous releases here https://github.com/SHWotever/SimHub/releases. Older releases are usually already cleared by most antiviruses
