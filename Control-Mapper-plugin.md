@@ -12,6 +12,7 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
         * Arduino Pro micro / leonardo bridge: just plug one of those arduino boards and after a two clicks flash process, benefit of a driver less and conflict less virtual controller. 
     * A simple web interface accessible from your phone allows to do all your in game bindings avoiding tinkering with HIDHide and similar softwares to avoid double inputs.
     * SimHub internal actions bindings will use "roles" in priority allowing to bind actions independently of the actual device.
+    * Up to 6 output axis
 
 # Future evolutions and limitations
 * To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
