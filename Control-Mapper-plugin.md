@@ -14,7 +14,6 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
     * SimHub internal actions bindings will use "roles" in priority allowing to bind actions independently of the actual device.
 
 # Future evolutions and limitations
-* Currently only buttons and POV's are supported, in a future update it's planned to get up to 6 axis mostly targeting wheels clutch paddles.
 * To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
 * XInput devices (XBOX one controller etc ...) won't work properly : it's a limitation of windows not sending inputs to background applications.
 * Currently unique wheels when plugged through a base (thrustmaster ...) are not detected as separate devices, except for Simucube and Fanatec which are handled since SimHub 8.3.0.
