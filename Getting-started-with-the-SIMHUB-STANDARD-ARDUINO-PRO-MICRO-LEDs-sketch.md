@@ -1,5 +1,8 @@
 # Getting started with the SIMHUB STANDARD ARDUINO PRO MICRO LEDs sketch 
 
+**This version has been replaced by a new version  : https://github.com/SHWotever/SimHub/wiki/SIMHUB-STANDARD-ARDUINO-PRO-MICRO-sketch-V2/**
+
+
 ## Introduction
 
 This firmware (arduino pro micro sketch) is intended for small productions of commercial leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). It is intended to simplify end user device usage (at the price of a little more configuration while building the firmware.)
