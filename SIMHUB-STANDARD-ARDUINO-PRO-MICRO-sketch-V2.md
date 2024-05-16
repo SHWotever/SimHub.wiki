@@ -2,29 +2,103 @@
 
 ## Introduction
 
-This firmware (arduino pro micro sketch) is intended for small productions of commercial leds based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). It is intended to simplify end user device usage (at the price of a little more configuration while building the firmware.)
+This firmware (arduino pro micro sketch) is intended for small productions of commercial leds/matrix based devices.  It is compatible with ATmega32U4 with Arduino bootloader (Arduino pro micro, Arduino leonardo). It is intended to simplify end user device usage (at the price of a little more configuration while building the firmware.)
 
-This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port. That's why this firmware can't run on any standard arduino uno, arduino nano or arduino mega.
+This requires a dedicated PID/VID so SimHub can recognize the device without requiring the user to choose the serial port. 
+That's why this firmware can't run on any standard arduino uno, arduino nano or arduino mega.
 
 The sketch is a skeleton giving all the minimal code to make the leds work, other features like controller etc, can be added on your side.
-In order to port this protocol to another platform you can refer the the protocol description given at the end of this document.
+In order to port this protocol to another platform you can refer the the protocol as found in `protocol.h`.
 
 Overall using this sketch is not the only way to do and is not intended to constrain manufacturers, if you are building your commercial device and have already done your firmware, want a deeper integration etc ... Please contact me at https://www.simhubdash.com/simhub-contact/ so we can evaluate the possibilities.
 
-## Download
-
-The required sketch and utility can be downloaded here : https://www.simhubdash.com/official/ProMicroStandard/ProMicroSimhubStandardLedDriver_v1.1.zip
-- 15/09/2023 v1.1 Update : added unique id support (allowing multiple device instances of the same kind)
 
 ## Sketch features overview
 
-The sketch can aggregate up to 4 RGB LEDS strips (WS2812B Neopixels and/or PL9823), each one having it’s data pin, each strip can have its direction reversed. 
-Ideally LEDS must be ordered in end user logic (telemetry LEDS then buttons …)
+The sketch supports :
 
-Arduino best feature is the ability to flash it but it’s also its biggest weakness when it comes to commercial products. To reduce unwanted flashes, sketch offers a basic upload lock security.
-Upload will be locked after 15 seconds (can be customized) after the device is plugged. This can be unlocked by sending either the upload unlock command or unplugging/plugging the device.
+- Up to 4 RGB LEDS strips (WS2812B Neopixels and/or PL9823), 
+  - Each strip can have its direction reversed. Ideally LEDS must be ordered in end user logic (telemetry LEDS then buttons …)
+  - Leds can be organized in buttons or telemetry leds and reordered.
 
-## Create your firmware
+- One WS2812B Matrix
+  - With various physical layouts
+
+- 25KHZ Fans or custom implementation (**At this date the Simhub UI does not supports them yet**).
+
+- Upload/Wipe protection
+  - To reduce unwanted flashes, sketch offers a basic upload lock security. Upload will be locked after 15 seconds (can be customized) after the device is 
+plugged. This can be unlocked by sending either the upload unlock command or unplugging/plugging the device.
+
+- Automatic detection
+  - Thanks to the USB signature (name and PID VID) the device can be recognized as compliant and scanned automatically.
+  - Various built in combinations are available
+    - DEVICETYPE_LEDS_PLUS_VOCORE = Led device + VOCORE
+    - DEVICETYPE_LEDS_PLUS_USBD480 = Led device + USBD480
+    - DEVICETYPE_LEDS_PLUS_MONITOR = Led device + a windows monitor (HDMI etc ...)
+    - DEVICETYPE_MATRIX = Single matrix device
+    - DEVICETYPE_MATRIX_PLUS_LEDS = Single matrix device associated with one or more led strips
+    - DEVICETYPE_FANS = Fan device (**Not implemented yet in SimHub**)
+
+## Getting Started
+
+### Preparation 
+
+- Make sure your target Arduino is not used already
+  - Disable any devices in simhub which may already use it
+  - Recommended : Disable the arduino feature
+
+- Open the firmware builder
+  - To open the firmware builder, go in the add new device dialog and click on Create standard device firmware
+
+    ![image](https://github.com/SHWotever/SimHub/assets/2207331/e0ae443b-3259-4a6e-93ef-a3ce7b2fbbea)
+
+- Configure your firmware 
+  
+**Automatic detection**
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/c389cb91-628d-451c-bcb0-e627994da46d)
+
+Points of attention :
+- Device type : must be set to the kind of device you want, unspecified will require it to be configured manually
+- Picture URL : make sure to host your picture on a reliable host. A Github repo should give a good reliability if you don't have other solutions.
+- When automatic detection is enabled the USB name will get a prefix added (`SHd,`) which will be used to safely recognize and scan those devices without interfering with any other serial based hardware on your system)
+
+**USB Definition**
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/2442e502-e3a1-4f30-9824-aef97e2337ee)
+
+If you are building your own personal device you can use a randomly generated PID/VID, otherwise make sure to have one per device model.
+Buying a whole VID is outrageously expensive and primarily allow you to show legally the USB compliant logo on your device. 
+You can buy a guaranteed to be unique PID/VID at MCS : https://www.mcselec.com/index.php?page=shop.product_details&product_id=92&option=com_phpshop
+
+Points of attention :
+- Don't forget that simple rule : One PID/VID couple = one "product/model"
+
+
+
+**Upload protection**
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/3f9859d8-8594-46c8-bde1-177e89631e00)
+
+Protect your users from bad manipulations, once your device is ready using the upload protection will help to protect against unwanted firmware wipes.
+While this "lock" is not meant to be bullet proof, it seriously reduces the chances of flashes.
+
+**Led strips setup**
+
+![image](https://github.com/SHWotever/SimHub/assets/2207331/4b2d5b52-7bfb-4920-85da-16c7f2bad846)
+
+Points of attention : 
+- Take care of the maximum power draw, you can lock the maximum brightness either for eye comfort or power. **Warning **: a too low brightness will also reduce the color depth and accuracy
+
+**LEDs Roles**
+![image](https://github.com/SHWotever/SimHub/assets/2207331/ac44cd7a-07b7-48a2-b3d7-d77071d0b0a2)
+
+
+
+
+## Compîle yourself firmware after customization 
+
 
 ### Environment installation
 - Install a legacy Arduino IDE 1.8.X (https://www.arduino.cc/en/software)
@@ -33,59 +107,9 @@ Upload will be locked after 15 seconds (can be customized) after the device is p
 
 ### Adding a custom board to the Arduino IDE with your PID/VID
 
-- Choose/buy your USB PID/VID.
 - Go into the Arduino IDE installation folder and inside the hardware\arduino\avr folder (ie : C:\Program Files (x86)\Arduino\hardware\arduino\avr on a standard installation) 
 - Make a backup of the boards.txt file
 - Open the notepad as an administrator and edit the “boards.txt” file and add to the end the following section
-
-```ini
-##############################################################
-
-custom32u.name=Custom Atmega32U
-custom32u.vid.0=0x2341
-custom32u.pid.0=0x0036
-custom32u.vid.1=0x2341
-custom32u.pid.1=0x8036
-custom32u.vid.2=0x2A03
-custom32u.pid.2=0x0036
-custom32u.vid.3=0x2A03
-custom32u.pid.3=0x8036
-
-custom32u.upload.tool=avrdude
-custom32u.upload.protocol=avr109
-custom32u.upload.maximum_size=28672
-custom32u.upload.maximum_data_size=2560
-custom32u.upload.speed=57600
-custom32u.upload.disable_flushing=true
-custom32u.upload.use_1200bps_touch=true
-custom32u.upload.wait_for_upload_port=true
-
-custom32u.bootloader.tool=avrdude
-custom32u.bootloader.low_fuses=0xff
-custom32u.bootloader.high_fuses=0xd8
-custom32u.bootloader.extended_fuses=0xcb
-custom32u.bootloader.file=caterina/Caterina-Leonardo.hex
-custom32u.bootloader.unlock_bits=0x3F
-custom32u.bootloader.lock_bits=0x2F
-
-custom32u.build.mcu=atmega32u4
-custom32u.build.f_cpu=16000000L
-custom32u.build.vid=0x8881
-custom32u.build.pid=0x8882
-custom32u.build.usb_product="My device name"
-custom32u.build.board=AVR_LEONARDO
-custom32u.build.core=arduino
-custom32u.build.variant=leonardo
-custom32u.build.extra_flags={build.usb_flags}
-```
-
-- Edit the pasted code and modify the following lines to set your own values : 
-
-```ini
-custom32u.build.vid=0x8881
-custom32u.build.pid=0x8882
-custom32u.build.usb_product="My device name"
-```
 
 - Save the file
 
