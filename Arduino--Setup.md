@@ -1,3 +1,7 @@
+# Alternatives
+
+Arduino support is mainly targeting DIY projects. If you want a more integrated alternative using ATMEGA32U4 (with pictures, simhub device format) device please look at https://github.com/SHWotever/SimHub/wiki/SIMHUB-STANDARD-ARDUINO-PRO-MICRO-sketch-V2
+
 # Recommended Arduinos
 
 - Arduino UNO R3 or clone (Uno R4 is not supported)
