@@ -1,7 +1,7 @@
 # Introduction
 
 SimHub supports various USB only displays, 
-- VOCORE (4", 4.3" and 5")
+- VOCORE (4", 4.3" and 5",6.8", 3.4 Round)
 - USBD480-WQ40 (and most variations available on the market, except the outdated Z1 sim wheel display)
 - AX206 based lcd (only 3.5 model has been tested yet, but other models should work)
 - Turing Smart Screen (3.5" version only)
