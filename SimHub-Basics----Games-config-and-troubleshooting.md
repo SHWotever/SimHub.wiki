@@ -5,14 +5,14 @@
 
 When a game requires configuration you will find instructions directly accessible from SimHub : 
 
-![](https://i.imgur.com/f19LdvO.png)
-![](https://i.imgur.com/48PXZX2.png)
+![](https://i.imgur.com/W4IuJV3.png)
+![image](https://github.com/user-attachments/assets/d3d22bec-118f-4de6-bd6e-d3f9670c18d1)
 
 ## Automatic game configuration
 
 If the game has been detected as installed and SimHub has the ability to configure the game for you, you will see the following message allowing to install the plugin or configure the game : 
 
-![](https://i.imgur.com/B1ZEjym.png)
+![image](https://github.com/user-attachments/assets/5b496fd0-c99d-4f0d-b48a-bf552aa8d43b)
 
 ## About consoles configuration
 
@@ -43,7 +43,7 @@ The following games are working on consoles :
 
 After entering in a race, Switch to SimHub and you will see in the title "Game connected" (Most of the games Simhub will show as disconnected while you are in the menus)
 
-![](https://i.imgur.com/uwwcPMF.png)
+![image](https://github.com/user-attachments/assets/d022768b-5b66-4353-8500-5ca0265779f2)
 
 ## Troubleshooting steps
 
