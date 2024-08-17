@@ -29,7 +29,9 @@ Note : Simhub motion is made to give you access easier to much a more reactive m
 - Spread the load over multiple usb ports. This is particularly important for USB sound cards or USB screens, usb bandwidth is not infinite and overloading an usb root can lead to two major symptoms : 
     - Slow down in the best case 
     - Random devices disconnections (for instance a sound card, a mouse, or any random device can get disconnected)
-- prope
+- Proper grounding of the simulator or emi sources, you can find some guides about grounding here : 
+  - https://support.gomezsimindustries.com/portal/en/kb/articles/understanding-emi-and-grounding
+  - https://youtu.be/zaxRZ6Rl-Qw?si=vZi0F8kLTkabfmiu https://youtu.be/Lw0mvfodSmc?si=gxdmziPML8_Yoa4i
 - If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
 - Try to switch to an USB2 port
 
