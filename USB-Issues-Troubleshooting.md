@@ -7,6 +7,9 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - Screen freezing and never reconnecting
 - USB Sound cards or devices randomly disappearing when entering the game.
 - Arduino randomly diconnecting
+- Motion controller disconnecting in a middle of a session.
+
+Note : Simhub motion is made to give you access easier to much a more reactive motion and the related EMI are likely not to be seen when making slower moves (IE : another software). 
 
 **Quick well known issues list :**
 
@@ -14,6 +17,7 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
 - With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
 - Vocore MPRO version : early firmware versions were buggy, make sure to update it https://vonger.cn/?p=15462
+- Motion error "a device attached to the system is not functioning", or "access to the serial port XX is denied" until you unplug and plug back the controller.
 
 **What to review :**
 
@@ -25,6 +29,7 @@ Sim Racing quickly ends with various situations where usb can fail during the ac
 - Spread the load over multiple usb ports. This is particularly important for USB sound cards or USB screens, usb bandwidth is not infinite and overloading an usb root can lead to two major symptoms : 
     - Slow down in the best case 
     - Random devices disconnections (for instance a sound card, a mouse, or any random device can get disconnected)
+- prope
 - If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
 - Try to switch to an USB2 port
 
