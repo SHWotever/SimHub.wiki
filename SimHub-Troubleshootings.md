@@ -23,6 +23,16 @@ There might be other softwares using the same technology and breaking wpf, the h
 
 Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory), some antiviruses can detect simhub as a virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
 
+# I've moved manually the install directory and/or the installer can't start anymore (previous installation disk missing) 
+
+If you have moved your install directory or the disk does not exists anymore you can simply reinstall simhub using the /DIR command line switch over the installer exe specifying the new install location :
+
+```bat
+SimHubSetup_9.4.4.exe /DIR "d:\MySimHubInstall"
+```
+
+This will proceed like any regular update and replace the install location with the new one.
+
 # SimHub won't work anymore 
 
 Please follow these guides in the order they are ordered and must be executed in the given order
