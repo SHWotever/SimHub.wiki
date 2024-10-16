@@ -34,6 +34,7 @@ Note : Simhub motion is made to give you access easier to much a more reactive m
   - https://youtu.be/zaxRZ6Rl-Qw?si=vZi0F8kLTkabfmiu https://youtu.be/Lw0mvfodSmc?si=gxdmziPML8_Yoa4i
 - If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
 - Try to switch to an USB2 port
+- Bios and usb (motherboard) drivers : some usb instabilities can be triggered by a bad/obsolete BIOS or motherboard drivers, make sure to have everything up to date (warning motherboard bios update is a technical manipulation to be done at your own risks)
 
 **Arduino specific :**
 
