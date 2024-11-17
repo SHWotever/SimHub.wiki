@@ -17,7 +17,7 @@ Note : Simhub motion is made to give you access easier to much a more reactive m
 - With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
 - With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
 - Vocore MPRO version : early firmware versions were buggy, make sure to update it https://vonger.cn/?p=15462
-- Motion error "a device attached to the system is not functioning", or "access to the serial port XX is denied" until you unplug and plug back the controller.
+- Motion error "a device attached to the system is not functioning", "access to the serial port XX is denied", "The port is closed". Sometimes it can only be recovered unplugging and plugging back the controller.
 
 **What to review :**
 
