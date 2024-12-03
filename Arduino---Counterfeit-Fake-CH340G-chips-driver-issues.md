@@ -2,7 +2,7 @@
 
 If your arduino is not recognized anymore by simhub or you can't use it you might be victim of a fake CH340G chip.
 
-Recently (April 2023) a driver update delivered through windows update is breaking some fake CH340G chips (this chip is used to emulate an USB serial port to communicate with the Arduino main MCU). 
+Recently (April 2023 and november 2024) a driver update delivered through windows update is breaking some fake CH340G chips (this chip is used to emulate an USB serial port to communicate with the Arduino main MCU). 
 
 In the context of SimHub use, a warning will appear in two cases when a CH340G chip is detected:
 
