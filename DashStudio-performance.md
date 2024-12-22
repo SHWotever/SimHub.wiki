@@ -15,7 +15,7 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 - When using overlays, reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 
 
-- Disable any "game focus" utility (windows game mode, Norton game optimizer), those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work when the game is focused.
+- Disable any "game focus" utility (**Native windows game mode**, Norton game optimizer, process lasso), those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work when the game is focused.
 
 - Make sure to disable first third party plugins in SimHub settings to ensure none of them is the culprit.
 
