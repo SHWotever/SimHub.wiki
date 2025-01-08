@@ -16,7 +16,7 @@ Note : Simhub motion is made to give you access easier to much a more reactive m
 - With a Vocore screen, screen get shifted : it's an usb instability
 - With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
 - With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
-- Vocore MPRO version : early firmware versions were buggy, make sure to update it https://vonger.cn/?p=15462
+- Vocore MPRO version : early firmware versions were buggy, make sure to update it (see Vocore Firmware Update below)
 - Motion error "a device attached to the system is not functioning", "access to the serial port XX is denied", "The port is closed". Sometimes it can only be recovered unplugging and plugging back the controller.
 
 **What to review :**
@@ -39,6 +39,15 @@ Note : Simhub motion is made to give you access easier to much a more reactive m
 **Arduino specific :**
 
 Arduino being DIY by nature, faulty hardware (motor shields, power source, insufficient power etc ...) or soldering can cause disconnects.
+
+**Vocore Firmware Update**
+
+- Go to https://vocore.io/screen.html
+- Download the `latest Driver, Firmware, Tools` : https://vocore.io/misc/v2scrctl-release.zip
+- Decompress
+- Start v2scrctl\v2scrctl.exe
+- Let the screen connect and click upgrade 
+- ![image](https://github.com/user-attachments/assets/5df08892-d066-49b1-8d58-d0c4df243820)
 
 
 
