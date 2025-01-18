@@ -17,6 +17,10 @@
 - [Games config and troubleshooting](https://github.com/zegreatclan/SimHub/wiki/SimHub-Basics----Games-config-and-troubleshooting)
 - [Sharing UDP data with other applications (codemasters, forza ..)](https://github.com/zegreatclan/SimHub/wiki/Sharing-UDP-data-with-other-applications)
 
+# Motion addon
+- [Getting started](https://manual.simhubdash.com/motion-addon)
+- [Addon licence activation](https://manual.simhubdash.com/motion-addon/addon-licence-activation)
+
 # Arduino support
 
 ![](https://i.snag.gy/jH9tAk.jpg)
