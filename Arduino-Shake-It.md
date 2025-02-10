@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=0UWmvRivmQg
 
 # TIPS for any kind of boards.
 
-- Always make sure to configure the exact board model.
+- Always make sure to configure the exact board model. If it's not the correct model it won't work ! 
 - Don't try to use unsupported boards variants, each board is specific, if it's not listed in the setup tool it won't work.
 - **Always use a voltmeter to check output polarity voltage**, none of those boards are labelled "+/-" as they can all go in reverse direction. 
      - If you use fans : polarity is often critical, make sure that + is connected to the correct output using a voltmeter
