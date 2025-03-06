@@ -23,6 +23,14 @@ There might be other softwares using the same technology and breaking wpf, the h
 
 Due to the multiple ways used by simhub in order to read data from the games (UDP/TCP/In memory/Shared memory), some antiviruses can detect simhub as a virus/malware. You can report the false positive to your antivirus vendor (even if most of the time they won't care about it :( ) and white list SimHub
 
+# Disabling any third party plugin.
+
+Either in case of errors caused by a third party plugin or performance issues, you can disable in one click any third party plugins by going in the add/Remove features and click on Disable third party plugins. 
+Make sure to restart SimHub so any remaining executions traces are cleared : 
+
+![image](https://github.com/user-attachments/assets/87446b1a-19b4-4783-a989-730bfc93d106)
+
+
 # I've moved manually the install directory and/or the installer can't start anymore (previous installation disk missing) 
 
 If you have moved your install directory or the disk does not exists anymore you can simply reinstall simhub using the /DIR command line switch over the installer exe specifying the new install location :
