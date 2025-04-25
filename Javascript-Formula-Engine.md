@@ -27,7 +27,11 @@ return root["counter"];
 # Common functions
 
 It is possible to load common functions available everywhere by putting a JS file into the "JavascriptExtensions" folder, 
-A sample file is available here. As stated previously these scripts will be loaded for each binding/mapping.
+A sample file is available here.
+
+About JS script "hosting" boundaries : avoid sharing values using common scripts. For dependency and performance reasons, the JS hosting instances are "pooled", creating one engine per target scope. You have no guarantee or knowing of the final hosting engine instance for a specific formula (reused, shared ...) . "root arrays" or "run once" section, are perfectly scoped for the formula, but isolation or sharing of everything coming from the "JS extensions" (global, dashboard, profile) is not guaranteed.
+
+Each formula instance is meant to be unique but if simhub detects similar conditions, the result of a single frame could be cached if it the same script gets called many times.
 
 # Where can i use the JS engine ?
 
