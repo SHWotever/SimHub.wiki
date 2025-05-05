@@ -45,10 +45,9 @@ Sim racing often encounters USB-related issues during use. However, with proper 
 The following tips apply broadly to sim racing setups and any USB-intensive environment. Implementing even a few can significantly reduce random disconnects, noise issues, or bandwidth overloads.
 
 > ⚠️ **Important Reminder:**  
-> The device showing the problem is not always the one causing it.  
-> For example, a USB screen may freeze or disconnect, but the actual issue could stem from another device like a direct drive base leaking power or emitting EMI.  
-> Always consider the *entire USB environment* — especially large, high-powered, or poorly grounded devices — when diagnosing problems.
-
+> The device showing issues isn’t always the source.
+> Power noise or EMI from any nearby device — even non-USB (like amplifiers or motion hardware) — can disrupt USB stability.
+> Always review the full electrical environment, not just the USB chain.
 
 - **Use high-quality shielded USB cables**  
   Cheap or unshielded cables are more susceptible to EMI and signal loss. Prefer short cables (ideally under 1.5m).
