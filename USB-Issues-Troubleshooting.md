@@ -1,46 +1,114 @@
-Sim Racing quickly ends with various situations where usb can fail during the activity. But with a good device and wiring management nothing can't be solved. 
+# USB Reliability in Sim Racing
 
-**The various potential symptoms :**
+Sim racing often encounters USB-related issues during use. However, with proper **USB handling and wiring practices** (like grounding and EMI isolation), most problems can be avoided or resolved.
 
-- Screen quickly disconnecting and reconnecting
-- Screen quickly disconnecting and reconnecting and being offseted (Vocore specific)
-- Screen freezing and never reconnecting
-- USB Sound cards or devices randomly disappearing when entering the game.
-- Arduino randomly diconnecting
-- Motion controller disconnecting in a middle of a session.
 
-Note : Simhub motion is made to give you access easier to much a more reactive motion and the related EMI are likely not to be seen when making slower moves (IE : another software). 
 
-**Quick well known issues list :**
+## Common Symptoms
 
-- With a Vocore screen, screen get shifted : it's an usb instability
-- With an USBD480 screen : display is jumping left and right, it's due to a bandwidth overload
-- With USB sound cards/amplifiers (nobsound ...) : when entering the race a random device (wheel, mouse, another sound card ...) will disconnect : This is an USB endpoint overload
-- Vocore MPRO version : early firmware versions were buggy, make sure to update it (see Vocore Firmware Update below)
-- Motion error "a device attached to the system is not functioning", "access to the serial port XX is denied", "The port is closed". Sometimes it can only be recovered unplugging and plugging back the controller.
+- Screen rapidly disconnecting and reconnecting  
+- Screen disconnecting/reconnecting and appearing misaligned (Vocore-specific)  
+- Screen freezing and failing to reconnect  
+- USB sound cards or other USB devices randomly disappearing when launching the game  
+- Arduino disconnecting at random  
+- Motion controller disconnecting mid-session  
 
-**What to review :**
+> **Note:** SimHub Motion is designed to deliver very responsive feedback, which may expose EMI-related issues that are less noticeable with slower-moving platforms (e.g., when using other software).
 
-- Make sure to have good USB shielded cables. 
-- Make sure to have good usb hub or avoid it if possible (powered usb3 hubs are generally more reliable nowadays, but in case of issue make sure to put it out of the equation. 
-- Keep cautious with USB spiral cables, they are cute, but  ... they are usually really lengthy and prone to issues.
-- Keep away from EMI : motion, direct drive, amplifiers : route usb cables far away from those parasites generators.
-- Still in the EMI isolation range : adding some ferrite cores, or using cables with them preinstalled can solve some issues (For instance DDUs installed on top of a direct drive base).
-- Spread the load over multiple usb ports. This is particularly important for USB sound cards or USB screens, usb bandwidth is not infinite and overloading an usb root can lead to two major symptoms : 
-    - Slow down in the best case 
-    - Random devices disconnections (for instance a sound card, a mouse, or any random device can get disconnected)
-- Proper grounding of the simulator or emi sources, you can find some guides about grounding here : 
-  - https://support.gomezsimindustries.com/portal/en/kb/articles/understanding-emi-and-grounding
-  - https://youtu.be/zaxRZ6Rl-Qw?si=vZi0F8kLTkabfmiu https://youtu.be/Lw0mvfodSmc?si=gxdmziPML8_Yoa4i
-- If you bought a ready made combining screen and leds, it usually contains an usb hub inside, in this case make sure to contact the manufacturer to check this part and not void your warranty.
-- Try to switch to an USB2 port
-- Bios and usb (motherboard) drivers : some usb instabilities can be triggered by a bad/obsolete BIOS or motherboard drivers, make sure to have everything up to date (warning motherboard bios update is a technical manipulation to be done at your own risks)
 
-**Arduino specific :**
 
-Arduino being DIY by nature, faulty hardware (motor shields, power source, insufficient power etc ...) or soldering can cause disconnects.
+## Known Issues and Causes
 
-**Vocore Firmware Update**
+- **Vocore screen shifts**:  
+  Caused by USB instability  
+
+- **USBD480 display jittering**:  
+  Typically due to USB bandwidth overload  
+
+- **USB sound devices (e.g., Nobsound amplifiers)**:  
+  Can cause random disconnections (e.g., wheel, mouse) when entering a race—usually due to USB endpoint overload  
+
+- **Vocore MPRO**:  
+  Early firmware versions were unstable—make sure your device is updated (see section *Vocore Firmware Update*)  
+
+- **Motion errors** such as:  
+  - “A device attached to the system is not functioning”  
+  - “Access to the serial port XX is denied”  
+  - “The port is closed”  
+  These may only be resolved by unplugging and reconnecting the affected controller.
+
+
+## USB Best Practices for Stability
+
+The following tips apply broadly to sim racing setups and any USB-intensive environment. Implementing even a few can significantly reduce random disconnects, noise issues, or bandwidth overloads.
+
+- **Use high-quality shielded USB cables**  
+  Cheap or unshielded cables are more susceptible to EMI and signal loss. Prefer short cables (ideally under 1.5m).
+
+- **Avoid USB spiral cables**  
+  They may look nice, but they are often overly long and prone to performance issues.
+
+- **Minimize EMI exposure**  
+  Keep USB cables away from high-interference sources such as:  
+  - Motion actuators  
+  - Direct drive motors  
+  - Audio amplifiers
+
+- **Use ferrite cores**  
+  Ferrite beads suppress high-frequency interference.  
+  Either add them to existing cables or use cables that come pre-equipped — especially helpful for devices mounted near EMI sources.
+
+- **Distribute USB load across multiple ports**  
+  Don't overload a single USB controller. Spread high-bandwidth devices like USB sound cards and displays across different ports or controllers.  
+  Overloading can lead to:  
+  - Performance slowdowns  
+  - Random disconnections (mouse, wheel, audio devices, etc.)
+
+- **Use powered devices and hubs when possible**  
+  Devices that power themselves (screens, amps) are more stable. If you use hubs, ensure they are powered and connected directly to the motherboard.
+
+- **Avoid daisy-chaining USB hubs**  
+  Even with powered hubs, chaining them can cause timing or power issues. Always plug hubs directly into the PC.
+
+- **Avoid front panel USB ports for sensitive devices**  
+  These ports often have longer, thinner internal wiring and are more susceptible to EMI. Use rear motherboard ports instead.
+
+- **Try using USB 2.0 ports for some devices**  
+  Some devices (especially older ones or Arduinos) are more stable on USB 2.0 ports than on USB 3.0 or 3.1.
+
+- **Update BIOS and motherboard USB drivers**  
+  Outdated firmware or drivers can cause subtle USB issues. Be cautious with BIOS updates — always follow the manufacturer's instructions and understand the risks involved.
+
+- **Check simulator and device grounding**  
+  Improper grounding is a major source of EMI. Refer to these resources:  
+  - [Gomez Sim Industries EMI and grounding guide](https://support.gomezsimindustries.com/portal/en/kb/articles/understanding-emi-and-grounding)  
+  - [YouTube Guide #1](https://youtu.be/zaxRZ6Rl-Qw?si=vZi0F8kLTkabfmiu)  
+  - [YouTube Guide #2](https://youtu.be/Lw0mvfodSmc?si=gxdmziPML8_Yoa4i)
+
+- **Prebuilt screen + LED combo devices**  
+  These often include an internal hub. If problems occur, contact the manufacturer rather than opening it — opening the device may void your warranty.
+
+- **`[Advanced]` Disable USB power-saving features in Windows**  
+  Go to **Device Manager → USB Root Hub → Power Management**, and uncheck:  "Allow the computer to turn off this device to save power"  
+
+  >⚠️ This changes how your system manages USB power globally. It may reduce power efficiency or increase idle power consumption.
+
+- **`[Advanced]` Disable USB selective suspend**  
+  In **Control Panel → Power Options → Advanced settings → USB settings**, set **USB selective suspend** to **Disabled**.  
+
+  >⚠️ This affects all USB devices and can prevent the system from suspending inactive ports. Only recommended if you experience persistent disconnects not resolved by hardware fixes.
+
+
+
+## Arduino-Specific Tips
+
+Arduino projects are DIY by nature, and disconnects may come from:
+
+- Faulty or poor-quality motor shields  
+- Weak or unstable power sources  
+- Bad solder joints or loose connections  
+
+## Vocore Firmware Update
 
 - Go to https://vocore.io/screen.html
 - Download the `latest Driver, Firmware, Tools` : https://vocore.io/misc/v2scrctl-release.zip
