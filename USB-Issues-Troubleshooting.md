@@ -6,16 +6,18 @@ Sim racing often encounters USB-related issues during use. However, with proper 
 
 ## Common Symptoms
 
-- Screen rapidly disconnecting and reconnecting  
-- Screen disconnecting/reconnecting and appearing misaligned (Vocore-specific)  
-- Screen freezing and failing to reconnect  
-- USB sound cards or other USB devices randomly disappearing when launching the game  
-- Arduino randomly disconnecting during use
-- Motion controller disconnecting mid-session  
+- **Screen-related issues:**
+  - Screen rapidly disconnecting and reconnecting  
+  - Screen disconnecting/reconnecting and appearing misaligned *(Vocore-specific)*  
+  - Screen freezing and failing to reconnect  
 
-> **Note:** SimHub Motion is designed to deliver very responsive feedback, which may expose EMI-related issues that are less noticeable with slower-moving platforms (e.g., when using other software).
+- **Audio and peripheral issues:**
+  - USB sound cards or other USB devices randomly disappearing when launching the game  
 
-
+- **Motion controller, controller, and microcontroller issues:**
+  - Motion controller disconnecting mid-session  
+    > ⚠️ **Note:** SimHub Motion is designed to deliver very responsive feedback, which may expose EMI-related issues that are less noticeable with slower-moving platforms (e.g., when using other software).
+  - Arduino randomly disconnecting during use
 
 ## Known Issues and Causes
 
@@ -76,8 +78,7 @@ The following tips apply broadly to sim racing setups and any USB-intensive envi
 - **Try using USB 2.0 ports for some devices**  
   Some devices (especially older ones or Arduinos) are more stable on USB 2.0 ports than on USB 3.0 or 3.1.
 
-- **Update BIOS and motherboard USB drivers**  
-  Outdated firmware or drivers can cause subtle USB issues. Be cautious with BIOS updates — always follow the manufacturer's instructions and understand the risks involved.
+
 
 - **Check simulator and device grounding**  
   Improper grounding is a major source of EMI. Refer to these resources:  
@@ -87,6 +88,11 @@ The following tips apply broadly to sim racing setups and any USB-intensive envi
 
 - **Prebuilt screen + LED combo devices**  
   These often include an internal hub. If problems occur, contact the manufacturer rather than opening it — opening the device may void your warranty.
+
+- **`[Advanced]` Update BIOS and motherboard USB drivers**  
+  Outdated firmware or drivers can cause subtle USB issues. Be cautious with BIOS updates — always follow the manufacturer's instructions and understand the risks involved.
+
+  >⚠️ However, in some cases, updates may introduce regressions or new bugs. If the issue appeared after a BIOS or chipset driver update, consider rolling back if possible.  
 
 - **`[Advanced]` Disable USB power-saving features in Windows**  
   Go to **Device Manager → USB Root Hub → Power Management**, and uncheck:  "Allow the computer to turn off this device to save power"  
@@ -115,7 +121,8 @@ Arduino projects are DIY by nature, and disconnects may come from:
 - Decompress
 - Start v2scrctl\v2scrctl.exe
 - Let the screen connect and click upgrade 
-- ![image](https://github.com/user-attachments/assets/5df08892-d066-49b1-8d58-d0c4df243820)
+
+ ![image](https://github.com/user-attachments/assets/5df08892-d066-49b1-8d58-d0c4df243820)
 
 
 
