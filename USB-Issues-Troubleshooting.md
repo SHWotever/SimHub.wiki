@@ -10,7 +10,7 @@ Sim racing often encounters USB-related issues during use. However, with proper 
 - Screen disconnecting/reconnecting and appearing misaligned (Vocore-specific)  
 - Screen freezing and failing to reconnect  
 - USB sound cards or other USB devices randomly disappearing when launching the game  
-- Arduino disconnecting at random  
+- Arduino randomly disconnecting during use
 - Motion controller disconnecting mid-session  
 
 > **Note:** SimHub Motion is designed to deliver very responsive feedback, which may expose EMI-related issues that are less noticeable with slower-moving platforms (e.g., when using other software).
