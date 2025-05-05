@@ -1,4 +1,4 @@
-# USB Reliability in Sim Racing
+
 
 Sim racing often encounters USB-related issues during use. However, with proper **USB handling and wiring practices** (like grounding and EMI isolation), most problems can be avoided or resolved.
 
