@@ -19,6 +19,9 @@ Sim racing often encounters USB-related issues during use. However, with proper 
     > ⚠️ **Note:** SimHub Motion is designed to deliver very responsive feedback, which may expose EMI-related issues that are less noticeable with slower-moving platforms (e.g., when using other software).
   - Arduino randomly disconnecting during use
 
+- **Devices disconnecting when changing game or increasing FFB :**  
+  - This often correlates with increased EMI (due to different FFB shape or torque) or connector stress, which can reveal underlying weaknesses in the USB setup.
+
 ## Known Issues and Causes
 
 - **Vocore screen shifts**:  
