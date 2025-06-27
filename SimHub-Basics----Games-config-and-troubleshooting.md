@@ -16,7 +16,7 @@ If the game has been detected as installed and SimHub has the ability to configu
 
 ## About consoles configuration
 
-**Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee. None of the hardware being plugged right from a console (pedals, wheel .... will be recognised by Simhub) **
+**Please note : Simhub is conceived and maintained primarily for PC versions of the games. The following game list is "known to work" but with no guarantee. None of the hardware being plugged right from a console (pedals, wheel .... will be recognised by Simhub)**
 
 **Those instructions are describing how to connect consoles games to the Simhub PC software, You can't use any of the Simhub features without a computer running it.**
 
