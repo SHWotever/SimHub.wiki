@@ -74,6 +74,8 @@ The following tips apply broadly to sim racing setups and any USB-intensive envi
   - Performance slowdowns  
   - Random disconnections (mouse, wheel, audio devices, etc.)
 
+  If you are still "too short" in USB bandwidth, adding an additional USB PCIe card is a very good way. Hubs only shares the capacity while a card adds capacity.
+
 - **Use powered devices and hubs when possible**  
   Devices that power themselves (screens, amps) are more stable. If you use hubs, ensure they are powered and connected directly to the motherboard.
 
