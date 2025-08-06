@@ -18,6 +18,9 @@ SimHub overlays and dashboards are not using d3d graphic hack, it's a series of 
 - **When using overlays** :  
   Reduce the overlay surfaces as much as possible (space taken on the screen, even if totally transparent have an impact)
 
+- Screen FPS mismatch
+  When using multiple monitors, if they don't use all the same refresh rate, the GPU might prioritize the primary monitor (game) and refresh slowly other screens no matter the actual GPU load. Please adjust your monitors refresh rate.
+
 - **Disable any "game focus" utility** :  
   Those applications will eventually prevent any other applications to have the required CPU/GPU to do the required work when the game is focused.
   - **Native windows game mode**
