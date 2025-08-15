@@ -1,5 +1,3 @@
-# Migrating SimHub to a New Computer
-
 ## Steps
 
 1. **Backup your SimHub folder from the old computer**
