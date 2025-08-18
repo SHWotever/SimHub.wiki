@@ -1,5 +1,8 @@
 When SimHub **is already running** it's possible to control Simhub from command line
 (Feature available from Simhub 6.8.7)
+
+Note : from Simhub 9.5.6 commands can be called at initial load when relevant. 
+
 # Actions
 
 ## Minimize main window
@@ -16,6 +19,7 @@ When SimHub **is already running** it's possible to control Simhub from command 
 ```
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -exit
 ```
+
 ## Switch current game
 Changes the active game :
 ```
@@ -26,6 +30,15 @@ Examples :
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -switchgame AssettoCorsa
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -switchgame rfactor2
 ```
+
+## Start replay (9.5.6+)
+
+Select game and start an existing replay :
+```
+"C:\Program Files (x86)\SimHub\SimHubWPF.exe" -startreplay AssettoCorsa "20191023_203048.telemetry"
+```
+
+> Please note that the telemetry extension is without .json
 
 ## Trigger Action
 Triggers a simhub action by it's name :
