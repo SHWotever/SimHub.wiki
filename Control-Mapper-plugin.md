@@ -23,9 +23,8 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
 
 ## Enable the plugin 
 
-- Go in SimHub settings/plugins and enable the Control Mapper plugin : 
-![image](https://user-images.githubusercontent.com/2207331/219711674-0461d11a-eb3c-4b15-9f47-48e858b949de.png)
-- Go back to games to apply the changes
+- Go into add/remove features and enable the Control Mapper plugin : 
+<img width="1192" height="1079" alt="image" src="https://github.com/user-attachments/assets/09ca4715-6317-466d-9fd3-b097caac27d3" />
 
 ## Choose your virtual controller solution 
 
