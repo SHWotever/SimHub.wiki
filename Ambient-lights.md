@@ -58,7 +58,6 @@ Since simhub 8.3.0 "dreamview" compatible govee lights are supported.
 Restrictions/known govee issues/FAQ :
 - Only 10 independent segments maximum are available, no matter how many individual leds can be controlled from the app (it's a firmware issue)
 - Sometimes the govee lights might no connect/respond : restart your network adapter or your computer to reset the network stack.
-- Some lights 
 - Some older govee lights referenced as compatible might be older hardware revisions and won't offer lan control option.
 - Official Govee desktop FAQ : https://www.govee.com/desktop/FAQ
 - don't forget to disable any external control (Govee app, Alexa/google home integration) those would conflict and trigger blinking behaviour
