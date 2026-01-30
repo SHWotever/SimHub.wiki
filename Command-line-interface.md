@@ -31,7 +31,7 @@ Examples :
 "C:\Program Files (x86)\SimHub\SimHubWPF.exe" -switchgame rfactor2
 ```
 
-> Game codes can be found in C:\Repos\SimHubGit\SimHub\Compilation\PluginsData\ Every game used get a folder created with its own code.
+> Game codes can be found in C:\Program Files (x86)\SimHub\PluginsData Every game used get a folder created with its own code.
 
 
 ## Start replay (9.5.6+)
