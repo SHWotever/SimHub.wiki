@@ -19,6 +19,8 @@ For the following example we will use Track titan which requires the UDP port `2
 Simhub default port is usually the same as the game defaults, and so other applications. 
 To start from a good basis peek a port completely different. For instance Simhub and many applications defaults to `20777` for F1 24, so we will use `37777` which is not likely to be used by any other applications.
 
+Please note a few games like Project cars, or Gran turismo can't have their port changed in the game. In this situation use the default port for simhub, and other applications requires to have their default port changed.
+
 ### Disable/ignore target application requests to configure the game telemetry
 
 The same way as Simhub tries to help you by configuring the game accordingly to it's expected port, ignore any requests about reconfiguring the game automatically from the application to forward the UDP to. If the application configure automatically the game without any prompt, you will need to disable this in the application settings (See the target application settings, FAQs or manual) 
