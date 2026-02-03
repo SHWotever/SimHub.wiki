@@ -38,7 +38,7 @@ Sim racing often encounters USB-related issues during use. However, with proper 
   - “A device attached to the system is not functioning”  
   - “Access to the serial port XX is denied”  
   - “The port is closed”  
-  - "The write timed out."
+  - "The write timed out.".  
   These may only be resolved by unplugging and reconnecting the affected controller.
 
 
