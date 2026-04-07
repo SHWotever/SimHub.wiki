@@ -15,7 +15,7 @@ The control mapper plugin is designed to be an alternative to various "Joy to jo
     * Up to 6 output axis
 
 # Future evolutions and limitations
-* To keep it robust it's not planned to support FFB in any way. when it comes to FFB the simplest the better ;) 
+* For FFB bases. To keep it robust it's not planned to support FFB transfer in any way. **Please keep your wheel base direction axis mapped directly to the game to avoid losing FFB**.
 * XInput devices (XBOX one controller etc ...) won't work properly : it's a limitation of windows not sending inputs to background applications.
 * Currently unique wheels when plugged through a base (thrustmaster ...) are not detected as separate devices, except for Simucube and Fanatec which are handled since SimHub 8.3.0.
 
