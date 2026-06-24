@@ -190,8 +190,9 @@ Alternatively you can use this permanent fix : https://www.simhubdash.com/downlo
 
 If communication is not established after entering the race try setting your console IP in the simhub game settings (console IP can be read from your console's network settings) :
 
-<img width="840" height="310" alt="image" src="https://github.com/user-attachments/assets/8ca17f9a-09a1-422c-bb69-a9aec5158a19" />
+
 ![image](https://user-images.githubusercontent.com/2207331/219709329-5030cb59-2cd8-4da1-94a7-67bfbed1f509.png)
-<img width="1199" height="902" alt="image" src="https://github.com/user-attachments/assets/40799541-8fae-4850-9b07-4d631e372252" />
+![image](https://github.com/user-attachments/assets/47456b21-32ff-40ca-a3a5-9100adb1efed)
+
 
 
